@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* =========================================================================
+     AVIATORS OF TOMORROW — GLOBAL CENTRALIZED THEME TOKENS
+     Edit the RGB triplets below to update theme colors across ALL pages.
+     ========================================================================= */
+  --aot-navy-rgb: 10 25 47;             /* #0A192F Primary Cockpit Navy (Heroes, Headings, Cards) */
+  --aot-navy-deep-rgb: 15 23 42;        /* #0F172A Deep Midnight Slate (Top Utility Bar, Dark Panels) */
+  --aot-obsidian-rgb: 2 6 23;           /* #020617 Obsidian (Footer Canvas) */
+  --aot-slate-rgb: 30 41 59;            /* #1E293B Dark Borders / Secondary Ink */
+  --aot-muted-rgb: 148 163 184;         /* #94A3B8 Muted Slate */
+
+  --aot-gold-rgb: 245 158 11;           /* #F59E0B Primary High-Intent Gold CTA */
+  --aot-gold-bright-rgb: 251 191 36;    /* #FBBF24 Gold Mid Stop */
+  --aot-gold-deep-rgb: 234 179 8;       /* #EAB308 Gold End Stop */
+  --aot-amber-rgb: 249 115 22;          /* #F97316 Warm Amber */
+
+  --aot-cyan-rgb: 14 165 233;           /* #0EA5E9 Sky Cyan Accent */
+  --aot-sky-deep-rgb: 3 105 161;        /* #0369A1 Deep Aviation Blue Accent */
+  --aot-royal-rgb: 21 101 216;          /* #1565D8 Interactive Control Blue */
+  --aot-emerald-rgb: 16 185 129;        /* #10B981 Altimeter Emerald Success */
+  --aot-emerald-deep-rgb: 5 102 72;     /* #056648 Deep Action Emerald */
+
+  --aot-surface-rgb: 255 255 255;       /* #FFFFFF Light Primary Surface */
+  --aot-surface-soft-rgb: 248 250 252;  /* #F8FAFC Light Soft Surface */
+  --aot-text-dark-rgb: 15 23 42;        /* #0F172A Primary Ink on Light */
+  --aot-text-body-rgb: 51 65 85;        /* #334155 Accessible Body Copy (>= 7:1) */
+
+  /* Hero Accent & Pill Exact Tokens */
+  --aot-hero-pill-bg: #e8eef4;
+  --aot-hero-headline-start: #ff9f0a;
+  --aot-hero-headline-mid: #ff8a00;
+  --aot-hero-headline-end: #f59e0b;
+  --aot-star-fill: #fba518;
+
+  /* Backward-compatible semantic aliases */
+  --bg-primary: rgb(var(--aot-surface-rgb));
+  --bg-soft: rgb(var(--aot-surface-soft-rgb));
+  --bg-cockpit: rgb(var(--aot-navy-rgb));
+  --bg-cockpit-deep: rgb(var(--aot-obsidian-rgb));
+  --accent-gold: rgb(var(--aot-gold-rgb));
+  --accent-cyan: rgb(var(--aot-cyan-rgb));
+  --accent-sky-deep: rgb(var(--aot-sky-deep-rgb));
+  --success-emerald: rgb(var(--aot-emerald-rgb));
+  --text-dark: rgb(var(--aot-text-dark-rgb));
+  --text-body: rgb(var(--aot-text-body-rgb));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.cockpit-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgb(var(--aot-muted-rgb) / 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(var(--aot-muted-rgb) / 0.08) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.aot-hero-headline-gradient {
+  background-image: linear-gradient(
+    to right,
+    var(--aot-hero-headline-start) 0%,
+    var(--aot-hero-headline-mid) 50%,
+    var(--aot-hero-headline-end) 100%
+  );
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

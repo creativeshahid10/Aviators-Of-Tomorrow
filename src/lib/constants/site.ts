@@ -1,0 +1,133 @@
+export const SITE_CONFIG = {
+  name: 'Aviators Of Tomorrow',
+  legalName: 'Aviators of Tomorrow Pvt. Ltd.',
+  shortName: 'AOT',
+  tagline: "India's #1 DGCA Ground School & Airline Cadet Pilot Mentorship",
+  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://aviatorsoftomorrow.com',
+  email: 'info@aotcrew.com',
+  supportEmail: 'info@aviatorsoftomorrow.com',
+  phoneDisplay: '+91 93106 70588',
+  phoneE164: '+919310670588',
+  secondaryPhoneDisplay: '+91 88001 01111',
+  secondaryPhoneE164: '+918800101111',
+  whatsappDisplay: '+91 93106 70588',
+  address: 'D-406, Ramphal Chowk, Sector 7 Dwarka, New Delhi 110077',
+  shortAddress: 'Sector 7, Dwarka, New Delhi',
+  centers: ['D-406, Ramphal Chowk, Sector 7 Dwarka, New Delhi', 'Pan-India Live Online Batches'],
+  stats: {
+    experience: '30+ Yrs',
+    flightHours: '100,000+ Hrs',
+    passRate: '98%+',
+    batchSize: '10 Students',
+    simulatorHours: '20 Hrs',
+    rating: '4.9',
+    reviewCount: '168+',
+  },
+  scholarship: {
+    baseFeeInr: 290000,
+    tiers: [
+      { label: 'Above 90% in Class XII', minPercent: 90, discountInr: 70000, netFeeInr: 220000 },
+      { label: 'Above 80% to 90% in Class XII', minPercent: 80, discountInr: 60000, netFeeInr: 230000 },
+      { label: 'Above 70% to 80% in Class XII', minPercent: 70, discountInr: 50000, netFeeInr: 240000 },
+      { label: 'Above 60% to 70% in Class XII', minPercent: 60, discountInr: 40000, netFeeInr: 250000 },
+    ],
+  },
+  nextBatchRule: '1st of Every Month',
+  airlines: ['IndiGo', 'Air India', 'Akasa Air', 'SpiceJet', 'Air India Express'],
+} as const
+
+export const MEGA_MENU_CARDS = [
+  {
+    title: 'DGCA CPL Ground School',
+    badge: 'Popular',
+    badgeTone: 'sky',
+    duration: '3–4 Months',
+    href: '/programs/dgca-cpl-ground-classes',
+    image: '/images/mega-dgca-cpl.webp',
+    alt: 'Indian aviation students studying DGCA CPL navigation charts and flight computer',
+  },
+  {
+    title: 'IndiGo Cadet Pilot Prep',
+    badge: 'High Demand',
+    badgeTone: 'amber',
+    duration: '6–8 Weeks',
+    href: '/programs/indigo-cadet-pilot-programme',
+    image: '/images/mega-indigo-cadet.webp',
+    alt: 'Indian cadet pilot practicing inside a modern glass cockpit simulator',
+  },
+  {
+    title: 'Air India & Akasa CPP',
+    badge: 'Airline Track',
+    badgeTone: 'emerald',
+    duration: '6 Weeks',
+    href: '/programs/air-india-cadet-programme',
+    image: '/images/mega-air-india-akasa.webp',
+    alt: 'Indian cadet pilots standing beside a trainer aircraft on an airfield apron',
+  },
+  {
+    title: 'WPC RTR(A) Radio Prep',
+    badge: 'Ministry Exam',
+    badgeTone: 'indigo',
+    duration: '4 Weeks',
+    href: '/programs/rtr-aero-classes',
+    image: '/images/mega-rtr-radio.webp',
+    alt: 'Indian student pilot practicing ATC radio telephony with aviation headset',
+  },
+  {
+    title: 'Foreign CPL Conversion',
+    badge: 'Fast-Track',
+    badgeTone: 'rose',
+    duration: '6 Weeks',
+    href: '/programs/foreign-cpl-conversion',
+    image: '/images/mega-foreign-cpl.webp',
+    alt: 'Indian commercial pilot holding CPL logbook beside trainer aircraft',
+  },
+] as const
+
+export const NAV_LINKS = {
+  programs: [
+    {
+      group: 'DGCA Ground Classes',
+      items: [
+        { label: 'DGCA CPL Ground School', href: '/programs/dgca-cpl-ground-classes' },
+        { label: 'Air Navigation', href: '/programs/dgca-air-navigation' },
+        { label: 'Aviation Meteorology', href: '/programs/dgca-aviation-meteorology' },
+        { label: 'Air Regulations', href: '/programs/dgca-air-regulations' },
+        { label: 'Technical General & Specific', href: '/programs/dgca-technical-general' },
+        { label: 'WPC RTR(A) Radio Prep', href: '/programs/rtr-aero-classes' },
+      ],
+    },
+    {
+      group: 'Airline Cadet Programs',
+      items: [
+        { label: 'IndiGo Cadet Pilot Prep', href: '/programs/indigo-cadet-pilot-programme' },
+        { label: 'Air India Cadet Prep', href: '/programs/air-india-cadet-programme' },
+        { label: 'Akasa Air Cadet (CPP)', href: '/programs/akasa-cpp' },
+        { label: 'ADAPT / COMPASS / CUT-E', href: '/programs/cadet-aptitude-test-prep' },
+      ],
+    },
+    {
+      group: 'Specialised Tracks',
+      items: [
+        { label: 'Foreign CPL Conversion', href: '/programs/foreign-cpl-conversion' },
+        { label: 'A320 / B737 Type Rating Prep', href: '/programs/type-rating-prep' },
+        { label: 'ATPL Theory Upgrade', href: '/programs/atpl-ground-classes' },
+      ],
+    },
+  ],
+  guides: [
+    { label: 'How to Become a Pilot in India', href: '/pilot-guide/how-to-become-a-pilot-in-india' },
+    { label: 'DGCA Class 1 Initial Medical', href: '/pilot-guide/dgca-class-1-medical' },
+    { label: 'DGCA Class 2 Medicals', href: '/pilot-guide/dgca-class-2-medical' },
+    { label: 'DGCA Computer Number Guide', href: '/pilot-guide/dgca-computer-number' },
+    { label: 'Pilot Cost: India vs Abroad', href: '/pilot-guide/pilot-training-cost-india-vs-abroad' },
+    { label: 'Conventional CPL vs Cadet', href: '/pilot-guide/conventional-cpl-vs-cadet-program' },
+    { label: 'NIOS 12th Maths & Physics', href: '/pilot-guide/nios-pilot-eligibility' },
+    { label: 'Pilot Salary in India 2026', href: '/pilot-guide/pilot-salary-in-india-2026' },
+  ],
+  tools: [
+    { label: '60-Sec Eligibility Quiz', href: '/#eligibility-quiz' },
+    { label: 'Pilot Budget Calculator', href: '/#cost-calculator' },
+    { label: 'Free DGCA Mock Test', href: '/#mock-test' },
+  ],
+} as const

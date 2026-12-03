@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Aviators Of Tomorrow — Service & Website Scope Approval Checklist</title>
+<style>
+  @page {
+    size: A4;
+    margin: 10mm 0mm;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  body {
+    background: #FFFFFF; /* Pure White Background */
+    color: #0F172A; /* Crisp Black Text */
+    line-height: 1.35;
+    font-size: 11.5px;
+    padding: 40px 150px; /* 150px Left & Right Gutter */
+    margin: 0 auto;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page-card {
+    max-width: 1100px;
+    margin: 0 auto 30px auto;
+    background: #FFFFFF;
+    border: none;
+    border-radius: 0;
+    padding: 10px 0;
+    box-shadow: none;
+    page-break-after: always;
+  }
+  .page-card:last-child {
+    page-break-after: auto;
+    margin-bottom: 0;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #0F172A;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+  }
+  .logo-title h1 {
+    font-size: 22px;
+    font-weight: 900;
+    color: #0F172A;
+    letter-spacing: -0.5px;
+  }
+  .logo-title h1 span {
+    color: #0284C7;
+  }
+  .logo-title p {
+    font-size: 10.5px;
+    color: #64748B;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+  }
+  .badge {
+    background: #F8FAFC;
+    border: 1.5px solid #0F172A;
+    color: #0F172A;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 10.5px;
+    font-weight: 800;
+  }
+  .summary-banner {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .summary-banner .text {
+    font-size: 11.5px;
+    color: #1E293B;
+  }
+  .summary-banner .counts {
+    display: flex;
+    gap: 16px;
+  }
+  .count-box {
+    text-align: center;
+  }
+  .count-box .n {
+    font-size: 17px;
+    font-weight: 900;
+    color: #0F172A;
+  }
+  .count-box .l {
+    font-size: 9.5px;
+    color: #64748B;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+
+  .category-title {
+    font-size: 13px;
+    font-weight: 800;
+    color: #0F172A;
+    background: #F8FAFC;
+    border-left: 4px solid #0284C7;
+    padding: 6px 10px;
+    margin-top: 14px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-top: 1px solid #E2E8F0;
+    border-right: 1px solid #E2E8F0;
+    border-bottom: 1px solid #E2E8F0;
+    border-radius: 0 6px 6px 0;
+  }
+
+  table.checklist-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+  }
+  table.checklist-table th {
+    background: #F1F5F9;
+    color: #0F172A;
+    font-size: 10.5px;
+    font-weight: 800;
+    text-transform: uppercase;
+    text-align: left;
+    padding: 8px 10px;
+    border: 1px solid #CBD5E1;
+  }
+  table.checklist-table td {
+    padding: 7px 10px;
+    border: 1px solid #E2E8F0;
+    font-size: 11.5px;
+    color: #0F172A;
+  }
+  table.checklist-table tr:nth-child(even) {
+    background: #FAFAFA;
+  }
+  .slug {
+    font-family: monospace;
+    font-size: 10px;
+    color: #0369A1;
+    font-weight: 600;
+  }
+  .tag-existing {
+    display: inline-block;
+    background: #F1F5F9;
+    color: #475569;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 9.5px;
+    font-weight: 700;
+    border: 1px solid #E2E8F0;
+  }
+  .tag-new {
+    display: inline-block;
+    background: #DCFCE7;
+    color: #15803D;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 9.5px;
+    font-weight: 800;
+    border: 1px solid #BBF7D0;
+  }
+  .tag-tool {
+    display: inline-block;
+    background: #FEF3C7;
+    color: #92400E;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 9.5px;
+    font-weight: 800;
+    border: 1px solid #FDE68A;
+  }
+  .tag-voice {
+    display: inline-block;
+    background: #E0E7FF;
+    color: #3730A3;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 9.5px;
+    font-weight: 800;
+    border: 1px solid #C7D2FE;
+  }
+  .checkbox-cell {
+    width: 100px;
+    text-align: center;
+    font-weight: 700;
+  }
+  .box {
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    border: 1.5px solid #0F172A;
+    border-radius: 3px;
+    vertical-align: middle;
+    margin-right: 4px;
+    background: #FFFFFF;
+  }
+
+  .sign-area {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-top: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .sign-col {
+    width: 45%;
+  }
+  .sign-line {
+    border-bottom: 1.5px dashed #94A3B8;
+    margin-top: 20px;
+    margin-bottom: 5px;
+  }
+
+  .footer {
+    border-top: 1px solid #E2E8F0;
+    padding-top: 8px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    color: #64748B;
+    margin-top: 8px;
+    font-weight: 600;
+  }
+
+  @media print {
+    body {
+      background: #FFFFFF !important;
+      padding: 10px 150px !important;
+    }
+    .page-card {
+      border: none !important;
+      box-shadow: none !important;
+      padding: 0 !important;
+      max-width: 100% !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <!-- PART 1 -->
+  <div class="page-card">
+    <div class="header">
+      <div class="logo-title">
+        <h1>AVIATORS <span>OF TOMORROW</span></h1>
+        <p>Client Scope & Service Approval Checklist • Prepared by <strong>PixelSquad</strong></p>
+      </div>
+      <div class="badge">PREPARED BY PIXELSQUAD</div>
+    </div>
+
+    <div class="summary-banner">
+      <div class="text">
+        <strong>Review & Approval Instructions:</strong><br/>
+        Niche diye gaye har course/service ke samne <strong>[✓] Yes (Approve)</strong> ya <strong>[✗] No (Not Offered)</strong> mark karein taaki hum sirf wahi pages banayein jo aap offer karte hain.
+      </div>
+      <div class="counts">
+        <div class="count-box">
+          <div class="n" style="color: #DC2626;">29</div>
+          <div class="l">Current Pages</div>
+        </div>
+        <div class="count-box">
+          <div class="n" style="color: #16A34A;">45+</div>
+          <div class="l">Proposed Scope</div>
+        </div>
+        <div class="count-box">
+          <div class="n" style="color: #D97706;">120+</div>
+          <div class="l">Top Competitor</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Category 1: DGCA Ground Classes -->
+    <div class="category-title">1. Core DGCA CPL Theory Subjects (Subject-Wise Pages)</div>
+    <table class="checklist-table">
+      <thead>
+        <tr>
+          <th style="width: 28%;">Course / Page Name</th>
+          <th style="width: 32%;">Planned URL (SEO Optimized)</th>
+          <th style="width: 25%;">Value / Why Needed</th>
+          <th class="checkbox-cell">Client Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Air Navigation Ground Classes</strong></td>
+          <td><span class="slug">/programs/dgca-air-navigation/</span></td>
+          <td>Highest failure rate; huge search volume. <span class="tag-new">NEW</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>Aviation Meteorology Classes</strong></td>
+          <td><span class="slug">/programs/dgca-aviation-meteorology/</span></td>
+          <td>Weather codes & TAF/METAR mastery. <span class="tag-new">NEW</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>Air Regulations & Law Classes</strong></td>
+          <td><span class="slug">/programs/dgca-air-regulations/</span></td>
+          <td>Air law, airspace rules, ATC procedures. <span class="tag-new">NEW</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>Technical General (Aircraft Systems)</strong></td>
+          <td><span class="slug">/programs/dgca-technical-general/</span></td>
+          <td>Airframes, jet engines, instruments. <span class="tag-new">NEW</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>Technical Specific (C-172 / DA42)</strong></td>
+          <td><span class="slug">/programs/dgca-technical-specific/</span></td>
+          <td>Specific aircraft type examination. <span class="tag-new">NEW</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>WPC RTR(A) Radio Telephony Prep</strong></td>
+          <td><span class="slug">/programs/rtr-aero-classes/</span></td>
+          <td>Ministry exam coaching (Transmission + Viva). <span class="tag-new">NEW</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>ATPL (Airline Transport Pilot) Theory</strong></td>
+          <td><span class="slug">/airline-transport-pilot-license/</span></td>
+          <td>For senior first officers upgrading to Captain. <span class="tag-existing">EXISTING</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Category 2: Airline Cadet Programs -->
+    <div class="category-title">2. Airline Cadet Pilot Selection Programs (High Ticket Value)</div>
+    <table class="checklist-table">
+      <thead>
+        <tr>
+          <th style="width: 28%;">Program / Page Name</th>
+          <th style="width: 32%;">Planned URL (SEO Optimized)</th>
+          <th style="width: 25%;">Value / Why Needed</th>
+          <th class="checkbox-cell">Client Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Akasa Air Cadet Pilot Program (CPP)</strong></td>
+          <td><span class="slug">/programs/akasa-cpp/</span></td>
+          <td>Preparation for Akasa Air cadet selection. <span class="tag-existing">EXISTING</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>IndiGo Cadet Pilot Programme Prep</strong></td>
+          <td><span class="slug">/programs/indigo-cadet-pilot-programme/</span></td>
+          <td>India's #1 airline; massive student inquiries. <span class="tag-new">HIGH DEMAND</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>Air India Cadet Pilot Programme Prep</strong></td>
+          <td><span class="slug">/programs/air-india-cadet-programme/</span></td>
+          <td>Air India / L3Harris / FTA cadet selection batches. <span class="tag-new">NEW</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>Cadet Aptitude Testing (ADAPT / COMPASS / CUT-E)</strong></td>
+          <td><span class="slug">/programs/cadet-aptitude-test-prep/</span></td>
+          <td>Psychometric, joystick, CUT-E and simulator prep. <span class="tag-new">NEW</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="footer">
+      <div>Aviators Of Tomorrow — Scope Approval Checklist Presented by <strong>PixelSquad</strong> (pixelsquad.in)</div>
+      <div>Page 1 of 2</div>
+    </div>
+  </div>
+
+  <!-- PART 2 -->
+  <div class="page-card">
+    <div class="header">
+      <div class="logo-title">
+        <h1>AVIATORS <span>OF TOMORROW</span></h1>
+        <p>Client Scope & Service Approval Checklist • Prepared by <strong>PixelSquad</strong></p>
+      </div>
+      <div class="badge">PREPARED BY PIXELSQUAD</div>
+    </div>
+
+    <!-- Category 3: Guidance & Conversion -->
+    <div class="category-title">3. Pilot Career Guidance, Medicals & Conversions</div>
+    <table class="checklist-table">
+      <thead>
+        <tr>
+          <th style="width: 28%;">Service / Page Name</th>
+          <th style="width: 32%;">Planned URL (SEO Optimized)</th>
+          <th style="width: 25%;">Value / Why Needed</th>
+          <th class="checkbox-cell">Client Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Foreign CPL License Conversion</strong></td>
+          <td><span class="slug">/foreign-cpl-conversion/</span></td>
+          <td>For US/South Africa flight school returnees. <span class="tag-new">NEW</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>NIOS 12th Maths & Physics Assistance</strong></td>
+          <td><span class="slug">/nios-pilot-eligibility/</span></td>
+          <td>Allows Commerce/Arts students to become pilots. <span class="tag-new">HIGH LEADS</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>DGCA Class 2 & Class 1 Medical Guide</strong></td>
+          <td><span class="slug">/dgca-class-2-medical/</span></td>
+          <td>Approved doctors list, tests, and renewal help. <span class="tag-existing">EXISTING</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>DGCA Computer Number Assistance</strong></td>
+          <td><span class="slug">/dgca-computer-number/</span></td>
+          <td>Application checklist, verification, and forms. <span class="tag-existing">EXISTING</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>Pilot Salary & Career Prospects in India</strong></td>
+          <td><span class="slug">/pilot-salary-in-india-2026/</span></td>
+          <td>#1 searched topic by parents & aspirants. <span class="tag-new">NEW</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Category 4: Interactive Tools (Including AI Voice Calling Agent & Video) -->
+    <div class="category-title">4. Interactive Conversion Tools (Lead Engines)</div>
+    <table class="checklist-table">
+      <thead>
+        <tr>
+          <th style="width: 28%;">Tool / Feature</th>
+          <th style="width: 32%;">How It Works</th>
+          <th style="width: 25%;">Expected Result</th>
+          <th class="checkbox-cell">Client Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>24/7 AI Voice Calling Agent</strong></td>
+          <td>Top-right header + floating widget on website. Instant inbound student voice counseling.</td>
+          <td>Instant student doubt resolution & zero lead drop-off. <span class="tag-voice">VOICE AI</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>Interactive Video & Simulator Showcase</strong></td>
+          <td>Homepage video player featuring cockpit tour, flight simulator & student success stories.</td>
+          <td>3x higher time on site & emotional parent connection. <span class="tag-tool">VIDEO</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>60-Second Pilot Eligibility Quiz</strong></td>
+          <td>Dynamic 3-step quiz checking 12th stream & medical eligibility.</td>
+          <td>Captures 3x more phone numbers than plain forms. <span class="tag-tool">TOOL</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>Pilot Training Budget Calculator</strong></td>
+          <td>Calculates Ground School + Flying + Type Rating expenses.</td>
+          <td>Removes parent hesitations regarding pilot costs. <span class="tag-tool">TOOL</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>Free DGCA Online Mock Test Simulator</strong></td>
+          <td>Sample 10-question practice test in Nav/Met/Regs.</td>
+          <td>High viral engagement among active aviation students. <span class="tag-tool">TOOL</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Category 5: City Landing Pages -->
+    <div class="category-title">5. Pan-India Online Batches / City Pages (Expand Beyond Delhi)</div>
+    <table class="checklist-table">
+      <thead>
+        <tr>
+          <th style="width: 28%;">Target City / Region</th>
+          <th style="width: 32%;">Planned URL</th>
+          <th style="width: 25%;">Market Value</th>
+          <th class="checkbox-cell">Client Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Delhi NCR (Offline & Live Online)</strong></td>
+          <td><span class="slug">/pilot-training-in-delhi/</span></td>
+          <td>Primary Academy Hub. <span class="tag-existing">EXISTING</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>Mumbai / Pune (Live Online Batches)</strong></td>
+          <td><span class="slug">/pilot-training-in-mumbai/</span></td>
+          <td>Major aviation aspirant hubs in West India. <span class="tag-new">NEW</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>Bangalore / Hyderabad (Live Online)</strong></td>
+          <td><span class="slug">/pilot-training-in-bangalore/</span></td>
+          <td>High-budget tech & aviation families in South India. <span class="tag-new">NEW</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+        <tr>
+          <td><strong>pilottrainingindia.com SEO Connect</strong></td>
+          <td><span class="slug">pilottrainingindia.com &rarr; AOT</span></td>
+          <td>Exact-match domain link for Google rank domination. <span class="tag-new">SEO ASSET</span></td>
+          <td class="checkbox-cell"><span class="box"></span> Yes &nbsp; <span class="box"></span> No</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Sign-off Section -->
+    <div class="sign-area">
+      <div class="sign-col">
+        <div style="font-size: 11.5px; font-weight: 800; color: #0F172A;">Client Approval Signature:</div>
+        <div class="sign-line"></div>
+        <div style="font-size: 10px; color: #64748B;">Authorized Signatory / Aviators Of Tomorrow Management</div>
+      </div>
+      <div class="sign-col" style="text-align: right;">
+        <div style="font-size: 11.5px; font-weight: 800; color: #0284C7;">Consulting Partner: PixelSquad</div>
+        <div style="font-size: 10px; color: #64748B; margin-top: 2px;">Tech & Growth Architecture Team</div>
+        <div style="font-size: 10.5px; color: #334155; margin-top: 6px;">Date: ____ / ____ / 2026</div>
+        <div style="font-size: 9.5px; color: #64748B; margin-top: 4px;">Once approved, development initiates on Localhost & GitHub.</div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div>Aviators Of Tomorrow — Scope Approval Checklist Presented by <strong>PixelSquad</strong> (pixelsquad.in)</div>
+      <div>Page 2 of 2</div>
+    </div>
+  </div>
+
+</body>
+</html>
