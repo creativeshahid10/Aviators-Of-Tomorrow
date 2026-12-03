@@ -46,6 +46,22 @@ export default async function CityLandingPage({ params }: CityLandingProps) {
   const featuredPrograms = CORE_PROGRAMS.slice(0, 6)
   const otherCities = CITY_HUBS.filter((item) => item.slug !== hub.slug)
 
+  const cityFaqs = [
+    ...hub.faqs,
+    {
+      question: `How can students from ${hub.city} join Aviators Of Tomorrow DGCA Ground Classes?`,
+      answer: `Students in ${hub.city}, ${hub.state} can join our two-way interactive Live Online classes directly from home under Airline Captains, or relocate to attend offline batches at our Dwarka Sector 7, New Delhi campus.`,
+    },
+    {
+      question: `What is the fee and Class XII scholarship for ${hub.city} students?`,
+      answer: `The base 6-subject DGCA CPL Ground + 20-hour simulator fee is ₹2,90,000, with immediate Stage 1 Class XII waivers of ₹40,000 to ₹70,000 off based on board marks (60% to 90%+).`,
+    },
+    {
+      question: `When does the next batch start for ${hub.city} pilot aspirants?`,
+      answer: `New 10-student micro batches start on the ${SITE_CONFIG.nextBatchRule} for both Live Online and Delhi offline cohorts, covering Air Navigation, Meteorology, Air Regulations, Technical General/Specific, and WPC RTR(A).`,
+    },
+  ]
+
   return (
     <>
       <JsonLd data={buildOrganizationSchema()} />
@@ -210,7 +226,7 @@ export default async function CityLandingPage({ params }: CityLandingProps) {
       </section>
 
       <FaqAccordion
-        faqs={hub.faqs}
+        faqs={cityFaqs}
         title={`${hub.city} Batch & Admissions FAQs`}
       />
     </>

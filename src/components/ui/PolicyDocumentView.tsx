@@ -30,25 +30,29 @@ export function PolicyDocumentView({
 }: PolicyDocumentViewProps) {
   return (
     <>
-      <section className="cockpit-grid-pattern overflow-x-hidden bg-cockpit-navy pb-12 pt-24 text-white sm:pb-16 sm:pt-28 md:pt-32 lg:pt-36">
-        <div className="mx-auto max-w-[1480px] px-4 sm:px-6 lg:px-8">
+      <section className="relative overflow-x-hidden border-b border-slate-200/80 bg-white pb-12 pt-20 text-cockpit-navy sm:pb-16 md:pt-24 lg:pt-[108px]">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,rgba(14,165,233,0.09),rgba(245,158,11,0.05)_42%,transparent_72%)]"
+        />
+        <div className="relative mx-auto max-w-[1480px] px-4 sm:px-6 lg:px-8">
           <Breadcrumbs
-            tone="dark"
+            tone="light"
             items={[
               { name: 'Home', path: '/' },
               { name: breadcrumbLabel, path },
             ]}
           />
 
-          <div className="mt-6 max-w-4xl space-y-5">
-            <span className="inline-flex items-center rounded-full border border-sky-400/40 bg-sky-500/15 px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-wider text-sky-200">
+          <div className="mt-4 max-w-4xl space-y-5">
+            <span className="inline-flex items-center rounded-full bg-hero-pill px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-wider text-cockpit-navy">
               {badge} • Updated {lastUpdated}
             </span>
-            <h1 className="text-3xl font-black leading-tight tracking-tight text-white sm:text-5xl">
+            <h1 className="text-3xl font-extrabold leading-[1.12] tracking-[-0.02em] text-cockpit-navy sm:text-5xl">
               {title}
             </h1>
-            <p className="text-base leading-relaxed text-slate-200">{summary}</p>
-            <ProgramActionButtons tone="dark" programName="DGCA CPL Ground Classes" />
+            <p className="text-base leading-relaxed text-slate-700">{summary}</p>
+            <ProgramActionButtons tone="light" programName="DGCA CPL Ground Classes" />
           </div>
         </div>
       </section>

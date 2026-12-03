@@ -110,8 +110,10 @@ export type ConversionToolMode = 'all' | 'quiz' | 'calculator' | 'mock'
  */
 export function ConversionToolsSection({
   focusTool = 'all',
+  embedded = false,
 }: {
   focusTool?: ConversionToolMode
+  embedded?: boolean
 } = {}) {
   const showQuiz = focusTool === 'all' || focusTool === 'quiz'
   const showCalculator = focusTool === 'all' || focusTool === 'calculator'
@@ -223,20 +225,16 @@ export function ConversionToolsSection({
     }
   }
 
-  return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-[#F4F8FD] via-[#EEF4FA] to-[#F7FAFC] py-10 sm:py-14">
-      <div className="mx-auto max-w-[1480px] space-y-8 px-4 sm:px-6 lg:px-8">
-        {focusTool === 'all' ? (
-          <SectionHeading
-            tone="light"
-            align="center"
-            eyebrow="INTERACTIVE ADMISSIONS TOOLS"
-            title="Check Eligibility, Calculate Your Fee & Test Your DGCA Readiness"
-            description="Built for Indian pilot aspirants and parents — instant answers with zero guesswork."
-          />
-        ) : null}
-
-        <div className={focusTool === 'all' ? 'grid gap-6 lg:grid-cols-3' : 'mx-auto grid max-w-2xl gap-6'}>
+  const cardsGrid = (
+    <div
+      className={
+        embedded
+          ? 'grid gap-4'
+          : focusTool === 'all'
+            ? 'grid gap-6 lg:grid-cols-3'
+            : 'mx-auto grid max-w-2xl gap-6'
+      }
+    >
           {/* 1. 60-Second Eligibility Quiz */}
           {showQuiz ? (
           <div
@@ -700,7 +698,25 @@ export function ConversionToolsSection({
           </div>
           ) : null}
         </div>
+  )
 
+  if (embedded) {
+    return cardsGrid
+  }
+
+  return (
+    <section className="relative overflow-hidden bg-gradient-to-b from-[#F4F8FD] via-[#EEF4FA] to-[#F7FAFC] py-10 sm:py-14">
+      <div className="mx-auto max-w-[1480px] space-y-8 px-4 sm:px-6 lg:px-8">
+        {focusTool === 'all' ? (
+          <SectionHeading
+            tone="light"
+            align="center"
+            eyebrow="INTERACTIVE ADMISSIONS TOOLS"
+            title="Check Eligibility, Calculate Your Fee & Test Your DGCA Readiness"
+            description="Built for Indian pilot aspirants and parents — instant answers with zero guesswork."
+          />
+        ) : null}
+        {cardsGrid}
         {focusTool !== 'all' ? (
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
             <Link

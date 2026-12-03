@@ -92,8 +92,21 @@ Place at `/public/llms.txt` so AI agents like Perplexity, ChatGPT, and Gemini ca
 
 ---
 
-## 3. SEO & AEO Guardrails
+## 3. SEO, AEO & GEO Guardrails (Delhi Target + GitHub Best Practices)
+- **Reference Open-Source Standards**: Aligned with `gunheeaug/web-seo-aeo-geo-google-naver-skill`, `madeburo/GEO-AI` (`llms.txt` + AI crawler rules), and `mykpono/ultimate-seo-geo`.
 - **ALWAYS** include a self-referencing canonical URL on every route.
 - **ALWAYS** provide high-resolution OpenGraph images (`1200x630 px`).
 - **NEVER** exceed 60 characters for Page Titles or 155 characters for Meta Descriptions.
 - **ALWAYS** structure answers under H2/H3 tags with direct 40–50 word answers before detailed explanations.
+- **GEO Crawler Access**: Explicitly allow `GPTBot`, `OAI-SearchBot`, `PerplexityBot`, `ClaudeBot`, and `Google-Extended` in `src/app/robots.ts` and keep `/public/llms.txt` updated.
+
+## 4. Optimal Keyword & FAQ Blueprint (Delhi NCR Target)
+- **Keywords per Page (3–5 focused keywords, ~1–1.5% natural density, zero stuffing)**:
+  - 1 Primary Keyword (in Title, H1, URL slug, first 100 words): e.g. `DGCA CPL ground classes in Delhi`
+  - 2–3 Secondary Keywords (in H2/H3 & body): e.g. `pilot training institute in Dwarka`, `commercial pilot ground school Delhi`, `DGCA exam coaching India`
+  - 1–2 Long-Tail / Local Keywords: e.g. `best DGCA ground classes near Dwarka Sector 7`, `12th non-PCM NIOS pilot eligibility Delhi`
+- **FAQs per Page (with `FAQPage` JSON-LD)**:
+  - **Homepage (`/`)**: 5–7 high-intent FAQs (Eligibility, NIOS, Fees/Scholarship, Batch Size, Delhi Location).
+  - **Program Pages (`/programs/[slug]`)**: 4–6 program-specific FAQs (Duration, Syllabus, Simulator hours, Passing marks, Next batch).
+  - **Pilot Guide & City Pages**: 3–5 focused FAQs answering exact user questions.
+  - **Dedicated `/faqs` Hub Page**: 15–20 categorized FAQs linking back to programs, eligibility quiz, and Delhi Dwarka counseling.

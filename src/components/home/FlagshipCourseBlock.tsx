@@ -255,17 +255,17 @@ export function FlagshipCourseBlock() {
                 <button
                   type="button"
                   onClick={enterFullscreen}
-                  className="absolute right-3 top-3 z-20 inline-flex min-h-[48px] items-center gap-1.5 rounded-full border border-white/20 bg-black/70 px-3.5 text-xs font-bold text-white backdrop-blur-md hover:bg-black/90 sm:right-4 sm:top-4"
+                  className="absolute right-3 top-3 z-30 inline-flex min-h-[48px] cursor-pointer items-center gap-1.5 rounded-full border border-white/20 bg-black/70 px-3.5 text-xs font-bold text-white backdrop-blur-md hover:bg-black/90 sm:right-4 sm:top-4"
                 >
                   <Maximize2 className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Full Screen</span>
                 </button>
 
-                <div className="absolute bottom-3 right-3 z-20 flex flex-col items-end gap-2 sm:bottom-4 sm:right-4">
+                <div className="absolute bottom-3 right-3 z-30 flex flex-col items-end gap-2 sm:bottom-4 sm:right-4">
                   <button
                     type="button"
                     onClick={replay}
-                    className="inline-flex min-h-[48px] items-center gap-1.5 rounded-full border border-white/20 bg-black/70 px-3.5 text-xs font-bold text-white backdrop-blur-md hover:bg-black/90"
+                    className="inline-flex min-h-[48px] cursor-pointer items-center gap-1.5 rounded-full border border-white/20 bg-black/70 px-3.5 text-xs font-bold text-white backdrop-blur-md hover:bg-black/90"
                   >
                     <RotateCcw className="h-3.5 w-3.5 text-amber-300" aria-hidden="true" />
                     <span>Replay</span>
@@ -273,7 +273,7 @@ export function FlagshipCourseBlock() {
                   <button
                     type="button"
                     onClick={toggleMute}
-                    className="inline-flex min-h-[48px] items-center gap-1.5 rounded-full border border-white/20 bg-black/70 px-3.5 text-xs font-bold text-white backdrop-blur-md hover:bg-black/90"
+                    className="inline-flex min-h-[48px] cursor-pointer items-center gap-1.5 rounded-full border border-white/20 bg-black/70 px-3.5 text-xs font-bold text-white backdrop-blur-md hover:bg-black/90"
                   >
                     {muted ? (
                       <VolumeX className="h-3.5 w-3.5 text-sky-300" aria-hidden="true" />

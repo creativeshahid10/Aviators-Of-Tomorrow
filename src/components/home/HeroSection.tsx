@@ -146,12 +146,12 @@ export function HeroSection() {
       />
 
       <div className="relative mx-auto max-w-[1480px] px-4 pb-10 pt-24 sm:px-6 md:pt-32 lg:px-8 lg:pb-12 lg:pt-36">
-        <div className="pointer-events-auto absolute bottom-[170px] right-8 z-30 hidden items-center gap-2.5 lg:flex xl:right-[420px]">
+        <div className="pointer-events-auto absolute bottom-[170px] right-8 z-40 hidden items-center gap-2.5 lg:flex xl:right-[420px]">
           <button
             type="button"
             onClick={toggleMute}
             aria-label={muted ? 'Unmute video' : 'Mute video'}
-            className="inline-flex min-h-[48px] items-center gap-1.5 rounded-full border border-white/25 bg-slate-950/75 px-4 text-xs font-bold text-white shadow-lg backdrop-blur-md transition-colors hover:bg-slate-950 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
+            className="inline-flex min-h-[48px] cursor-pointer items-center gap-1.5 rounded-full border border-white/25 bg-slate-950/75 px-4 text-xs font-bold text-white shadow-lg backdrop-blur-md transition-colors hover:bg-slate-950 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
           >
             {muted ? (
               <VolumeX className="h-4 w-4 text-sky-300" aria-hidden="true" />
@@ -165,7 +165,7 @@ export function HeroSection() {
             type="button"
             onClick={replayVideos}
             aria-label="Replay video"
-            className="inline-flex min-h-[48px] items-center gap-1.5 rounded-full border border-white/25 bg-slate-950/75 px-4 text-xs font-bold text-white shadow-lg backdrop-blur-md transition-colors hover:bg-slate-950 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
+            className="inline-flex min-h-[48px] cursor-pointer items-center gap-1.5 rounded-full border border-white/25 bg-slate-950/75 px-4 text-xs font-bold text-white shadow-lg backdrop-blur-md transition-colors hover:bg-slate-950 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
           >
             <RotateCcw className="h-4 w-4 text-amber-300" aria-hidden="true" />
             <span>Replay</span>

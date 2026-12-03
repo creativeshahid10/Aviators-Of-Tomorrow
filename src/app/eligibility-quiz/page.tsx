@@ -21,7 +21,7 @@ export default function EligibilityQuizPage() {
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,rgba(14,165,233,0.09),rgba(245,158,11,0.05)_42%,transparent_72%)]"
         />
-        <div className="relative mx-auto max-w-[1480px] space-y-5 px-4 sm:px-6 lg:px-8">
+        <div className="relative mx-auto max-w-[1480px] px-4 sm:px-6 lg:px-8">
           <Breadcrumbs
             tone="light"
             items={[
@@ -30,24 +30,28 @@ export default function EligibilityQuizPage() {
             ]}
           />
 
-          <div className="max-w-3xl space-y-4">
-            <span className="inline-flex items-center gap-2 rounded-full bg-hero-pill px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-wider text-cockpit-navy">
-              <ShieldCheck className="h-3.5 w-3.5 text-sky-700" aria-hidden="true" />
-              DGCA ELIGIBILITY &amp; NIOS CHECK
-            </span>
-            <h1 className="text-3xl font-extrabold leading-[1.12] tracking-[-0.02em] text-cockpit-navy sm:text-5xl">
-              Check Your Commercial Pilot Eligibility in 60 Seconds
-            </h1>
-            <p className="text-base leading-relaxed text-slate-700 sm:text-lg">
-              Answer two quick steps below to get your personalized Class 12 PCM or NIOS roadmap,
-              DGCA exam order, and Class XII scholarship slab.
-            </p>
-            <ProgramActionButtons tone="light" programName="DGCA CPL Ground Classes" />
+          <div className="mt-4 grid items-start gap-10 lg:grid-cols-12">
+            <div className="min-w-0 space-y-4 lg:col-span-6">
+              <span className="inline-flex items-center gap-2 rounded-full bg-hero-pill px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-wider text-cockpit-navy">
+                <ShieldCheck className="h-3.5 w-3.5 text-sky-700" aria-hidden="true" />
+                DGCA ELIGIBILITY &amp; NIOS CHECK
+              </span>
+              <h1 className="text-3xl font-extrabold leading-[1.12] tracking-[-0.02em] text-cockpit-navy sm:text-5xl">
+                Check Your Commercial Pilot Eligibility in 60 Seconds
+              </h1>
+              <p className="text-base leading-relaxed text-slate-700 sm:text-lg">
+                Answer two quick steps on the right to get your personalized Class 12 PCM or NIOS
+                roadmap, DGCA exam order, and Class XII scholarship slab.
+              </p>
+              <ProgramActionButtons tone="light" programName="DGCA CPL Ground Classes" />
+            </div>
+
+            <div className="lg:col-span-6">
+              <ConversionToolsSection focusTool="quiz" embedded />
+            </div>
           </div>
         </div>
       </section>
-
-      <ConversionToolsSection focusTool="quiz" />
 
       <FaqAccordion
         faqs={HOMEPAGE_FAQS}

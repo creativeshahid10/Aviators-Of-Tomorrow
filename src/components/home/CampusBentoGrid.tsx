@@ -14,64 +14,97 @@ interface BentoItem {
   category: Exclude<GalleryCategory, 'All'>
   tag: string
   image: string
-  width: number
-  height: number
   alt: string
-  span: 'wide' | 'narrow'
 }
 
 const BENTO_ITEMS: BentoItem[] = [
   {
-    id: 'cadet-1',
+    id: 'sq-1',
     title: 'Commercial Pilot Readiness • Line & Apron',
     category: 'Cadet Pilots',
     tag: 'Indian Student Pilot',
-    image: '/images/student-cadet-1.webp',
-    width: 1016,
-    height: 568,
-    alt: 'Confident young Indian student pilot in crisp white uniform with aviator sunglasses and pilot cap beside commercial aircraft',
-    span: 'wide',
+    image: '/images/bento-sq-1.webp',
+    alt: 'Confident young Indian student pilot in crisp white uniform with aviator sunglasses beside commercial airliner',
   },
   {
-    id: 'sim-1',
-    title: '20-Hour Glass Cockpit Simulator Training',
+    id: 'sq-2',
+    title: '20-Hour Glass Cockpit Simulator',
     category: 'Cockpit & Sim',
-    tag: 'Included in Programme',
-    image: '/images/bento-simulator.webp',
-    width: 1016,
-    height: 568,
+    tag: 'Included in Course',
+    image: '/images/bento-sq-2.webp',
     alt: 'Indian student pilot wearing aviation headset inside modern glass-cockpit flight simulator facing runway',
-    span: 'narrow',
   },
   {
-    id: 'cadet-2',
-    title: 'DGCA CPL & Ground School Micro Batches',
+    id: 'sq-3',
+    title: 'DGCA CPL Micro-Batch Classroom',
     category: 'Cadet Pilots',
     tag: '10 Students / Batch',
-    image: '/images/student-cadet-2.webp',
-    width: 1016,
-    height: 568,
+    image: '/images/bento-sq-3.webp',
     alt: 'Indian male and female cadet pilots in white uniform listening attentively in modern DGCA ground school classroom',
-    span: 'narrow',
   },
   {
-    id: 'apron-1',
-    title: 'Commercial Airline Cadet & Line Readiness',
+    id: 'sq-4',
+    title: 'IndiGo, Air India & Akasa Track',
     category: 'Fleet & Apron',
-    tag: 'IndiGo / Air India / Akasa',
-    image: '/images/bento-apron.webp',
-    width: 1016,
-    height: 568,
-    alt: 'IndiGo, Air India, and Akasa Air commercial jetliners parked side by side at airport apron',
-    span: 'wide',
+    tag: 'Airline Preparation',
+    image: '/images/bento-sq-4.webp',
+    alt: 'Three modern Indian commercial narrow-body airliners parked side by side on sunny airport apron',
+  },
+  {
+    id: 'sq-5',
+    title: 'Solo Flight Logbook & Pre-Flight',
+    category: 'Cadet Pilots',
+    tag: 'Cessna 172 Skyhawk',
+    image: '/images/bento-sq-5.webp',
+    alt: 'Smiling Indian female cadet pilot in uniform holding flight logbook beside Cessna 172 training aircraft',
+  },
+  {
+    id: 'sq-6',
+    title: 'Airbus A320 Avionics & Thrust Drills',
+    category: 'Cockpit & Sim',
+    tag: 'Glass Cockpit',
+    image: '/images/bento-sq-6.webp',
+    alt: 'Close-up inside Airbus A320 simulator cockpit with cadet pilot hands on sidestick and thrust levers',
+  },
+  {
+    id: 'sq-7',
+    title: 'Cadet Apron Walk & Flight Dispatch',
+    category: 'Cadet Pilots',
+    tag: 'Line Discipline',
+    image: '/images/bento-sq-7.webp',
+    alt: 'Two Indian student pilots in white uniforms walking with flight bags on airport apron',
+  },
+  {
+    id: 'sq-8',
+    title: 'Air Navigation & WPC RTR(A) Briefing',
+    category: 'Cockpit & Sim',
+    tag: 'Charts & E6B',
+    image: '/images/bento-sq-8.webp',
+    alt: 'Indian student pilot wearing aviation headset studying sectional navigation chart with E6B flight computer',
+  },
+  {
+    id: 'sq-9',
+    title: 'Single-Engine Trainer Fleet Lineup',
+    category: 'Fleet & Apron',
+    tag: 'Cessna & Diamond',
+    image: '/images/bento-sq-9.webp',
+    alt: 'Lineup of modern white Cessna 172 and Diamond training aircraft parked on flying club apron',
+  },
+  {
+    id: 'sq-10',
+    title: 'Flying Club & Ramp Operations',
+    category: 'Fleet & Apron',
+    tag: 'DGCA Standards',
+    image: '/images/bento-sq-10.webp',
+    alt: 'Commercial and training aircraft fleet at sunny aviation apron',
   },
 ]
 
 const FILTER_TABS: GalleryCategory[] = ['All', 'Cadet Pilots', 'Cockpit & Sim', 'Fleet & Apron']
 
 /**
- * PixelSquad-inspired Asymmetric 2:1 / 1:2 Bento Portfolio Grid with pill filter tabs
- * showcasing real Indian cadet pilots, flight decks, and aircraft training scenes.
+ * Clean 1:1 square portfolio gallery grid with category filter tabs
+ * showcasing 10 high-resolution Indian cadet pilot, cockpit simulator, and fleet photos.
  */
 export function CampusBentoGrid() {
   const [activeTab, setActiveTab] = useState<GalleryCategory>('All')
@@ -109,50 +142,46 @@ export function CampusBentoGrid() {
           ))}
         </div>
 
-        <div className="mt-8 grid gap-5 md:grid-cols-3">
+        <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
           {filtered.map((item) => (
             <div
               key={item.id}
-              className={`group relative overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl ${
-                activeTab === 'All' && item.span === 'wide' ? 'md:col-span-2' : 'md:col-span-1'
-              }`}
+              className="group relative overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
             >
-              <div className="relative h-64 w-full overflow-hidden sm:h-72">
+              <div className="relative aspect-square w-full overflow-hidden bg-slate-100">
                 <Image
                   src={item.image}
                   alt={item.alt}
-                  width={item.width}
-                  height={item.height}
-                  className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                  width={800}
+                  height={800}
+                  sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 20vw"
+                  className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
                 />
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"
+                  className="pointer-events-none absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-slate-950/85 via-slate-950/35 to-transparent"
                 />
-                <span className="absolute left-4 top-4 rounded-full border border-white/25 bg-slate-950/70 px-3 py-1 text-[11px] font-bold text-amber-300 backdrop-blur-md">
+                <span className="absolute left-3 top-3 rounded-full border border-white/25 bg-slate-950/75 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white backdrop-blur-md">
                   {item.tag}
                 </span>
-                <div className="absolute inset-x-4 bottom-4 flex items-end justify-between gap-2 text-white">
-                  <div>
-                    <p className="text-[11px] font-bold uppercase tracking-wider text-sky-300">
-                      {item.category}
-                    </p>
-                    <h3 className="text-base font-extrabold sm:text-lg">{item.title}</h3>
-                  </div>
+                <div className="absolute inset-x-3 bottom-3">
+                  <p className="line-clamp-2 text-xs font-extrabold leading-snug text-white sm:text-sm">
+                    {item.title}
+                  </p>
                 </div>
               </div>
             </div>
           ))}
         </div>
 
-        <div className="mt-8 text-center">
+        <div className="mt-8 flex justify-center">
           <button
             type="button"
-            onClick={() => openDemoBookingModal()}
+            onClick={() => openDemoBookingModal('Dwarka Campus Visit')}
             className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-slate-300 bg-white px-6 text-sm font-bold text-cockpit-navy shadow-sm transition-colors hover:border-slate-400 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-400/60"
           >
-            <span>Visit Dwarka Sector 7 Campus</span>
-            <ArrowRight className="h-4 w-4 text-cockpit-navy" aria-hidden="true" />
+            <span>Schedule a Live Classroom &amp; Simulator Tour</span>
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </button>
         </div>
       </div>

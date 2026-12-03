@@ -126,7 +126,7 @@ export function ProgramHeroSection({
   return (
     <section ref={sectionRef} className="relative overflow-hidden bg-white lg:min-h-[720px]">
       {/* Right-Aligned Background Video Stage (10% top, bottom, left & right white fade) */}
-      <div className="pointer-events-none absolute inset-x-0 bottom-[130px] top-[24px] z-20 hidden overflow-hidden lg:flex lg:items-end lg:justify-end lg:pr-6 xl:pr-10">
+      <div className="pointer-events-none absolute inset-x-0 bottom-[130px] top-[24px] z-10 hidden overflow-hidden lg:flex lg:items-end lg:justify-end lg:pr-6 xl:pr-10">
         <div className="relative aspect-video h-full max-w-[78%] overflow-hidden">
           <video
             ref={desktopVideoRef}
@@ -148,33 +148,34 @@ export function ProgramHeroSection({
                 'linear-gradient(to bottom, #ffffff 0%, rgba(255,255,255,0.68) 4%, rgba(255,255,255,0.22) 7.5%, rgba(255,255,255,0) 10%), linear-gradient(to top, #ffffff 0%, rgba(255,255,255,0.68) 4%, rgba(255,255,255,0.22) 7.5%, rgba(255,255,255,0) 10%), linear-gradient(to right, #ffffff 0%, rgba(255,255,255,0.68) 4%, rgba(255,255,255,0.22) 7.5%, rgba(255,255,255,0) 10%), linear-gradient(to left, #ffffff 0%, rgba(255,255,255,0.68) 4%, rgba(255,255,255,0.22) 7.5%, rgba(255,255,255,0) 10%)',
             }}
           />
-
-          <div className="pointer-events-auto absolute bottom-3 left-1/2 z-30 flex -translate-x-1/2 items-center gap-2.5">
-            <button
-              type="button"
-              onClick={toggleMute}
-              aria-label={muted ? 'Unmute video' : 'Mute video'}
-              className="inline-flex min-h-[48px] items-center gap-1.5 rounded-full border border-white/25 bg-slate-950/75 px-4 text-xs font-bold text-white shadow-lg backdrop-blur-md transition-colors hover:bg-slate-950 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
-            >
-              {muted ? (
-                <VolumeX className="h-4 w-4 text-sky-300" aria-hidden="true" />
-              ) : (
-                <Volume2 className="h-4 w-4 text-emerald-300" aria-hidden="true" />
-              )}
-              <span>{muted ? 'Unmute' : 'Mute'}</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={replayVideos}
-              aria-label="Replay video"
-              className="inline-flex min-h-[48px] items-center gap-1.5 rounded-full border border-white/25 bg-slate-950/75 px-4 text-xs font-bold text-white shadow-lg backdrop-blur-md transition-colors hover:bg-slate-950 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
-            >
-              <RotateCcw className="h-4 w-4 text-amber-300" aria-hidden="true" />
-              <span>Replay</span>
-            </button>
-          </div>
         </div>
+      </div>
+
+      {/* Desktop Mute & Replay Controls above grid (z-40) */}
+      <div className="pointer-events-auto absolute bottom-[142px] right-[26%] z-40 hidden items-center gap-2.5 lg:flex">
+        <button
+          type="button"
+          onClick={toggleMute}
+          aria-label={muted ? 'Unmute video' : 'Mute video'}
+          className="inline-flex min-h-[48px] cursor-pointer items-center gap-1.5 rounded-full border border-white/25 bg-slate-950/75 px-4 text-xs font-bold text-white shadow-lg backdrop-blur-md transition-colors hover:bg-slate-950 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
+        >
+          {muted ? (
+            <VolumeX className="h-4 w-4 text-sky-300" aria-hidden="true" />
+          ) : (
+            <Volume2 className="h-4 w-4 text-emerald-300" aria-hidden="true" />
+          )}
+          <span>{muted ? 'Unmute' : 'Mute'}</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={replayVideos}
+          aria-label="Replay video"
+          className="inline-flex min-h-[48px] cursor-pointer items-center gap-1.5 rounded-full border border-white/25 bg-slate-950/75 px-4 text-xs font-bold text-white shadow-lg backdrop-blur-md transition-colors hover:bg-slate-950 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
+        >
+          <RotateCcw className="h-4 w-4 text-amber-300" aria-hidden="true" />
+          <span>Replay</span>
+        </button>
       </div>
 
       <div

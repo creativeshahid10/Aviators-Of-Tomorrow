@@ -2,6 +2,7 @@ import { ArrowRight, CheckCircle2, Compass, GraduationCap } from 'lucide-react'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { SimulatorGuideHero } from '@/components/programs/SimulatorGuideHero'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { FaqAccordion } from '@/components/ui/FaqAccordion'
 import { LeadInquiryForm } from '@/components/ui/LeadInquiryForm'
@@ -44,59 +45,63 @@ export default async function PilotGuideDetailPage({ params }: PilotGuideDetailP
 
   return (
     <>
-      <section className="relative overflow-x-hidden border-b border-slate-200/80 bg-white pb-12 pt-20 text-cockpit-navy sm:pb-16 md:pt-24 lg:pt-[108px]">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,rgba(14,165,233,0.09),rgba(245,158,11,0.05)_42%,transparent_72%)]"
-        />
-        <div className="relative mx-auto max-w-[1480px] px-4 sm:px-6 lg:px-8">
-          <Breadcrumbs
-            tone="light"
-            items={[
-              { name: 'Home', path: '/' },
-              { name: 'Pilot Guide', path: '/pilot-guide' },
-              { name: guide.title, path: guide.path },
-            ]}
+      {guide.slug === 'flight-simulator-training-cpl' ? (
+        <SimulatorGuideHero guide={guide} />
+      ) : (
+        <section className="relative overflow-x-hidden border-b border-slate-200/80 bg-white pb-12 pt-20 text-cockpit-navy sm:pb-16 md:pt-24 lg:pt-[108px]">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,rgba(14,165,233,0.09),rgba(245,158,11,0.05)_42%,transparent_72%)]"
           />
+          <div className="relative mx-auto max-w-[1480px] px-4 sm:px-6 lg:px-8">
+            <Breadcrumbs
+              tone="light"
+              items={[
+                { name: 'Home', path: '/' },
+                { name: 'Pilot Guide', path: '/pilot-guide' },
+                { name: guide.title, path: guide.path },
+              ]}
+            />
 
-          <div className="mt-4 grid items-start gap-10 lg:grid-cols-12">
-            <div className="min-w-0 space-y-5 lg:col-span-7">
-              <span className="inline-flex max-w-full flex-wrap items-center gap-2 rounded-full bg-hero-pill px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-wider text-cockpit-navy">
-                <Compass className="h-3.5 w-3.5 text-sky-700" aria-hidden="true" />
-                AOT OFFICIAL PILOT GUIDANCE • 2026
-              </span>
+            <div className="mt-4 grid items-start gap-10 lg:grid-cols-12">
+              <div className="min-w-0 space-y-5 lg:col-span-7">
+                <span className="inline-flex max-w-full flex-wrap items-center gap-2 rounded-full bg-hero-pill px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-wider text-cockpit-navy">
+                  <Compass className="h-3.5 w-3.5 text-sky-700" aria-hidden="true" />
+                  AOT OFFICIAL PILOT GUIDANCE • 2026
+                </span>
 
-              <h1 className="text-3xl font-extrabold leading-[1.12] tracking-[-0.02em] text-cockpit-navy sm:text-5xl">
-                {guide.title}
-              </h1>
+                <h1 className="text-3xl font-extrabold leading-[1.12] tracking-[-0.02em] text-cockpit-navy sm:text-5xl">
+                  {guide.title}
+                </h1>
 
-              {/* AEO Direct Answer Card */}
-              <div className="rounded-2xl border border-slate-200 bg-white/95 p-5 shadow-lg backdrop-blur-md">
-                <p className="text-xs font-extrabold uppercase tracking-wider text-sky-800">
-                  Direct Answer
-                </p>
-                <p className="mt-2 text-sm leading-relaxed text-slate-700 sm:text-base">
-                  {guide.directAnswer}
-                </p>
+                {/* AEO Direct Answer Card */}
+                <div className="rounded-2xl border border-slate-200 bg-white/95 p-5 shadow-lg backdrop-blur-md">
+                  <p className="text-xs font-extrabold uppercase tracking-wider text-sky-800">
+                    Direct Answer
+                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-slate-700 sm:text-base">
+                    {guide.directAnswer}
+                  </p>
+                </div>
+
+                <ProgramActionButtons
+                  tone="light"
+                  programName="DGCA CPL Ground Classes"
+                  voiceQuestion={`Can you explain ${guide.title}?`}
+                />
               </div>
 
-              <ProgramActionButtons
-                tone="light"
-                programName="DGCA CPL Ground Classes"
-                voiceQuestion={`Can you explain ${guide.title}?`}
-              />
-            </div>
-
-            <div className="lg:col-span-5">
-              <LeadInquiryForm
-                source={`guide_${guide.slug}`}
-                title="Get Personalized Pilot Roadmap"
-                subtitle="Free 1-on-1 counseling on Class 12 eligibility, NIOS bridge exams, medicals & DGCA ground classes."
-              />
+              <div className="lg:col-span-5">
+                <LeadInquiryForm
+                  source={`guide_${guide.slug}`}
+                  title="Get Personalized Pilot Roadmap"
+                  subtitle="Free 1-on-1 counseling on Class 12 eligibility, NIOS bridge exams, medicals & DGCA ground classes."
+                />
+              </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       <section className="bg-white py-14 sm:py-16">
         <div className="mx-auto max-w-[1480px] space-y-12 px-4 sm:px-6 lg:px-8">
