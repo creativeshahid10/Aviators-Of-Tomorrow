@@ -12,7 +12,7 @@ const SECTIONS: PolicySectionItem[] = [
   {
     heading: '1. Stage 1 Immediate Class XII Admission Waiver',
     body: [
-      'Against our base 6-subject DGCA CPL Ground School + 20 hours simulator fee of ₹2,90,000 (before applicable taxes), verified Class XII percentage unlocks immediate tuition waivers at admission: Above 90% (₹70,000 Off / ₹2,20,000 net), 80%–90% (₹60,000 Off / ₹2,30,000 net), 70%–80% (₹50,000 Off / ₹2,40,000 net), and 60%–70% (₹40,000 Off / ₹2,50,000 net).',
+      'Against our base 6-subject DGCA CPL Ground School + 30 hours simulator fee of ₹2,90,000 (before applicable taxes), verified Class XII percentage unlocks immediate tuition waivers at admission: Above 90% (₹70,000 Off / ₹2,20,000 net), 80%–90% (₹60,000 Off / ₹2,30,000 net), 70%–80% (₹50,000 Off / ₹2,40,000 net), and 60%–70% (₹40,000 Off / ₹2,50,000 net).',
       'Original Class XII mark sheet verification must be completed prior to net fee adjustment. Scholarships are deducted upfront rather than deferred as post-course cashbacks.',
     ],
   },

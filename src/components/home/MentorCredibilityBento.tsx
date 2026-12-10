@@ -6,14 +6,14 @@ import { SITE_CONFIG } from '@/lib/constants/site'
 import { buildPersonSchema } from '@/lib/seo/schema'
 
 const BADGE_PILLS = [
-  '30+ Yrs Airline Experience',
+  '35+ Yrs Airline Experience',
   '100,000+ Consolidated Flight Hours',
   '10 Students Per Batch',
 ]
 
 const ACHIEVEMENTS = [
   '98%+ DGCA Ground Track Record',
-  '20 Hours Simulator Training Included',
+  '30 Hours Simulator Training Included',
   '100% Flight Scholarship Pathway (Written Deed)',
   '100% Airline Placement & Career Assistance*',
 ]

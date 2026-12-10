@@ -14,12 +14,12 @@ interface LeadInquiryFormProps {
 }
 
 const PROGRAM_OPTIONS = [
-  'DGCA CPL Ground Classes (All 6 Subjects + 20h Sim)',
+  'DGCA CPL Ground Classes (All 6 Subjects + 30h Sim)',
   'DGCA Air Navigation',
   'DGCA Aviation Meteorology',
   'DGCA Air Regulations',
   'DGCA Technical General & Specific',
-  'WPC RTR(A) Radio Telephony',
+  'RTR(A) Radio Telephony',
   'IndiGo Cadet Pilot Programme',
   'Air India & Akasa CPP Prep',
   'ADAPT / COMPASS / CUT-E Prep',
@@ -32,7 +32,7 @@ export function LeadInquiryForm({
   defaultProgram = PROGRAM_OPTIONS[0],
   source = 'authority_page_inquiry',
   title = 'Request Syllabus & Scholarship Breakdown',
-  subtitle = 'Get exact batch dates (1st of every month), Class XII waiver slab, and counselor callback.',
+  subtitle = 'Get upcoming batch details, Class XII waiver slab, and counselor callback.',
 }: LeadInquiryFormProps) {
   const options = PROGRAM_OPTIONS.includes(defaultProgram)
     ? PROGRAM_OPTIONS

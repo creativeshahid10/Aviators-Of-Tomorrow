@@ -14,7 +14,7 @@ import { buildPersonSchema } from '@/lib/seo/schema'
 export const metadata = buildRouteMetadata({
   title: 'Faculty & Airline Captain Mentors | Aviators Of Tomorrow',
   description:
-    'Meet the Airline Captains & DGCA ground instructors mentoring 10-student micro batches at Aviators Of Tomorrow with 30+ yrs experience.',
+    'Meet the Airline Captains & DGCA ground instructors mentoring 10-student micro batches at Aviators Of Tomorrow with 35+ yrs experience.',
   path: '/faculty-and-mentors',
 })
 
@@ -76,7 +76,7 @@ export default function FacultyAndMentorsPage() {
             tone="light"
             eyebrow="SENIOR INSTRUCTIONAL COMMAND"
             title="Subject-Matter Experts & Flight Mentors"
-            description="Verified instructors guiding Navigation, Aviation Meteorology, Air Regulations, Technical Papers, WPC RTR(A) & Airline Cadet interviews."
+            description="Verified instructors guiding Navigation, Aviation Meteorology, Air Regulations, Technical Papers, RTR(A) & Airline Cadet interviews."
           />
 
           <div className="grid gap-8 lg:grid-cols-2">

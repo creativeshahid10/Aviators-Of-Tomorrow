@@ -109,7 +109,7 @@ export default async function ProgramDetailPage({ params }: ProgramDetailProps) 
                     AOT PROGRESSIVE SCHOLARSHIP 2026–2027
                   </span>
                   <h2 className="mt-1 text-2xl font-black text-cockpit-navy">
-                    Immediate Class XII Fee Waiver (₹2,90,000 Complete 6-Subject CPL + 20h Sim)
+                    Immediate Class XII Fee Waiver (₹2,90,000 Complete 6-Subject CPL + 30h Sim)
                   </h2>
                 </div>
                 <Link

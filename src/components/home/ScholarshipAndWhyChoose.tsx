@@ -27,13 +27,13 @@ const WHY_CARDS = [
     tone: 'bg-sky-50 text-sky-800',
   },
   {
-    title: '30+ Yrs Airline Captains',
+    title: '35+ Yrs Airline Captains',
     desc: '100,000+ consolidated flying hours guiding your concepts.',
     icon: Award,
     tone: 'bg-amber-50 text-amber-800',
   },
   {
-    title: '20 Hrs Simulator Included',
+    title: '30 Hrs Simulator Included',
     desc: 'Hands-on cockpit orientation inside our CPL programme.',
     icon: Plane,
     tone: 'bg-emerald-50 text-emerald-800',
@@ -119,32 +119,21 @@ export function ScholarshipAndWhyChoose() {
 
         {/* Official AOT Progressive Scholarship 2026–2027 Breakdown */}
         <div id="scholarship-block" className="border-t border-slate-100 pt-10">
-          <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-center lg:gap-6">
-            <div className="min-w-0 flex-1 space-y-2">
-              <div className="inline-flex items-center gap-2 rounded-full border border-[#D4E2F1] bg-white px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-cockpit-navy shadow-sm sm:text-xs">
-                <GraduationCap className="h-4 w-4 shrink-0 text-cockpit-navy" aria-hidden="true" />
-                <span>AOT PROGRESSIVE SCHOLARSHIP 2026 – 2027</span>
-              </div>
-
-              <h2 className="text-2xl font-black tracking-tight text-[#0F172A] sm:text-3xl lg:whitespace-nowrap lg:text-[30px] xl:text-[36px]">
-                Get Your <span className="text-[#0D4E9C]">Scholarship</span> at Admission — Not
-                After Waiting Years
-              </h2>
-
-              <p className="max-w-3xl text-sm leading-relaxed text-slate-700 sm:text-[15px]">
-                Your Class XII marks unlock immediate ground-school fee waivers up to ₹70,000, and
-                top DGCA performance unlocks up to 100% flight-training sponsorship.
-              </p>
+          <div className="space-y-2">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#D4E2F1] bg-white px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-cockpit-navy shadow-sm sm:text-xs">
+              <GraduationCap className="h-4 w-4 shrink-0 text-cockpit-navy" aria-hidden="true" />
+              <span>AOT PROGRESSIVE SCHOLARSHIP 2026 – 2027</span>
             </div>
 
-            <div className="shrink-0 rounded-2xl border border-[#F3DC99] bg-gradient-to-b from-[#FEF6DB] to-[#FDEAA8] px-5 py-2.5 text-center shadow-[0_10px_24px_-10px_rgba(245,158,11,0.35)]">
-              <p className="text-[10px] font-extrabold uppercase tracking-wider text-[#784A04]">
-                Base 6-Subject Fee
-              </p>
-              <p className="mt-0.5 text-2xl font-black tracking-tight text-cockpit-navy sm:text-[26px]">
-                {formatINR(SITE_CONFIG.scholarship.baseFeeInr)}
-              </p>
-            </div>
+            <h2 className="text-2xl font-black tracking-tight text-[#0F172A] sm:text-3xl lg:whitespace-nowrap lg:text-[30px] xl:text-[36px]">
+              Get Your <span className="text-[#0D4E9C]">Scholarship</span> at Admission — Not
+              After Waiting Years
+            </h2>
+
+            <p className="max-w-3xl text-sm leading-relaxed text-slate-700 sm:text-[15px]">
+              Your Class XII marks unlock immediate ground-school fee waivers up to ₹70,000, and
+              top DGCA performance unlocks up to 100% flight-training sponsorship.
+            </p>
           </div>
 
           <div className="mt-5 grid gap-5 lg:grid-cols-12 lg:items-stretch">
@@ -154,13 +143,18 @@ export function ScholarshipAndWhyChoose() {
                 id="scholarship-stage1-card"
                 className="flex flex-1 flex-col justify-between rounded-2xl border border-slate-200/80 bg-white p-4 shadow-[0_10px_28px_-12px_rgba(15,23,42,0.08)] sm:p-5"
               >
-                <div className="flex items-center gap-3">
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-cockpit-navy text-[#F59E0B] shadow-sm">
-                    <Trophy className="h-4 w-4" aria-hidden="true" />
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex items-center gap-3">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-cockpit-navy text-[#F59E0B] shadow-sm">
+                      <Trophy className="h-4 w-4" aria-hidden="true" />
+                    </span>
+                    <h3 className="text-xs font-extrabold uppercase tracking-wider text-[#0F172A] sm:text-[13px]">
+                      Stage 1 · Immediate Admission Scholarship (Class XII Marks)
+                    </h3>
+                  </div>
+                  <span className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-semibold text-slate-700">
+                    Base 6-Subject Fee: {formatINR(SITE_CONFIG.scholarship.baseFeeInr)}
                   </span>
-                  <h3 className="text-xs font-extrabold uppercase tracking-wider text-[#0F172A] sm:text-[13px]">
-                    Stage 1 · Immediate Admission Scholarship (Class XII Marks)
-                  </h3>
                 </div>
 
                 <div className="mt-3 overflow-x-auto rounded-xl border border-slate-200/90">

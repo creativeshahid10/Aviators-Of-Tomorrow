@@ -175,7 +175,7 @@ export function SimulatorGuideHero({ guide }: { guide: PilotGuidePage }) {
           <div className="relative z-30 max-w-lg min-w-0 space-y-4 lg:col-span-5">
             <div className="inline-flex max-w-full flex-wrap items-center gap-2 rounded-full bg-hero-pill px-3.5 py-1.5 text-[10px] font-bold uppercase tracking-[0.03em] text-cockpit-navy sm:px-4 sm:text-xs sm:tracking-[0.04em]">
               <Compass className="h-3.5 w-3.5 text-sky-700" aria-hidden="true" />
-              <span>20 HRS SIMULATOR • DWARKA &amp; LIVE</span>
+              <span>30 HRS SIMULATOR • DWARKA &amp; LIVE</span>
             </div>
 
             <h1 className="text-3xl font-extrabold leading-[1.12] tracking-[-0.02em] text-cockpit-navy sm:text-4xl lg:text-[42px]">
@@ -186,7 +186,7 @@ export function SimulatorGuideHero({ guide }: { guide: PilotGuidePage }) {
             </h1>
 
             <p className="max-w-md text-sm leading-relaxed text-slate-700 sm:text-base">
-              20 hours of glass-cockpit &amp; instrument orientation integrated with all 6 DGCA CPL
+              30 hours of glass-cockpit &amp; instrument orientation integrated with all 6 DGCA CPL
               subjects in 10-student batches.
             </p>
 
@@ -244,7 +244,7 @@ export function SimulatorGuideHero({ guide }: { guide: PilotGuidePage }) {
             </span>
             <div>
               <p className="text-sm font-extrabold text-cockpit-navy sm:text-base">
-                Need 20-Hr Simulator &amp; Ground School Guidance?
+                Need 30-Hr Simulator &amp; Ground School Guidance?
               </p>
               <p className="text-xs text-slate-700 sm:text-sm">
                 Speak to our Dwarka Sector 7 counselors for 12th eligibility, Class 2 Medicals &amp;

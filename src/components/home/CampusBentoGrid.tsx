@@ -28,7 +28,7 @@ const BENTO_ITEMS: BentoItem[] = [
   },
   {
     id: 'sq-2',
-    title: '20-Hour Glass Cockpit Simulator',
+    title: '30-Hour Glass Cockpit Simulator',
     category: 'Cockpit & Sim',
     tag: 'Included in Course',
     image: '/images/bento-sq-2.webp',
@@ -76,7 +76,7 @@ const BENTO_ITEMS: BentoItem[] = [
   },
   {
     id: 'sq-8',
-    title: 'Air Navigation & WPC RTR(A) Briefing',
+    title: 'Air Navigation & RTR(A) Briefing',
     category: 'Cockpit & Sim',
     tag: 'Charts & E6B',
     image: '/images/bento-sq-8.webp',
@@ -122,7 +122,7 @@ export function CampusBentoGrid() {
           align="center"
           eyebrow="REAL STUDENT PILOTS & COCKPIT TRAINING"
           title="Inside the Aviators Of Tomorrow Experience"
-          description="From Dwarka ground school classrooms and 20-hour cockpit simulators to solo cross-country flights."
+          description="From Dwarka ground school classrooms and 30-hour cockpit simulators to solo cross-country flights."
         />
 
         <div className="mt-6 flex flex-wrap items-center justify-center gap-2">

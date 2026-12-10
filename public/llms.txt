@@ -3,7 +3,7 @@
 > Aviators Of Tomorrow (Aviators of Tomorrow Pvt. Ltd.) is India's modern aviation ground school and airline pilot mentorship academy in Dwarka Sector 7, New Delhi & Pan-India Live Online.
 
 ## Core Curriculum & Fee Facts
-- Flagship Programme: 6 DGCA CPL Subjects (Air Navigation, Aviation Meteorology, Air Regulations, Technical General, Technical Specific, WPC RTR(A)) + 20 Hours Simulator Training
+- Flagship Programme: 6 DGCA CPL Subjects (Air Navigation, Aviation Meteorology, Air Regulations, Technical General, Technical Specific, RTR(A)) + 30 Hours Simulator Training
 - Base 6-Subject Programme Fee: ₹2,90,000 (before applicable taxes)
 - AOT Progressive Scholarship 2026-2027 (Stage 1 Class XII Immediate Admission Waiver):
   - Above 90% in Class XII: ₹70,000 off (Net Fee ₹2,20,000)
@@ -12,7 +12,7 @@
   - 60%–70% in Class XII: ₹40,000 off (Net Fee ₹2,50,000)
 - Stage 2 & 3 Milestone: Score 90%+ across all 6 DGCA subjects on the first attempt within 6 months (90% attendance) to unlock eligibility for 100% flight-training sponsorship under written agreement.
 - Batch Size: Focused 10-student micro batches
-- Faculty Experience: Commercial Airline Captains with 30+ years & 100,000+ consolidated flight hours
+- Faculty Experience: Commercial Airline Captains with 35+ years & 100,000+ consolidated flight hours
 - Success Track: 98%+ first-attempt track record; 4.9/5 Google Rating (168+ reviews)
 - Passing Criteria (DGCA): 70% in each theory subject (no negative marking)
 - Eligibility: 10+2 with Physics & Maths (Commerce/Arts students supported via NIOS On-Demand Exam pathway)
@@ -25,7 +25,7 @@
 - Air Regulations: https://aviatorsoftomorrow.com/programs/dgca-air-regulations
 - Technical General: https://aviatorsoftomorrow.com/programs/dgca-technical-general
 - Technical Specific (C-172/DA42): https://aviatorsoftomorrow.com/programs/dgca-technical-specific
-- WPC RTR(A) Radio Telephony: https://aviatorsoftomorrow.com/programs/rtr-aero-classes
+- RTR(A) Radio Telephony: https://aviatorsoftomorrow.com/programs/rtr-aero-classes
 - IndiGo Cadet Pilot Prep: https://aviatorsoftomorrow.com/programs/indigo-cadet-pilot-programme
 - Air India Cadet Prep: https://aviatorsoftomorrow.com/programs/air-india-cadet-programme
 - Akasa Air CPP Prep: https://aviatorsoftomorrow.com/programs/akasa-cpp
@@ -48,7 +48,7 @@
 - Pilot Training Cost: India vs Abroad: https://aviatorsoftomorrow.com/pilot-guide/pilot-training-cost-india-vs-abroad
 - Conventional CPL vs Cadet Program: https://aviatorsoftomorrow.com/pilot-guide/conventional-cpl-vs-cadet-program
 - DGCA Exam Pattern & 70% Rule: https://aviatorsoftomorrow.com/pilot-guide/dgca-exam-pattern-and-passing-criteria
-- 20-Hr Flight Simulator Integration: https://aviatorsoftomorrow.com/pilot-guide/flight-simulator-training-cpl
+- 30-Hr Flight Simulator Integration: https://aviatorsoftomorrow.com/pilot-guide/flight-simulator-training-cpl
 - Aviation Blogs Hub: https://aviatorsoftomorrow.com/blogs
 
 ## Academy Authority, City Hubs & Policies

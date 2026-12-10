@@ -187,7 +187,7 @@ export function HeroSection() {
             </h1>
 
             <p className="max-w-xl text-base leading-relaxed text-slate-700 sm:text-lg">
-              Master all 6 DGCA subjects, 20 hours of simulator training &amp; airline cadet
+              Master all 6 DGCA subjects, 30 hours of simulator training &amp; airline cadet
               preparation in focused {SITE_CONFIG.stats.batchSize} micro batches. Up to 100%
               Progressive Scholarship available.
             </p>

@@ -13,7 +13,7 @@ const SECTIONS: PolicySectionItem[] = [
   {
     heading: '1. Ground School Scope & Regulatory Compliance',
     body: [
-      `${SITE_CONFIG.legalName} provides structured DGCA ground theory classes, WPC RTR(A) coaching, 20 hours of simulator orientation, and Airline Cadet selection preparation at ${SITE_CONFIG.address} and via official Live Online batches.`,
+      `${SITE_CONFIG.legalName} provides structured DGCA ground theory classes, RTR(A) coaching, 30 hours of simulator orientation, and Airline Cadet selection preparation at ${SITE_CONFIG.address} and via official Live Online batches.`,
       'Final pilot licenses, Computer Numbers, Class 1/2 medical clearances, and flying hours are governed independently by the Directorate General of Civil Aviation (DGCA), WPC Ministry, and approved Flying Training Organisations (FTOs).',
     ],
   },

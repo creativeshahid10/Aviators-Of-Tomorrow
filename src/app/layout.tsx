@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     template: '%s | Aviators Of Tomorrow',
   },
   description:
-    'Clear DGCA CPL Ground Exams on your 1st attempt with Airline Captains in Dwarka Delhi & Live Online. Up to 100% Progressive Scholarship & 20 Hrs Simulator.',
+    'Clear DGCA CPL Ground Exams on your 1st attempt with Airline Captains in Dwarka Delhi & Live Online. Up to 100% Progressive Scholarship & 30 Hrs Simulator.',
   icons: {
     icon: '/images/aot-icon.webp',
     apple: '/images/aot-icon.webp',

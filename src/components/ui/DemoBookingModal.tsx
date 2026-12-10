@@ -1,6 +1,6 @@
 'use client'
 
-import { CalendarCheck2, CheckCircle2, Loader2, Send, X } from 'lucide-react'
+import { CheckCircle2, Loader2, Send, X } from 'lucide-react'
 import { useEffect, useState, type FormEvent } from 'react'
 import { FlatInput } from '@/components/ui/FlatInput'
 import { GoldCtaButton } from '@/components/ui/GoldCtaButton'
@@ -127,13 +127,9 @@ export function DemoBookingModal() {
         </button>
 
         <div className="pr-12">
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-sky-200 bg-sky-50 px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-sky-900">
-            <CalendarCheck2 className="h-3.5 w-3.5 text-amber-600" aria-hidden="true" />
-            Next Batch: {SITE_CONFIG.nextBatchRule} • 10 Students/Batch
-          </span>
           <h2
             id="demo-modal-title"
-            className="mt-3 text-2xl font-black tracking-tight text-cockpit-navy"
+            className="text-2xl font-black tracking-tight text-cockpit-navy"
           >
             Book Your Free Demo Class
           </h2>
@@ -178,7 +174,7 @@ export function DemoBookingModal() {
               className="min-h-[48px] w-full rounded-xl border border-slate-300 bg-white px-4 text-sm font-semibold text-cockpit-navy focus:border-transparent focus:outline-none focus:ring-2 focus:ring-cyan-500"
             >
               <option value="DGCA CPL Ground Classes">
-                DGCA CPL Ground Classes (All 6 Subjects + 20h Sim)
+                DGCA CPL Ground Classes (All 6 Subjects + 30h Sim)
               </option>
               <option value="IndiGo Cadet Pilot Programme">
                 IndiGo Cadet Pilot Programme Prep
@@ -186,8 +182,8 @@ export function DemoBookingModal() {
               <option value="Air India & Akasa CPP Prep">
                 Air India &amp; Akasa Cadet Prep
               </option>
-              <option value="WPC RTR(A) Radio Telephony">
-                WPC RTR(A) Radio Telephony
+              <option value="RTR(A) Radio Telephony">
+                RTR(A) Radio Telephony
               </option>
               <option value="Foreign CPL Conversion">Foreign CPL Conversion</option>
             </select>

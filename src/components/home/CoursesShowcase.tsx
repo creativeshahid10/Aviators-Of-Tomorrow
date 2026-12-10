@@ -5,8 +5,8 @@ import { SectionHeading } from '@/components/ui/SectionHeading'
 const SHOWCASE_CARDS = [
   {
     title: 'DGCA CPL Ground School',
-    subtitle: 'All 6 Subjects • 20 Hrs Simulator • Weekly CBT Mocks',
-    duration: '3–4 Months',
+    subtitle: 'All 6 Subjects • 30 Hrs Simulator • Weekly CBT Mocks',
+    duration: '6–8 Months',
     href: '/programs/dgca-cpl-ground-classes',
     icon: Compass,
     iconBg: 'bg-sky-50 text-sky-800 border-sky-200',
@@ -32,7 +32,7 @@ const SHOWCASE_CARDS = [
   },
   {
     title: 'IndiGo & Air India Cadet',
-    subtitle: 'ADAPT, COMPASS, CUT-E, Psychometrics & Captain Mock Boards',
+    subtitle: 'Psychometry, ADAPT / COMPASS / CUT-E, Group Discussion (GD) & Personal Interview (PI)',
     duration: '6–8 Weeks',
     href: '/programs/indigo-cadet-pilot-programme',
     icon: Scale,
@@ -40,7 +40,7 @@ const SHOWCASE_CARDS = [
     glow: 'from-indigo-100/70 via-transparent to-transparent',
   },
   {
-    title: 'WPC RTR(A) Radio Prep',
+    title: 'RTR(A) Radio Prep',
     subtitle: 'Part 1 ATC Transmission Simulation & Part 2 Viva Prep',
     duration: '4 Weeks',
     href: '/programs/rtr-aero-classes',
@@ -60,7 +60,7 @@ export function CoursesShowcase() {
             tone="light"
             eyebrow="OUR PROGRAMS"
             title="Courses That Shape Your Cockpit Career"
-            description="Targeted DGCA theory coaching, Airline Cadet prep, and WPC Radio Telephony led by Airline Commanders."
+            description="Targeted DGCA concept-based coaching of subjects along with practical application of knowledge in the simulator cockpit, Airline Cadet Preparation & Radio Telephony led by Airline Captains."
           />
 
           <Link

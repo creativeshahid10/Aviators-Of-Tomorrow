@@ -27,9 +27,17 @@ const FLAGSHIP_TAGS = [
   'Air Regulations',
   'Technical General',
   'Technical Specific',
-  'WPC RTR(A)',
-  '20 Hrs Simulator',
+  'RTR(A)',
   'Weekly CBT Mocks',
+]
+
+const INCLUSION_TAGS = [
+  '30 Hrs SIMULATOR',
+  'Group Discussion (GD)',
+  'Personal Interview (PI)',
+  'ADAPT / COMPASS / CUT-E',
+  'Cadet Pilot Preparation',
+  'Airline Preparation',
 ]
 
 /**
@@ -110,42 +118,58 @@ export function FlagshipCourseBlock() {
   }
 
   return (
-    <section ref={sectionRef} id="flagship" className="scroll-mt-24 bg-white py-12 sm:py-16">
+    <section ref={sectionRef} id="flagship" className="scroll-mt-24 bg-white py-5 sm:py-8">
       <div className="mx-auto max-w-[1480px] px-4 sm:px-6 lg:px-8">
-        <div className="cockpit-grid-pattern relative overflow-hidden rounded-[24px] border border-slate-700/60 bg-cockpit-navy p-6 text-white shadow-2xl sm:p-10 lg:p-14">
-          <div className="grid items-center gap-10 lg:grid-cols-12">
+        <div className="cockpit-grid-pattern relative overflow-hidden rounded-[24px] border border-slate-700/60 bg-cockpit-navy p-4 text-white shadow-2xl sm:p-6 lg:px-9 lg:py-7">
+          <div className="grid items-center gap-5 lg:grid-cols-12 lg:gap-7">
             {/* Left Specs & Bento Column */}
-            <div className="space-y-6 lg:col-span-6">
-              <span className="inline-flex items-center gap-2 rounded-full border border-sky-400/40 bg-sky-500/15 px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-sky-300">
+            <div className="space-y-3 lg:col-span-7">
+              <span className="inline-flex items-center gap-2 rounded-full border border-sky-400/40 bg-sky-500/15 px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-sky-300">
                 MOST IN-DEMAND PROGRAMME • ALL 6 SUBJECTS
               </span>
 
-              <div className="space-y-2">
-                <h2 className="text-3xl font-black tracking-tight text-white sm:text-4xl">
-                  DGCA CPL Ground School + 20 Hrs Simulator
+              <div className="space-y-1">
+                <h2 className="text-2xl font-black leading-tight tracking-tight text-white sm:text-3xl lg:text-[34px]">
+                  DGCA CPL Ground School
                 </h2>
-                <p className="text-base leading-relaxed text-slate-200">
+                <p className="text-sm leading-snug text-slate-200 sm:text-[15px]">
                   Complete 6-subject DGCA classroom &amp; live online programme with immediate Class
                   XII admission scholarship and pathway to a 100% flight-training scholarship.
                 </p>
               </div>
 
-              <div className="flex flex-wrap gap-2">
+              <div className="flex flex-wrap gap-1.5">
                 {FLAGSHIP_TAGS.map((tag) => (
                   <span
                     key={tag}
-                    className="rounded-lg border border-slate-700 bg-slate-900/90 px-3 py-1.5 text-xs font-semibold text-slate-100"
+                    className="rounded-lg border border-slate-700 bg-slate-900/90 px-2.5 py-1 text-[11px] font-semibold text-slate-100"
                   >
                     {tag}
                   </span>
                 ))}
               </div>
 
+              <div className="space-y-1.5">
+                <p className="text-xs font-bold tracking-wide text-slate-200">
+                  Inclusions: Exposure to
+                </p>
+                <div className="flex flex-wrap gap-1.5">
+                  {INCLUSION_TAGS.map((item) => (
+                    <span
+                      key={item}
+                      className="rounded-full border border-slate-700 bg-slate-900/90 px-3 py-1 text-[11px] font-semibold text-slate-100"
+                    >
+                      {item}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
               {/* 2x2 Bento Spec Grid */}
-              <div className="grid gap-3 sm:grid-cols-2">
-                <div className="flex items-start gap-3 rounded-xl border border-slate-700/80 bg-slate-900/80 p-3.5">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-amber-500/15 text-amber-300">
-                    <IndianRupee className="h-5 w-5" aria-hidden="true" />
+              <div className="grid gap-2.5 sm:grid-cols-2">
+                <div className="flex items-start gap-2.5 rounded-xl border border-slate-700/80 bg-slate-900/80 p-2.5 sm:p-3">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-amber-500/15 text-amber-300">
+                    <IndianRupee className="h-4 w-4" aria-hidden="true" />
                   </span>
                   <div>
                     <p className="text-[11px] font-bold uppercase tracking-wider text-slate-300">
@@ -154,60 +178,62 @@ export function FlagshipCourseBlock() {
                     <p className="text-sm font-extrabold text-white">
                       {formatINR(SITE_CONFIG.scholarship.baseFeeInr)}
                     </p>
-                    <p className="text-xs font-semibold text-amber-300">
-                      From ₹2,20,000 after Class XII scholarship
+                    <p className="mt-0.5 text-sm font-extrabold leading-snug text-amber-300">
+                      From ₹2,20,000 after Class XII Scholarship Discount
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3 rounded-xl border border-slate-700/80 bg-slate-900/80 p-3.5">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-sky-500/15 text-sky-300">
-                    <PlaneTakeoff className="h-5 w-5" aria-hidden="true" />
+                <div className="flex items-start gap-2.5 rounded-xl border border-slate-700/80 bg-slate-900/80 p-2.5 sm:p-3">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-sky-500/15 text-sky-300">
+                    <PlaneTakeoff className="h-4 w-4" aria-hidden="true" />
                   </span>
                   <div>
                     <p className="text-[11px] font-bold uppercase tracking-wider text-slate-300">
                       Simulator Training
                     </p>
-                    <p className="text-sm font-extrabold text-white">20 Hours Included</p>
-                    <p className="text-xs text-slate-200">Cockpit procedures &amp; awareness</p>
+                    <p className="text-sm font-extrabold text-white">30 Hours Included</p>
+                    <p className="text-xs leading-snug text-slate-200">
+                      Cockpit procedures &amp; Practical application of concepts
+                    </p>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3 rounded-xl border border-slate-700/80 bg-slate-900/80 p-3.5">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-emerald-500/15 text-emerald-300">
-                    <Users className="h-5 w-5" aria-hidden="true" />
+                <div className="flex items-start gap-2.5 rounded-xl border border-slate-700/80 bg-slate-900/80 p-2.5 sm:p-3">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-emerald-500/15 text-emerald-300">
+                    <Users className="h-4 w-4" aria-hidden="true" />
                   </span>
                   <div>
                     <p className="text-[11px] font-bold uppercase tracking-wider text-slate-300">
                       Batch Size &amp; Mode
                     </p>
                     <p className="text-sm font-extrabold text-white">Max 10 Students / Batch</p>
-                    <p className="text-xs text-slate-200">Dwarka Offline &amp; Live Online</p>
+                    <p className="text-xs leading-snug text-slate-200">
+                      Dwarka Offline &amp; Live Online
+                    </p>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3 rounded-xl border border-slate-700/80 bg-slate-900/80 p-3.5">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-indigo-500/15 text-indigo-300">
-                    <BookOpen className="h-5 w-5" aria-hidden="true" />
+                <div className="flex items-start gap-2.5 rounded-xl border border-slate-700/80 bg-slate-900/80 p-2.5 sm:p-3">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-indigo-500/15 text-indigo-300">
+                    <BookOpen className="h-4 w-4" aria-hidden="true" />
                   </span>
                   <div>
                     <p className="text-[11px] font-bold uppercase tracking-wider text-slate-300">
-                      Next Cohort
+                      Job Ready Pilot
                     </p>
-                    <p className="text-sm font-extrabold text-white">
-                      {SITE_CONFIG.nextBatchRule}
-                    </p>
-                    <p className="text-xs text-slate-200">100% Job Assistance*</p>
+                    <p className="text-sm font-extrabold text-white">100% Job Assistance*</p>
+                    <p className="text-xs leading-snug text-slate-200">Learn. Grow. Get Hired.</p>
                   </div>
                 </div>
               </div>
 
-              <div className="flex flex-wrap items-center gap-4 pt-1">
+              <div className="flex flex-wrap items-center gap-3 pt-0.5 sm:gap-4">
                 <GoldCtaButton
                   type="button"
                   onClick={() => openDemoBookingModal('DGCA CPL Ground Classes')}
                   size="lg"
-                  className="rounded-full px-8"
+                  className="rounded-full px-5 text-sm sm:px-7 sm:text-base"
                 >
                   <span>Claim Scholarship &amp; Book Demo</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -223,7 +249,7 @@ export function FlagshipCourseBlock() {
             </div>
 
             {/* Right Embedded Video Showcase Player */}
-            <div className="lg:col-span-6">
+            <div className="lg:col-span-5">
               <div className="group relative aspect-video w-full overflow-hidden rounded-[20px] border border-white/15 bg-black shadow-2xl">
                 <video
                   ref={videoRef}
@@ -285,7 +311,7 @@ export function FlagshipCourseBlock() {
                 </div>
               </div>
               <p className="mt-2.5 text-center text-xs font-medium text-slate-300">
-                Official AOT Pilot Briefing • Captain Rohit — DGCA Ground School &amp; 20 Hrs
+                Official AOT Pilot Briefing • Captain Rohit — DGCA Ground School &amp; 30 Hrs
                 Simulator
               </p>
             </div>

@@ -129,7 +129,7 @@ export function ConversionToolsSection({
 
   // 2. Cost & Scholarship Calculator State
   const [marksBand, setMarksBand] = useState<0 | 1 | 2 | 3 | 4>(0)
-  const [flyingTrack, setFlyingTrack] = useState<'india' | 'abroad' | 'cadet'>('india')
+  const [flyingTrack, setFlyingTrack] = useState<'india' | 'abroad'>('india')
   const [includeTypeRating, setIncludeTypeRating] = useState(true)
 
   // 3. DGCA Mock Test Simulator State
@@ -185,9 +185,8 @@ export function ConversionToolsSection({
   const groundFee = scholarshipTier
     ? scholarshipTier.netFeeInr
     : SITE_CONFIG.scholarship.baseFeeInr
-  const flyingEstimate =
-    flyingTrack === 'india' ? 4200000 : flyingTrack === 'abroad' ? 4800000 : 8500000
-  const typeRatingEstimate = includeTypeRating ? (flyingTrack === 'cadet' ? 0 : 1200000) : 0
+  const flyingEstimate = flyingTrack === 'india' ? 4800000 : 4800000
+  const typeRatingEstimate = includeTypeRating ? 1200000 : 0
   const totalBudget = groundFee + flyingEstimate + typeRatingEstimate
 
   const questions = MOCK_BANK[subject]
@@ -310,7 +309,7 @@ export function ConversionToolsSection({
                   {[
                     'DGCA CPL Ground Classes',
                     'IndiGo / Air India / Akasa Cadet Prep',
-                    'WPC RTR(A) Radio Prep',
+                    'RTR(A) Radio Prep',
                     'Foreign CPL Conversion',
                   ].map((prog) => {
                     const selected = targetProgram === prog
@@ -497,12 +496,11 @@ export function ConversionToolsSection({
 
               <div className="space-y-2">
                 <p className="text-sm font-bold text-[#0F172A]">Flying Training Route:</p>
-                <div className="grid grid-cols-3 gap-2.5">
+                <div className="grid grid-cols-2 gap-2.5">
                   {(
                     [
                       ['india', 'India CPL'],
                       ['abroad', 'Abroad CPL'],
-                      ['cadet', 'Cadet CPP'],
                     ] as const
                   ).map(([val, label]) => (
                     <button
@@ -546,7 +544,7 @@ export function ConversionToolsSection({
 
               <div className="space-y-2.5 rounded-2xl border border-[#DCEAF9] bg-[#EDF4FC] p-4 text-sm">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="font-medium text-slate-700">AOT Ground + 20h Sim</span>
+                  <span className="font-medium text-slate-700">AOT Ground + 30h Sim</span>
                   <span className="font-bold text-[#0F172A]">{formatINR(groundFee)}</span>
                 </div>
                 <div className="flex items-center justify-between gap-2">

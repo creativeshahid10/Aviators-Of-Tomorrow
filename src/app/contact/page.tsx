@@ -1,8 +1,7 @@
-import { Clock, Mail, MapPin, Phone } from 'lucide-react'
+import { Clock, ExternalLink, Mail, MapPin, Navigation, Phone } from 'lucide-react'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { FaqAccordion } from '@/components/ui/FaqAccordion'
-import { LeadInquiryForm } from '@/components/ui/LeadInquiryForm'
 import { ProgramActionButtons } from '@/components/ui/ProgramActionButtons'
 import { HOMEPAGE_FAQS } from '@/data/catalog'
 import { SITE_CONFIG } from '@/lib/constants/site'
@@ -47,7 +46,7 @@ export default function ContactPage() {
 
               <p className="max-w-xl text-base leading-relaxed text-slate-700">
                 Book an offline visit at our Dwarka Sector 7 ground school or attend a Pan-India
-                live interactive demo class. Get transparent guidance on all 6 DGCA subjects, 20 hrs
+                live interactive demo class. Get transparent guidance on all 6 DGCA subjects, 30 hrs
                 simulator training, and Class XII scholarship waivers.
               </p>
 
@@ -93,11 +92,51 @@ export default function ContactPage() {
             </div>
 
             <div className="lg:col-span-6">
-              <LeadInquiryForm
-                source="contact_page_form"
-                title="Schedule Center Visit or Free Demo Class"
-                subtitle="Enter your details below — zero spam, direct counselor assistance with Airline Captain mentor scheduling."
-              />
+              <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl">
+                <div className="flex flex-col gap-3 border-b border-slate-200 bg-slate-50/90 p-5 sm:flex-row sm:items-center sm:justify-between">
+                  <div className="min-w-0">
+                    <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-sky-700">
+                      <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
+                      Campus Location Map
+                    </span>
+                    <h2 className="mt-1 text-lg font-extrabold text-cockpit-navy">
+                      {SITE_CONFIG.name} — Dwarka Center
+                    </h2>
+                    <p className="mt-0.5 text-xs leading-relaxed text-slate-700">
+                      {SITE_CONFIG.address}
+                    </p>
+                  </div>
+
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Aviators+Of+Tomorrow+D-406+Ramphal+Chowk+Sector+7+Dwarka+New+Delhi+110077"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-[48px] shrink-0 items-center justify-center gap-2 rounded-xl bg-amber-500 px-4 py-2.5 text-sm font-extrabold text-slate-950 shadow-sm transition-colors hover:bg-amber-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-500"
+                  >
+                    <Navigation className="h-4 w-4" aria-hidden="true" />
+                    <span>Get Directions</span>
+                    <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                  </a>
+                </div>
+
+                <div className="relative h-[360px] w-full bg-slate-100 sm:h-[420px]">
+                  <iframe
+                    title="Aviators Of Tomorrow Campus Location Map"
+                    src="https://maps.google.com/maps?q=Aviators%20Of%20Tomorrow%2C%20D-406%2C%20Ramphal%20Chowk%2C%20Sector%207%20Dwarka%2C%20New%20Delhi%20110077&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                    className="h-full w-full border-0"
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    allowFullScreen
+                  />
+                </div>
+
+                <div className="flex flex-wrap items-center justify-between gap-2 border-t border-slate-200 bg-white px-5 py-3 text-xs text-slate-700">
+                  <span className="font-semibold text-cockpit-navy">
+                    Landmark: Ramphal Chowk, Sector 7 Dwarka (Near Palam &amp; Dwarka Sec-9 Metro)
+                  </span>
+                  <span className="font-medium text-slate-600">Open Mon–Sun • 9 AM – 8 PM</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>

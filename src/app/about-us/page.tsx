@@ -14,7 +14,7 @@ import { formatINR } from '@/lib/utils'
 export const metadata = buildRouteMetadata({
   title: 'About Aviators Of Tomorrow | Dwarka Delhi Ground School',
   description:
-    'Learn about Aviators Of Tomorrow Pvt. Ltd. in Dwarka Sector 7 Delhi: 10-student batches, Airline Captains with 30+ yrs experience & 98%+ track.',
+    'Learn about Aviators Of Tomorrow Pvt. Ltd. in Dwarka Sector 7 Delhi: 10-student batches, Airline Captains with 35+ yrs experience & 98%+ track.',
   path: '/about-us',
 })
 
@@ -27,7 +27,7 @@ const CORE_PILLARS = [
   },
   {
     icon: Award,
-    title: '30+ Yrs Commercial Airline Faculty',
+    title: '35+ Yrs Commercial Airline Faculty',
     detail:
       'Active and retired A320/B737 Commercial Commanders mentor theory subjects alongside practical airline cockpit decision-making.',
   },
@@ -38,7 +38,7 @@ const CORE_PILLARS = [
   },
   {
     icon: Compass,
-    title: '20 Hrs Simulator Included',
+    title: '30 Hrs Simulator Included',
     detail:
       'Hands-on instrument intercepts, checklists & flight procedures integrated with DGCA ground theory before joining any FTO.',
   },
@@ -76,7 +76,7 @@ export default function AboutUsPage() {
                 Aviators Of Tomorrow trains aspiring pilots in Dwarka Sector 7, New Delhi and via
                 two-way Pan-India Live Online batches. Combining a {SITE_CONFIG.stats.passRate}{' '}
                 success track, {SITE_CONFIG.stats.rating}/5 Google rating ({SITE_CONFIG.stats.reviewCount}{' '}
-                reviews), and 20 hours of integrated simulator orientation, we prepare cadets to clear
+                reviews), and 30 hours of integrated simulator orientation, we prepare cadets to clear
                 DGCA exams cleanly on their very first attempt.
               </p>
 

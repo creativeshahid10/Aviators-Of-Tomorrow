@@ -47,7 +47,7 @@ export const PILOT_BLOG_ARTICLES: PilotBlogArticle[] = [
       {
         question: 'In what order should beginners take DGCA CPL papers?',
         answer:
-          'Most mentors recommend attempting Aviation Meteorology, Air Regulations, and Air Navigation first, followed closely by Technical General, Technical Specific, and WPC RTR(A).',
+          'Most mentors recommend attempting Aviation Meteorology, Air Regulations, and Air Navigation first, followed closely by Technical General, Technical Specific, and RTR(A).',
       },
     ],
   },
@@ -71,7 +71,7 @@ export const PILOT_BLOG_ARTICLES: PilotBlogArticle[] = [
       },
       {
         heading: 'Integrate Simulator Intercepts With Radio Aids Theory',
-        body: 'Using Aviators Of Tomorrow 20-hour simulator integration turns abstract VOR radials, RMI indications, and holding entry sectors into intuitive visual cockpit pictures.',
+        body: 'Using Aviators Of Tomorrow 30-hour simulator integration turns abstract VOR radials, RMI indications, and holding entry sectors into intuitive visual cockpit pictures.',
       },
     ],
     faqs: [

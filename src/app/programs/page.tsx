@@ -15,7 +15,7 @@ import { formatINR } from '@/lib/utils'
 export const metadata = buildRouteMetadata({
   title: 'DGCA & Cadet Pilot Programs | Aviators Of Tomorrow',
   description:
-    'Explore all 6 DGCA CPL ground subjects, 20 hrs simulator, IndiGo/Air India/Akasa Cadet Prep & WPC RTR(A) classes at Dwarka Sec 7 & Live Online.',
+    'Explore all 6 DGCA CPL ground subjects, 30 hrs simulator, IndiGo/Air India/Akasa Cadet Prep & RTR(A) classes at Dwarka Sec 7 & Live Online.',
   path: '/programs',
 })
 
@@ -63,7 +63,7 @@ export default async function ProgramsIndexPage() {
               <p className="max-w-2xl text-base leading-relaxed text-slate-700 sm:text-lg">
                 Train in focused {SITE_CONFIG.stats.batchSize} batches directly under Airline
                 Captains ({SITE_CONFIG.stats.experience} experience) at our Dwarka Sector 7 center
-                or via Pan-India two-way Live Online classes. Base 6-subject CPL Ground + 20 hrs
+                or via Pan-India two-way Live Online classes. Base 6-subject CPL Ground + 30 hrs
                 simulator fee: <strong className="text-cockpit-navy">{formatINR(SITE_CONFIG.scholarship.baseFeeInr)}</strong>{' '}
                 with immediate Class XII scholarships up to <strong className="text-emerald-700">₹70,000 off</strong>.
               </p>
@@ -79,7 +79,7 @@ export default async function ProgramsIndexPage() {
                 <div className="rounded-xl border border-slate-200 bg-white/95 p-3.5 shadow-sm">
                   <div className="flex items-center gap-2 text-xs font-bold uppercase text-amber-700">
                     <PlaneTakeoff className="h-4 w-4" aria-hidden="true" />
-                    <span>20 Hrs Simulator</span>
+                    <span>30 Hrs Simulator</span>
                   </div>
                   <p className="mt-1 text-sm font-extrabold text-cockpit-navy">Included in CPL Course</p>
                 </div>

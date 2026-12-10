@@ -11,7 +11,7 @@ const COURSE_LINKS = [
   { label: 'Air Regulations', href: '/programs/dgca-air-regulations' },
   { label: 'Tech General', href: '/programs/dgca-technical-general' },
   { label: 'Tech Specific', href: '/programs/dgca-technical-specific' },
-  { label: 'WPC RTR(A)', href: '/programs/rtr-aero-classes' },
+  { label: 'RTR(A)', href: '/programs/rtr-aero-classes' },
   { label: 'IndiGo Cadet', href: '/programs/indigo-cadet-pilot-programme' },
   { label: 'Air India Cadet', href: '/programs/air-india-cadet-programme' },
   { label: 'Akasa Air CPP', href: '/programs/akasa-cpp' },
@@ -35,7 +35,7 @@ const GUIDE_LINKS = [
   { label: 'India vs Abroad', href: '/pilot-guide/pilot-training-cost-india-vs-abroad' },
   { label: 'CPL vs Cadet', href: '/pilot-guide/conventional-cpl-vs-cadet-program' },
   { label: 'DGCA Exam Rule', href: '/pilot-guide/dgca-exam-pattern-and-passing-criteria' },
-  { label: '20-Hr Simulator', href: '/pilot-guide/flight-simulator-training-cpl' },
+  { label: '30-Hr Simulator', href: '/pilot-guide/flight-simulator-training-cpl' },
 ]
 
 const ACADEMY_TOOL_LINKS = [

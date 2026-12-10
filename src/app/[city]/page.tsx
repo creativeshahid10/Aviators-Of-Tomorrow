@@ -54,11 +54,11 @@ export default async function CityLandingPage({ params }: CityLandingProps) {
     },
     {
       question: `What is the fee and Class XII scholarship for ${hub.city} students?`,
-      answer: `The base 6-subject DGCA CPL Ground + 20-hour simulator fee is ₹2,90,000, with immediate Stage 1 Class XII waivers of ₹40,000 to ₹70,000 off based on board marks (60% to 90%+).`,
+      answer: `The base 6-subject DGCA CPL Ground + 30-hour simulator fee is ₹2,90,000, with immediate Stage 1 Class XII waivers of ₹40,000 to ₹70,000 off based on board marks (60% to 90%+).`,
     },
     {
       question: `When does the next batch start for ${hub.city} pilot aspirants?`,
-      answer: `New 10-student micro batches start on the ${SITE_CONFIG.nextBatchRule} for both Live Online and Delhi offline cohorts, covering Air Navigation, Meteorology, Air Regulations, Technical General/Specific, and WPC RTR(A).`,
+      answer: `New 10-student micro batches start on the ${SITE_CONFIG.nextBatchRule} for both Live Online and Delhi offline cohorts, covering Air Navigation, Meteorology, Air Regulations, Technical General/Specific, and RTR(A).`,
     },
   ]
 
@@ -126,7 +126,7 @@ export default async function CityLandingPage({ params }: CityLandingProps) {
               <LeadInquiryForm
                 source={`city_${hub.slug}`}
                 title={`Book ${hub.city} Counseling / Demo Class`}
-                subtitle={`Check live online & Dwarka hybrid seat availability (Next batch: ${SITE_CONFIG.nextBatchRule}).`}
+                subtitle="Check live online & Dwarka hybrid seat availability and Class XII scholarship eligibility."
               />
             </div>
           </div>
@@ -143,7 +143,7 @@ export default async function CityLandingPage({ params }: CityLandingProps) {
                   AOT PROGRESSIVE SCHOLARSHIP &amp; SIMULATOR ADVANTAGE
                 </span>
                 <h2 className="text-2xl font-black text-cockpit-navy">
-                  All 6 DGCA Subjects + 20 Hrs Simulator • Fee ₹2,90,000
+                  All 6 DGCA Subjects + 30 Hrs Simulator • Fee ₹2,90,000
                 </h2>
                 <p className="text-sm leading-relaxed text-slate-700">
                   Students from {hub.city} receive immediate Class XII admission waivers from

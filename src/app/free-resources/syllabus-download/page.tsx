@@ -12,7 +12,7 @@ import { formatINR } from '@/lib/utils'
 export const metadata = buildRouteMetadata({
   title: 'Download DGCA CPL Syllabus & Fee PDF | Aviators Of Tomorrow',
   description:
-    'Download the official 2026 AOT DGCA CPL 6-subject syllabus, 20 hrs simulator plan & ₹40,000–₹70,000 Class XII scholarship fee guide PDF.',
+    'Download the official 2026 AOT DGCA CPL 6-subject syllabus, 30 hrs simulator plan & ₹40,000–₹70,000 Class XII scholarship fee guide PDF.',
   path: '/free-resources/syllabus-download',
 })
 
@@ -48,7 +48,7 @@ export default function SyllabusDownloadPage() {
               </h1>
 
               <p className="max-w-2xl text-base leading-relaxed text-slate-700 sm:text-lg">
-                Download our complete module guide covering all 6 DGCA theory subjects, 20 hours of
+                Download our complete module guide covering all 6 DGCA theory subjects, 30 hours of
                 integrated simulator orientation, {SITE_CONFIG.stats.batchSize} batch rules, and the{' '}
                 {formatINR(SITE_CONFIG.scholarship.baseFeeInr)} Progressive Scholarship waiver slabs.
               </p>
@@ -94,7 +94,7 @@ export default function SyllabusDownloadPage() {
               INCLUDED IN THE SYLLABUS
             </p>
             <h2 className="text-2xl font-black text-cockpit-navy sm:text-3xl">
-              6 DGCA Theory Subjects + 20 Hrs Simulator Orientation
+              6 DGCA Theory Subjects + 30 Hrs Simulator Orientation
             </h2>
           </div>
 

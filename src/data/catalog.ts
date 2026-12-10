@@ -12,11 +12,11 @@ export const FACULTY_PROFILES: FacultyProfile[] = [
     id: 'capt-senior-commander',
     name: 'Capt. Senior Commander & Ground Team',
     role: 'Chief Ground Instructor & Commercial Airline Captain',
-    credentials: 'ATPL Holder • 30+ Years Airline Experience Across Faculty',
+    credentials: 'ATPL Holder • 35+ Years Airline Experience Across Faculty',
     flightHours: '100,000+ hrs (Team Consolidated)',
     airlineExperience: 'A320 / B737 Commercial & Civil Flight Operations',
-    specialties: ['Air Navigation', 'Airline Cadet Prep (ADAPT / CUT-E)', 'WPC RTR(A)'],
-    bio: 'Mentoring CPL and airline cadet aspirants in tight 10-student batches with cockpit-first instruction and a 98%+ success track.',
+    specialties: ['Air Navigation', 'Airline Cadet Prep (ADAPT / CUT-E)', 'RTR(A)'],
+    bio: 'Mastering CPL concepts in exclusive batches of maximum 10 students, with personalised instruction & hands-on simulator experience for real-world understanding.',
   },
   {
     id: 'capt-met-instructor',
@@ -108,7 +108,7 @@ export const VERIFIED_REVIEWS: StudentReview[] = [
     name: 'Krish Suneja',
     initials: 'KS',
     role: 'Aviation Student • Delhi NCR',
-    programTag: 'WPC RTR(A) Prep',
+    programTag: 'RTR(A) Prep',
     date: 'Verified Google Review',
     rating: 5,
     quote:
@@ -162,17 +162,17 @@ export const CORE_PROGRAMS: AviationProgram[] = [
     shortTitle: 'DGCA CPL Ground School',
     metaTitle: 'DGCA CPL Ground Classes in India | Aviators Of Tomorrow',
     metaDescription:
-      'Clear all 6 DGCA CPL subjects + 20 hrs simulator in 10-student batches. Fee ₹2,90,000 with up to ₹70,000 Class XII scholarship.',
-    tagline: 'Complete 6-subject DGCA theory mastery + 20 hrs simulator led by Airline Captains.',
+      'Clear all 6 DGCA CPL subjects + 30 hrs simulator in 10-student batches. Fee ₹2,90,000 with up to ₹70,000 Class XII scholarship.',
+    tagline: 'Complete 6-subject DGCA theory mastery + 30 hrs simulator led by Airline Captains.',
     directAnswer:
-      'Aviators Of Tomorrow offers a 3-4 month 6-subject DGCA CPL Ground Classes program covering Air Navigation, Meteorology, Air Regulations, Technical General, Technical Specific, and WPC RTR(A) plus 20 hours of simulator training in 10-student micro batches (₹2,90,000 base fee, Class XII waivers ₹40,000–₹70,000, 98%+ success track).',
-    duration: '3–4 Months',
+      'Aviators Of Tomorrow offers a 6-8 month 6-subject DGCA CPL Ground Classes program covering Air Navigation, Meteorology, Air Regulations, Technical General, Technical Specific, and RTR(A) plus 30 hours of simulator training in 10-student micro batches (₹2,90,000 base fee, Class XII waivers ₹40,000–₹70,000, 98%+ success track).',
+    duration: '6–8 Months',
     mode: 'Dwarka Sec 7 Delhi + Pan-India Live Online',
     nextBatch: '1st of Every Month',
-    examTarget: 'DGCA CPL 6-Subject Theory & WPC RTR(A)',
+    examTarget: 'DGCA CPL 6-Subject Theory & RTR(A)',
     passingMark: '70% per subject',
     highlights: [
-      'All 6 DGCA subjects including WPC RTR(A) + 20 hours simulator training included',
+      'All 6 DGCA subjects including RTR(A) + 30 hours simulator training included',
       'Focused 10-student micro batches at Sector 7 Dwarka & Pan-India Live Online',
       'Immediate Class XII scholarship waiver (₹40,000–₹70,000 off ₹2,90,000 base fee)',
       'Computer Number, Class 2/1 Medical guidance & weekly DGCA CBT mock tests',
@@ -431,14 +431,14 @@ export const CORE_PROGRAMS: AviationProgram[] = [
     slug: 'rtr-aero-classes',
     path: '/programs/rtr-aero-classes',
     category: 'dgca_ground',
-    title: 'WPC RTR(A) Radio Telephony Preparation',
+    title: 'RTR(A) Radio Telephony Preparation',
     shortTitle: 'RTR(A) Prep',
-    metaTitle: 'WPC RTR(A) Radio Telephony Classes | Aviators Of Tomorrow',
+    metaTitle: 'RTR(A) Radio Telephony Classes | Aviators Of Tomorrow',
     metaDescription:
       'Clear WPC Ministry RTR(A) Part 1 Transmission & Part 2 Viva with real ATC phraseology and emergency drills.',
     tagline: 'Simulate Part 1 RT Transmission & Part 2 WPC Viva with active airline pilots.',
     directAnswer:
-      'Aviators Of Tomorrow offers intensive WPC RTR(A) coaching covering Part 1 Practical Transmission (ATC clearance, position reports, Mayday/Pan-Pan drills) and Part 2 Oral Viva (radio theory, Morse code, and aviation regulations).',
+      'Aviators Of Tomorrow offers intensive RTR(A) coaching covering Part 1 Practical Transmission (ATC clearance, position reports, Mayday/Pan-Pan drills) and Part 2 Oral Viva (radio theory, Morse code, and aviation regulations).',
     duration: '4 Weeks',
     mode: 'Online Live + Offline Delhi NCR',
     nextBatch: '1st of Every Month',
@@ -465,7 +465,7 @@ export const CORE_PROGRAMS: AviationProgram[] = [
       {
         question: 'Is RTR(A) mandatory for Indian CPL?',
         answer:
-          'Yes, a valid Flight Radio Telephone Operator’s License (FRTOL) backed by WPC RTR(A) clearance is mandatory to obtain an Indian DGCA CPL.',
+          'Yes, a valid Flight Radio Telephone Operator’s License (FRTOL) backed by RTR(A) clearance is mandatory to obtain an Indian DGCA CPL.',
       },
     ],
     leadInstructorId: 'capt-senior-commander',
@@ -648,7 +648,7 @@ export const CORE_PROGRAMS: AviationProgram[] = [
       'Fast-track DGCA conversion classes for USA, South Africa, Canada, and Australia flying school CPL returnees.',
     tagline: 'Fast-track Composite Paper, Air Regulations, Meteorology & RTR(A) clearance.',
     directAnswer:
-      'Foreign CPL Conversion classes prepare pilots returning from USA, South Africa, Canada, New Zealand, or Australia to pass mandatory DGCA conversion papers (Air Regulations, Aviation Meteorology, Navigation/Composite) and WPC RTR(A) quickly.',
+      'Foreign CPL Conversion classes prepare pilots returning from USA, South Africa, Canada, New Zealand, or Australia to pass mandatory DGCA conversion papers (Air Regulations, Aviation Meteorology, Navigation/Composite) and RTR(A) quickly.',
     duration: '6 Weeks Fast-Track',
     mode: 'Online Live + Offline Delhi NCR',
     nextBatch: '1st of Every Month',
@@ -657,7 +657,7 @@ export const CORE_PROGRAMS: AviationProgram[] = [
     highlights: [
       'Targeted conversion exam drills (Regulations, Met, Composite)',
       'eGCA logbook verification & document checklist support',
-      'WPC RTR(A) Part 1 & Part 2 integration',
+      'RTR(A) Part 1 & Part 2 integration',
     ],
     modules: [
       {
@@ -670,7 +670,7 @@ export const CORE_PROGRAMS: AviationProgram[] = [
       {
         question: 'Which DGCA exams are required for Foreign CPL conversion?',
         answer:
-          'Holders of an ICAO-contracting state CPL typically appear for DGCA Air Regulations, Aviation Meteorology, Navigation/Composite (as applicable), and WPC RTR(A) along with Indian check-rides.',
+          'Holders of an ICAO-contracting state CPL typically appear for DGCA Air Regulations, Aviation Meteorology, Navigation/Composite (as applicable), and RTR(A) along with Indian check-rides.',
       },
     ],
     leadInstructorId: 'capt-met-instructor',
@@ -858,7 +858,7 @@ export const PILOT_GUIDES: PilotGuidePage[] = [
       { step: 1, title: '10+2 Physics & Maths Eligibility', summary: 'Minimum 10+2 with PCM or clear Physics & Maths via NIOS On-Demand exams.' },
       { step: 2, title: 'DGCA Class 2 & Class 1 Medicals', summary: 'Get medical fitness assessed by a DGCA-approved doctor on eGCA.' },
       { step: 3, title: 'DGCA Computer Number', summary: 'Apply via Pariksha portal for your unique DGCA examination ID.' },
-      { step: 4, title: 'Clear DGCA Ground Exams & RTR(A)', summary: 'Score 70%+ in Navigation, Meteorology, Regulations, Technical & pass WPC RTR(A).' },
+      { step: 4, title: 'Clear DGCA Ground Exams & RTR(A)', summary: 'Score 70%+ in Navigation, Meteorology, Regulations, Technical & pass RTR(A).' },
       { step: 5, title: '200 Hours Flying & Airline Type Rating', summary: 'Complete flying training (Conventional or Cadet) and prepare for airline selection.' },
     ],
     faqs: [
@@ -1008,7 +1008,7 @@ export const PILOT_GUIDES: PilotGuidePage[] = [
     keySteps: [
       {
         step: 1,
-        title: 'DGCA Ground School & 20 Hrs Simulator',
+        title: 'DGCA Ground School & 30 Hrs Simulator',
         summary: 'Base 6-subject fee ₹2,90,000 (₹2,20,000–₹2,50,000 net with AOT Class XII waivers) — clear papers before flying abroad to avoid renewal gaps.',
       },
       {
@@ -1135,12 +1135,12 @@ export const PILOT_GUIDES: PilotGuidePage[] = [
   {
     slug: 'flight-simulator-training-cpl',
     path: '/pilot-guide/flight-simulator-training-cpl',
-    title: '20-Hour Flight Simulator Orientation in DGCA Ground School',
-    metaTitle: '20 Hrs Simulator in Ground School | Aviators Of Tomorrow',
+    title: '30-Hour Flight Simulator Orientation in DGCA Ground School',
+    metaTitle: '30 Hrs Simulator in Ground School | Aviators Of Tomorrow',
     metaDescription:
-      'Discover how AOT integrates 20 hours of flight simulator training alongside 6 DGCA theory subjects to bridge classroom knowledge & cockpit flying.',
+      'Discover how AOT integrates 30 hours of flight simulator training alongside 6 DGCA theory subjects to bridge classroom knowledge & cockpit flying.',
     directAnswer:
-      'Aviators Of Tomorrow integrates 20 hours of cockpit simulator sessions directly into its 6-subject DGCA CPL ground program, letting students practice radio navigation intercepts, ILS approaches, checklist flows, and basic instrument scans before stepping into flight school aircraft.',
+      'Aviators Of Tomorrow integrates 30 hours of cockpit simulator sessions directly into its 6-subject DGCA CPL ground program, letting students practice radio navigation intercepts, ILS approaches, checklist flows, and basic instrument scans before stepping into flight school aircraft.',
     keySteps: [
       {
         step: 1,
@@ -1149,7 +1149,7 @@ export const PILOT_GUIDES: PilotGuidePage[] = [
       },
       {
         step: 2,
-        title: 'Sync WPC RTR(A) Radio Calls Under Load',
+        title: 'Sync RTR(A) Radio Calls Under Load',
         summary: 'Combine live ATC phraseology with active simulator departures, clearances, and missed-approach vectors.',
       },
       {
@@ -1160,9 +1160,9 @@ export const PILOT_GUIDES: PilotGuidePage[] = [
     ],
     faqs: [
       {
-        question: 'Are the 20 hours of simulator sessions included in the ₹2,90,000 CPL fee?',
+        question: 'Are the 30 hours of simulator sessions included in the ₹2,90,000 CPL fee?',
         answer:
-          'Yes. Twenty hours of simulator orientation are bundled directly inside our flagship 6-subject DGCA CPL ground school fee (before applicable taxes).',
+          'Yes. Thirty hours of simulator orientation are bundled directly inside our flagship 6-subject DGCA CPL ground school fee (before applicable taxes).',
       },
     ],
   },
@@ -1177,9 +1177,9 @@ export const CITY_HUBS: CityHubPage[] = [
     title: 'DGCA Pilot Ground Classes in Delhi NCR (Dwarka Sec 7)',
     metaTitle: 'DGCA Pilot Classes in Delhi NCR | Aviators Of Tomorrow',
     metaDescription:
-      'Flagship Dwarka Sec 7 center for all 6 DGCA CPL subjects, 20 hrs simulator & Cadet Prep. ₹2,90,000 fee + up to ₹70,000 Class XII waiver.',
+      'Flagship Dwarka Sec 7 center for all 6 DGCA CPL subjects, 30 hrs simulator & Cadet Prep. ₹2,90,000 fee + up to ₹70,000 Class XII waiver.',
     directAnswer:
-      'Aviators Of Tomorrow operates its flagship classroom ground school at D-406, Ramphal Chowk, Sector 7 Dwarka, New Delhi alongside live interactive online batches, providing 10-student micro batch Airline Captain mentorship, 20 hours simulator training, and a 98%+ success track.',
+      'Aviators Of Tomorrow operates its flagship classroom ground school at D-406, Ramphal Chowk, Sector 7 Dwarka, New Delhi alongside live interactive online batches, providing 10-student micro batch Airline Captain mentorship, 30 hours simulator training, and a 98%+ success track.',
     batchModes: [
       'Offline Classroom (Dwarka Sec 7, Delhi)',
       'Live Interactive Online',
@@ -1243,7 +1243,7 @@ export const CITY_HUBS: CityHubPage[] = [
     metaDescription:
       'Prepare for all 6 DGCA CPL subjects and Cadet Pilot selection from Jaipur via live Captain-led 10-student batches & Dwarka hybrid access.',
     directAnswer:
-      'Pilot aspirants from Jaipur, Udaipur, and across Rajasthan access structured DGCA Navigation, Meteorology, Air Regulations, Technical, WPC RTR(A), and Cadet Interview coaching through Aviators Of Tomorrow live online and Delhi Dwarka hybrid tracks.',
+      'Pilot aspirants from Jaipur, Udaipur, and across Rajasthan access structured DGCA Navigation, Meteorology, Air Regulations, Technical, RTR(A), and Cadet Interview coaching through Aviators Of Tomorrow live online and Delhi Dwarka hybrid tracks.',
     batchModes: ['Live Online Batches', 'Hybrid Dwarka Delhi Access', 'Full Question Bank Access'],
     faqs: [
       {
@@ -1261,9 +1261,9 @@ export const CITY_HUBS: CityHubPage[] = [
     title: 'DGCA Pilot Ground Classes in Chandigarh & Punjab',
     metaTitle: 'DGCA Pilot Classes in Chandigarh | Aviators Of Tomorrow',
     metaDescription:
-      'Join 10-student DGCA CPL ground classes, WPC RTR(A) & IndiGo Cadet Prep from Chandigarh, Mohali & Punjab via Live Online or Delhi hybrid.',
+      'Join 10-student DGCA CPL ground classes, RTR(A) & IndiGo Cadet Prep from Chandigarh, Mohali & Punjab via Live Online or Delhi hybrid.',
     directAnswer:
-      'Students from Chandigarh, Mohali, Panchkula, and Punjab train for all 6 DGCA CPL subjects, WPC RTR(A), and airline cadet selection with active Commercial Airline Captains through two-way live batches and easy weekend Dwarka simulator sessions.',
+      'Students from Chandigarh, Mohali, Panchkula, and Punjab train for all 6 DGCA CPL subjects, RTR(A), and airline cadet selection with active Commercial Airline Captains through two-way live batches and easy weekend Dwarka simulator sessions.',
     batchModes: ['Live Interactive Online', 'Hybrid Delhi Weekend Simulator', 'ADAPT & CUT-E Readiness'],
     faqs: [
       {
@@ -1287,7 +1287,7 @@ export const CITY_HUBS: CityHubPage[] = [
     batchModes: ['Pan-India Live Interactive Online', 'Weekly DGCA CBT Mocks', 'Foreign CPL Conversion Prep'],
     faqs: [
       {
-        question: 'Does Chennai online ground training cover WPC RTR(A) practical transmission?',
+        question: 'Does Chennai online ground training cover RTR(A) practical transmission?',
         answer:
           'Yes, all batches include live Part 1 ATC radio telephony phraseology drills and Part 2 viva boards before WPC Ministry center exams in Chennai or Delhi.',
       },
@@ -1301,9 +1301,9 @@ export const CITY_HUBS: CityHubPage[] = [
     title: 'DGCA Pilot Ground Classes in Hyderabad & Telangana',
     metaTitle: 'DGCA Pilot Classes Hyderabad | Aviators Of Tomorrow',
     metaDescription:
-      'Clear all 6 DGCA CPL subjects, WPC RTR(A) & Airline Cadet Prep from Hyderabad via 10-student live interactive batches & Delhi hybrid.',
+      'Clear all 6 DGCA CPL subjects, RTR(A) & Airline Cadet Prep from Hyderabad via 10-student live interactive batches & Delhi hybrid.',
     directAnswer:
-      'Aspirants from Hyderabad, Secunderabad, and Telangana train with Aviators Of Tomorrow Airline Captains across all 6 DGCA CPL subjects and WPC RTR(A) through two-way 10-student interactive online batches and short Dwarka simulator bootcamps before joining domestic or overseas flight schools.',
+      'Aspirants from Hyderabad, Secunderabad, and Telangana train with Aviators Of Tomorrow Airline Captains across all 6 DGCA CPL subjects and RTR(A) through two-way 10-student interactive online batches and short Dwarka simulator bootcamps before joining domestic or overseas flight schools.',
     batchModes: ['Live 10-Student Batches', 'Hybrid Dwarka Simulator Option', 'IndiGo & Air India Cadet Prep'],
     faqs: [
       {
@@ -1341,9 +1341,9 @@ export const CITY_HUBS: CityHubPage[] = [
     title: 'DGCA Pilot Ground Classes in Ahmedabad & Gujarat',
     metaTitle: 'DGCA Pilot Classes Ahmedabad | Aviators Of Tomorrow',
     metaDescription:
-      'Complete 6 DGCA CPL subjects, WPC RTR(A) & Foreign CPL conversion prep from Ahmedabad, Surat & Vadodara with 98%+ success track faculty.',
+      'Complete 6 DGCA CPL subjects, RTR(A) & Foreign CPL conversion prep from Ahmedabad, Surat & Vadodara with 98%+ success track faculty.',
     directAnswer:
-      'Pilot candidates across Ahmedabad, Vadodara, Surat, and Rajkot study under Commercial Airline Captains in capped 10-student micro batches covering all 6 DGCA subjects, WPC RTR(A), and Foreign CPL conversion with live interactive classes and Dwarka simulator integration.',
+      'Pilot candidates across Ahmedabad, Vadodara, Surat, and Rajkot study under Commercial Airline Captains in capped 10-student micro batches covering all 6 DGCA subjects, RTR(A), and Foreign CPL conversion with live interactive classes and Dwarka simulator integration.',
     batchModes: ['Live Interactive Batches', 'Weekly DGCA CBT Mocks', 'Foreign CPL Conversion Prep'],
     faqs: [
       {
@@ -1361,9 +1361,9 @@ export const CITY_HUBS: CityHubPage[] = [
     title: 'DGCA Pilot Ground Classes in Kolkata & East India',
     metaTitle: 'DGCA Pilot Classes in Kolkata | Aviators Of Tomorrow',
     metaDescription:
-      'Prepare for 6 DGCA CPL subjects, WPC RTR(A) & Airline Cadet Aptitude from Kolkata with Airline Captains & immediate Class XII scholarship.',
+      'Prepare for 6 DGCA CPL subjects, RTR(A) & Airline Cadet Aptitude from Kolkata with Airline Captains & immediate Class XII scholarship.',
     directAnswer:
-      'Aspirants from Kolkata, Siliguri, Bhubaneswar, and across East India clear DGCA Navigation, Meteorology, Air Regulations, Technical, WPC RTR(A), and ADAPT/CUT-E screening through Aviators Of Tomorrow 10-student interactive batches and Dwarka hybrid immersion.',
+      'Aspirants from Kolkata, Siliguri, Bhubaneswar, and across East India clear DGCA Navigation, Meteorology, Air Regulations, Technical, RTR(A), and ADAPT/CUT-E screening through Aviators Of Tomorrow 10-student interactive batches and Dwarka hybrid immersion.',
     batchModes: ['Live Captain Instruction', 'Pariksha CBT Mock Portal', 'Class XII Waiver Available'],
     faqs: [
       {
@@ -1389,12 +1389,12 @@ export const HOMEPAGE_FAQS: FaqEntry[] = [
   {
     question: 'What is the fee and Class XII scholarship structure at Aviators Of Tomorrow?',
     answer:
-      'Our flagship 6-subject DGCA CPL Ground School + 20 hours simulator training has a base fee of ₹2,90,000 (before taxes). Class XII scores immediately unlock ₹40,000–₹70,000 waivers at admission (net fee from ₹2,20,000), and scoring 90%+ in DGCA papers qualifies candidates for Stage 3 100% flight-training sponsorship.',
+      'Our flagship 6-subject DGCA CPL Ground School + 30 hours simulator training has a base fee of ₹2,90,000 (before taxes). Class XII scores immediately unlock ₹40,000–₹70,000 discounts in the form of scholarships at admission (net fee from ₹2,20,000), and scoring 90%+ in DGCA papers qualifies candidates for Stage 3 100% flight-training sponsorship.',
   },
   {
     question: 'How long does DGCA Ground School take at Aviators Of Tomorrow?',
     answer:
-      'Our structured 6-subject DGCA CPL Ground School takes 3 to 4 months in focused 10-student micro batches led by Airline Captains with 30+ years experience and a 98%+ success track, including 20 hours of simulator orientation.',
+      'Our structured 6-subject DGCA CPL Ground School takes 6 to 8 months in focused 10-student micro batches led by Airline Captains with 35+ years experience and a 98%+ success track, including 30 hours of simulator orientation.',
   },
 ]
 

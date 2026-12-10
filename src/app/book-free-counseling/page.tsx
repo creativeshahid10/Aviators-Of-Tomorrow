@@ -45,7 +45,7 @@ export default function BookFreeCounselingPage() {
 
               <p className="max-w-2xl text-base leading-relaxed text-slate-700 sm:text-lg">
                 Speak directly with our Dwarka Sector 7 admissions counselors and Senior Airline
-                Captain mentors for clarity on 6 DGCA ground subjects, 20 hrs simulator training,
+                Captain mentors for clarity on 6 DGCA ground subjects, 30 hrs simulator training,
                 NIOS eligibility, Class 1/2 medicals, and Class XII fee waivers off{' '}
                 <strong className="text-cockpit-navy">{formatINR(SITE_CONFIG.scholarship.baseFeeInr)}</strong>.
               </p>

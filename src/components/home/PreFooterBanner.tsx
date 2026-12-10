@@ -122,7 +122,7 @@ export function PreFooterBanner() {
                   className="min-h-[48px] w-full rounded-xl border border-slate-600 bg-slate-900/90 px-4 text-sm font-semibold text-white focus:border-transparent focus:outline-none focus:ring-2 focus:ring-cyan-500"
                 >
                   <option value="DGCA CPL Ground Classes">
-                    DGCA CPL Ground Classes (All 6 Subjects + 20h Sim)
+                    DGCA CPL Ground Classes (All 6 Subjects + 30h Sim)
                   </option>
                   <option value="IndiGo Cadet Pilot Programme">
                     IndiGo Cadet Pilot Programme Prep
@@ -130,8 +130,8 @@ export function PreFooterBanner() {
                   <option value="Air India & Akasa CPP Prep">
                     Air India &amp; Akasa Cadet Prep
                   </option>
-                  <option value="WPC RTR(A) Radio Telephony">
-                    WPC RTR(A) Radio Telephony
+                  <option value="RTR(A) Radio Telephony">
+                    RTR(A) Radio Telephony
                   </option>
                   <option value="Foreign CPL Conversion">Foreign CPL Conversion</option>
                 </select>

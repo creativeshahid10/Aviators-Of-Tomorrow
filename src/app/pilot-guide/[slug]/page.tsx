@@ -136,7 +136,7 @@ export default async function PilotGuideDetailPage({ params }: PilotGuideDetailP
                   NEXT TRAINING STEP
                 </span>
                 <h2 className="text-2xl font-black text-cockpit-navy">
-                  Start All 6 DGCA Subjects + 20 Hrs Simulator From ₹2,20,000*
+                  Start All 6 DGCA Subjects + 30 Hrs Simulator From ₹2,20,000*
                 </h2>
                 <p className="text-sm text-slate-700">
                   Base fee ₹2,90,000 with immediate ₹40,000–₹70,000 Class XII scholarship waivers in

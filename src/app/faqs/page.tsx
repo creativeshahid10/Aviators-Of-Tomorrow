@@ -25,9 +25,9 @@ const DELHI_LOCAL_FAQS: FaqEntry[] = [
     answer: `Every batch is strictly capped at ${SITE_CONFIG.stats.batchSize} for personal Captain mentorship. New classroom and Live Online batches start on the ${SITE_CONFIG.nextBatchRule}.`,
   },
   {
-    question: 'Do you provide 20 hours of simulator training with DGCA ground classes?',
+    question: 'Do you provide 30 hours of simulator training with DGCA ground classes?',
     answer:
-      'Yes. All 6 DGCA theory subjects (Air Navigation, Aviation Meteorology, Air Regulations, Technical General, Technical Specific, and WPC RTR(A)) include 20 hours of integrated glass-cockpit simulator orientation.',
+      'Yes. All 6 DGCA theory subjects (Air Navigation, Aviation Meteorology, Air Regulations, Technical General, Technical Specific, and RTR(A)) include 30 hours of integrated glass-cockpit simulator orientation.',
   },
 ]
 
