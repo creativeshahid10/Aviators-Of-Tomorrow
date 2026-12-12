@@ -1,4 +1,4 @@
-import { Award, CheckCircle2, Compass, GraduationCap, MapPin, ShieldCheck, Users } from 'lucide-react'
+import { Award, CheckCircle2, Compass, GraduationCap, Mail, MapPin, ShieldCheck, Users } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
@@ -41,6 +41,43 @@ const CORE_PILLARS = [
     title: '30 Hrs Simulator Included',
     detail:
       'Hands-on instrument intercepts, checklists & flight procedures integrated with DGCA ground theory before joining any FTO.',
+  },
+] as const
+
+const LEADERSHIP_TEAM = [
+  {
+    name: 'Anil Manchanda',
+    role: 'Chief Executive Officer',
+    bio: 'Entrepreneur par excellence and experienced visionary with a passion for quality customer-centric service. 30+ years of experience across business formation, operations, finance, and management.',
+    logos: [] as { src: string; alt: string }[],
+  },
+  {
+    name: 'Captain Prasad Herath',
+    role: 'Advisor for Training & Standards Compliance',
+    bio: 'Designated examiner and training Captain with ~25,000 flying hours and command on Lockheed L-1011 TriStar, Airbus A320/A330/A340/A380 with SriLankan Airlines and Etihad Airways.',
+    logos: [
+      { src: '/images/about/Etihad-Airways-Logo.png', alt: 'Etihad Airways' },
+      { src: '/images/about/Sri-Lankan-Airlines-Logo-150x100.png', alt: 'SriLankan Airlines' },
+    ],
+  },
+  {
+    name: 'Colonel Balween Singh Dhingra',
+    role: 'Advisor',
+    bio: 'Veteran advisor with rich experience in project management, designing, developing, and implementing corporate global strategies with commitment, integrity, and ethics.',
+    logos: [{ src: '/images/about/Indian-Army-Logo-150x100.png', alt: 'Indian Army' }],
+  },
+  {
+    name: 'Cdr Aruna Ranganathan (Retd)',
+    role: 'Advisor',
+    bio: 'Extensive Naval and Civil Aviation leadership; former Massey University lecturer, Etihad Cadet Pilot Program mentor, and Senior Lecturer at an Australian University.',
+    logos: [
+      { src: '/images/about/Etihad-Airways-Logo.png', alt: 'Etihad Airways' },
+      { src: '/images/about/Indian-Navy-Logo-150x100.png', alt: 'Indian Navy' },
+      { src: '/images/about/Abu-Dhabi-University-Logo-AOT-150x100.png', alt: 'Abu Dhabi University' },
+      { src: '/images/about/University-Of-South-Australia-Logo.png', alt: 'University of South Australia' },
+      { src: '/images/about/Massey-University-Logo-AOT-150x100.png', alt: 'Massey University' },
+      { src: '/images/about/CQ-University-Australia-Logo-150x100.png', alt: 'CQUniversity Australia' },
+    ],
   },
 ] as const
 
@@ -179,8 +216,62 @@ export default function AboutUsPage() {
                 >
                   View Student Reviews &amp; Results
                 </Link>
+                <a
+                  href={`mailto:${SITE_CONFIG.email}`}
+                  className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-sky-200 bg-sky-50 px-5 text-sm font-bold text-sky-900 transition-colors hover:bg-sky-100"
+                >
+                  <Mail className="h-4 w-4" aria-hidden="true" />
+                  {SITE_CONFIG.email}
+                </a>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Meet Our Team — Genuine Leadership & Airline Advisors */}
+      <section className="bg-white py-14 sm:py-16">
+        <div className="mx-auto max-w-[1480px] space-y-10 px-4 sm:px-6 lg:px-8">
+          <SectionHeading
+            tone="light"
+            eyebrow="MEET OUR TEAM"
+            title="The Backbone of Aviators Of Tomorrow"
+            description="Veteran airline commanders, examiners, Naval aviators, and leadership guiding every student from ground school to airline cockpits."
+          />
+
+          <div className="grid gap-5 md:grid-cols-2">
+            {LEADERSHIP_TEAM.map((member) => (
+              <div
+                key={member.name}
+                className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/60 p-6 shadow-sm transition-all hover:border-slate-300 hover:shadow-md"
+              >
+                <div>
+                  <h3 className="text-lg font-black text-cockpit-navy">{member.name}</h3>
+                  <p className="mt-0.5 text-xs font-extrabold uppercase tracking-wider text-sky-800">
+                    {member.role}
+                  </p>
+                  <p className="mt-3 text-sm leading-relaxed text-slate-700">{member.bio}</p>
+                </div>
+                {member.logos.length > 0 ? (
+                  <div className="mt-5 flex flex-wrap items-center gap-3 border-t border-slate-200/80 pt-4">
+                    {member.logos.map((logo) => (
+                      <div
+                        key={logo.src}
+                        className="flex h-16 items-center justify-center rounded-xl border border-slate-200 bg-white px-4 py-2 shadow-sm"
+                      >
+                        <Image
+                          src={logo.src}
+                          alt={logo.alt}
+                          width={140}
+                          height={48}
+                          className="h-12 w-auto object-contain"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                ) : null}
+              </div>
+            ))}
           </div>
         </div>
       </section>

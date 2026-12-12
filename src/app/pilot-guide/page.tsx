@@ -9,9 +9,9 @@ import { SITE_CONFIG } from '@/lib/constants/site'
 import { buildRouteMetadata } from '@/lib/seo/metadata'
 
 export const metadata = buildRouteMetadata({
-  title: 'DGCA Pilot Career Guides 2026 | Aviators Of Tomorrow',
+  title: 'DGCA Pilot Career Guides 2027 | Aviators Of Tomorrow',
   description:
-    'Step-by-step Indian pilot career guides: DGCA Computer Number, Class 1 & 2 Medicals, NIOS Non-PCM eligibility & 2026 pilot salary.',
+    'Step-by-step Indian pilot career guides: DGCA Computer Number, Class 1 & 2 Medicals, NIOS Non-PCM eligibility & 2027 pilot salary.',
   path: '/pilot-guide',
 })
 
@@ -36,7 +36,7 @@ export default function PilotGuideIndexPage() {
             <div className="min-w-0 space-y-5 lg:col-span-7">
               <span className="inline-flex max-w-full flex-wrap items-center gap-2 rounded-full bg-hero-pill px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-wider text-cockpit-navy">
                 <Compass className="h-3.5 w-3.5 text-sky-700" aria-hidden="true" />
-                OFFICIAL 2026 INDIA PILOT ROADMAP
+                OFFICIAL 2027 INDIA PILOT ROADMAP
               </span>
 
               <h1 className="text-3xl font-extrabold leading-[1.12] tracking-[-0.02em] text-cockpit-navy sm:text-5xl">
@@ -46,7 +46,7 @@ export default function PilotGuideIndexPage() {
               <p className="max-w-2xl text-base leading-relaxed text-slate-700 sm:text-lg">
                 Direct, factual answers for aspiring pilots and parents — covering Class 12 PCM or
                 NIOS Physics/Maths eligibility, DGCA Class 1 &amp; 2 Medicals, Pariksha Computer
-                Number filing, and realistic 2026 Indian airline salaries.
+                Number filing, and realistic 2027 Indian airline salaries.
               </p>
 
               <ProgramActionButtons tone="light" programName="DGCA CPL Ground Classes" />

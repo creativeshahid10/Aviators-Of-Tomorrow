@@ -115,7 +115,7 @@ export function buildEducationalProgramSchema(
           : 'DGCA Pilot Ground School',
     programPrerequisites: '10+2 with Physics & Mathematics (or NIOS On-Demand Exam)',
     financialAidEligible:
-      'AOT Progressive Scholarship 2026-2027 (₹40,000-₹70,000 Class XII waiver)',
+      'AOT Progressive Scholarship 2027-2028 (₹40,000-₹70,000 Class XII waiver)',
     ...(isFlagshipCpl
       ? {
           offers: {
@@ -192,6 +192,83 @@ export function buildBlogPostingSchema(post: {
       '@type': 'Person',
       name: post.authorName,
     },
+    publisher: {
+      '@type': 'EducationalOrganization',
+      name: SITE_CONFIG.name,
+      url: SITE_CONFIG.url,
+    },
+  }
+}
+
+export const VIDEO_CATALOG = {
+  hero: {
+    name: 'Capt. Siya — DGCA Navigation Intensive Crash Course & Practical Simulator Training',
+    description:
+      'Capt. Siya explains how Aviators Of Tomorrow turns complex DGCA Navigation concepts into practical simulator mastery with 10-student micro batches and Money Back Guarantee.',
+    contentPath: '/videos/aot-hero.mp4',
+    thumbnailPath: '/videos/aot-hero-poster.webp',
+    captionPath: '/videos/aot-hero.vtt',
+    durationIso: 'PT48S',
+    durationSeconds: 48,
+    uploadDate: '2026-12-12T16:00:00+05:30',
+    transcript:
+      'Ek minute — Navigation clear nahi ho pa raha to use padhne ka tarika badlo yaar. Different institutes ke woh students jo 1-2 attempt fail ho chuke the, AOT ke NIC Navigation Intensive Crash Course join karke pass ho gaye. AOT mein hum concepts itne simple bana dete hain ki theory mein struggle karne wala student bhi simulator par practical application se concept master kar sakta hai. We know how to do it, aur humein apni teaching par itna confidence hai ki agar aapka Navigation pass nahi hua to fees wapas — Yes, Money Back Guarantee. Humein bas aapki sincerity aur Navigation clear karne ki niyat chahiye. 40 days, ek mission — Mission Navigation! Intent aapka, mission hamara.',
+    clips: [
+      { name: 'Why Navigation Requires Practical Approach', startOffset: 0, endOffset: 13 },
+      { name: 'Simulator Practical Application & Concept Mastery', startOffset: 13, endOffset: 22 },
+      { name: '40-Day Mission Navigation & Money Back Guarantee', startOffset: 22, endOffset: 48 },
+    ],
+  },
+  simulator: {
+    name: 'Aviators Of Tomorrow — DGCA CPL Ground School & Flight Simulator Orientation',
+    description:
+      'Inside Aviators Of Tomorrow 6-subject DGCA CPL Ground School covering Air Navigation, Meteorology, Air Regulations, Technical General/Specific, and hands-on cockpit simulator training.',
+    contentPath: '/videos/aot-simulator.mp4',
+    thumbnailPath: '/videos/aot-simulator-poster.webp',
+    captionPath: '/videos/aot-simulator.vtt',
+    durationIso: 'PT38S',
+    durationSeconds: 38,
+    uploadDate: '2026-12-01T10:00:00+05:30',
+    transcript:
+      'Pilot banne ka sapna hai, to shuruwat kijiye sahi knowledge aur professional training ke saath. Hamare DGCA CPL Ground School mein aap seekhenge aviation ke fundamentals aur DGCA exams ki structured preparation — Air Navigation, Meteorology, Air Regulations, Technical General aur Technical Specific. Iske saath milenge simulator training sessions, jahan aap cockpit familiarization, flight controls aur simulated flying procedures ka experience karenge. Join Aviators Of Tomorrow.',
+    clips: [
+      { name: 'DGCA CPL Ground School Fundamentals', startOffset: 0, endOffset: 15 },
+      { name: 'All 6 Core Aviation Subjects', startOffset: 15, endOffset: 24 },
+      { name: 'Cockpit Simulator Familiarization & Flight Controls', startOffset: 24, endOffset: 38 },
+    ],
+  },
+} as const
+
+export function buildVideoObjectSchema(
+  key: keyof typeof VIDEO_CATALOG,
+  pagePath: string
+) {
+  const v = VIDEO_CATALOG[key]
+  const pageUrl = `${SITE_CONFIG.url}${pagePath}`
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: v.name,
+    description: v.description,
+    thumbnailUrl: [`${SITE_CONFIG.url}${v.thumbnailPath}`],
+    uploadDate: v.uploadDate,
+    duration: v.durationIso,
+    contentUrl: `${SITE_CONFIG.url}${v.contentPath}`,
+    embedUrl: pageUrl,
+    inLanguage: 'hi-IN',
+    transcript: v.transcript,
+    caption: {
+      '@type': 'MediaObject',
+      contentUrl: `${SITE_CONFIG.url}${v.captionPath}`,
+      encodingFormat: 'text/vtt',
+    },
+    hasPart: v.clips.map((clip) => ({
+      '@type': 'Clip',
+      name: clip.name,
+      startOffset: clip.startOffset,
+      endOffset: clip.endOffset,
+      url: `${pageUrl}#t=${clip.startOffset}`,
+    })),
     publisher: {
       '@type': 'EducationalOrganization',
       name: SITE_CONFIG.name,

@@ -1,9 +1,16 @@
 import { NextResponse } from 'next/server'
+import { checkRateLimit } from '@/lib/security/rateLimit'
 import { createStatelessServerClient } from '@/lib/supabase/admin'
 import type { Json } from '@/types/aviation'
 
 export async function POST(req: Request) {
   try {
+    if (!checkRateLimit(req, 'mock-tests')) {
+      return NextResponse.json(
+        { error: 'Too many requests. Please try again in a minute.' },
+        { status: 429 }
+      )
+    }
     const body = (await req.json()) as Record<string, unknown>
 
     const subject = typeof body.subject === 'string' ? body.subject.trim() : ''

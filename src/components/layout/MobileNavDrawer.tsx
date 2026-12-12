@@ -159,7 +159,7 @@ export function MobileNavDrawer({ open, onClose }: MobileNavDrawerProps) {
                 onClick={onClose}
                 className="flex min-h-[48px] items-center rounded-2xl border border-slate-200 bg-white px-4 text-sm font-bold text-cockpit-navy hover:border-slate-300 hover:bg-slate-50"
               >
-                2026 Scholarship Program
+                2027 Scholarship Program
               </Link>
 
               <Link
@@ -188,7 +188,7 @@ export function MobileNavDrawer({ open, onClose }: MobileNavDrawerProps) {
                 }}
                 className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-cockpit-navy px-4 text-sm font-bold text-white hover:bg-slate-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-400/60"
               >
-                <span>Talk to Capt. Rohit (Counselor)</span>
+                <span>Talk to Capt. Siya (Counselor)</span>
               </button>
 
               <GoldCtaButton

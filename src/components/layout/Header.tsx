@@ -16,7 +16,6 @@ import {
   Radio,
   Scale,
   Sparkles,
-  Stethoscope,
 } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -65,6 +64,15 @@ const GUIDE_MEGA_CARDS: {
     alt: 'Student pilot undergoing flight medical and simulator readiness',
   },
   {
+    title: 'DGCA Class 2 Medicals',
+    href: '/pilot-guide/dgca-class-2-medical',
+    badge: 'Medicals',
+    badgeTone: 'sky',
+    meta: 'eGCA & Doctors',
+    image: '/images/bento-fleet.webp',
+    alt: 'DGCA Class 2 Medical examination and eGCA registration guide',
+  },
+  {
     title: 'DGCA Computer Number Guide',
     href: '/pilot-guide/dgca-computer-number',
     badge: 'Exam',
@@ -79,26 +87,17 @@ const GUIDE_MEGA_CARDS: {
     badge: 'Budget',
     badgeTone: 'indigo',
     meta: 'ROI Breakdown',
-    image: '/images/bento-fleet.webp',
-    alt: 'Trainer aircraft fleet comparing India vs abroad CPL training cost',
-  },
-  {
-    title: 'Conventional CPL vs Cadet',
-    href: '/pilot-guide/conventional-cpl-vs-cadet-program',
-    badge: 'Comparison',
-    badgeTone: 'rose',
-    meta: 'Airline Track',
     image: '/images/mega-indigo-cadet.webp',
-    alt: 'Cadet pilot program vs conventional CPL pathway',
+    alt: 'Trainer aircraft fleet comparing India vs abroad CPL training cost',
   },
 ]
 
 const GUIDE_QUICK_LINKS = [
   {
-    label: 'DGCA Class 2 Medicals',
-    href: '/pilot-guide/dgca-class-2-medical',
-    icon: Stethoscope,
-    tone: 'text-emerald-700',
+    label: 'Conventional CPL vs Cadet',
+    href: '/pilot-guide/conventional-cpl-vs-cadet-program',
+    icon: Scale,
+    tone: 'text-rose-700',
   },
   {
     label: 'NIOS 12th Maths & Physics',
@@ -107,8 +106,8 @@ const GUIDE_QUICK_LINKS = [
     tone: 'text-sky-700',
   },
   {
-    label: 'Pilot Salary in India 2026',
-    href: '/pilot-guide/pilot-salary-in-india-2026',
+    label: 'Pilot Salary in India 2027',
+    href: '/pilot-guide/pilot-salary-in-india-2027',
     icon: IndianRupee,
     tone: 'text-amber-600',
   },
@@ -204,8 +203,8 @@ export function Header() {
   const showGlass = scrolled || openMenu !== null
   const isDarkHeroTop = false
   const navItemClass = isDarkHeroTop
-    ? 'inline-flex min-h-[48px] items-center gap-1 rounded-full px-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/10 hover:text-amber-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40'
-    : 'inline-flex min-h-[48px] items-center gap-1 rounded-full px-3.5 text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-100 hover:text-cockpit-navy focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-400/60'
+    ? 'inline-flex min-h-[48px] shrink-0 whitespace-nowrap items-center gap-1 rounded-full px-3 text-sm font-semibold text-white transition-colors hover:bg-white/10 hover:text-amber-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40'
+    : 'inline-flex min-h-[48px] shrink-0 whitespace-nowrap items-center gap-1 rounded-full px-3 text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-100 hover:text-cockpit-navy focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-400/60'
 
   const individualSubjects = NAV_LINKS.programs[0].items.slice(1)
 

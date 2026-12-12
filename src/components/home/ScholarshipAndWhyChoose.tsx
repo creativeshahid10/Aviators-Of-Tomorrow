@@ -72,7 +72,7 @@ const WHY_CARDS = [
 
 /**
  * Combines PixelSquad's sticky-left + 4x2 grid layout with the official
- * AOT Progressive Scholarship 2026–2027 slab breakdown.
+ * AOT Progressive Scholarship 2027 – 2028 slab breakdown.
  */
 export function ScholarshipAndWhyChoose() {
   return (
@@ -117,12 +117,12 @@ export function ScholarshipAndWhyChoose() {
           </div>
         </div>
 
-        {/* Official AOT Progressive Scholarship 2026–2027 Breakdown */}
+        {/* Official AOT Progressive Scholarship 2027 – 2028 Breakdown */}
         <div id="scholarship-block" className="border-t border-slate-100 pt-10">
           <div className="space-y-2">
             <div className="inline-flex items-center gap-2 rounded-full border border-[#D4E2F1] bg-white px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-cockpit-navy shadow-sm sm:text-xs">
               <GraduationCap className="h-4 w-4 shrink-0 text-cockpit-navy" aria-hidden="true" />
-              <span>AOT PROGRESSIVE SCHOLARSHIP 2026 – 2027</span>
+              <span>AOT PROGRESSIVE SCHOLARSHIP 2027 – 2028</span>
             </div>
 
             <h2 className="text-2xl font-black tracking-tight text-[#0F172A] sm:text-3xl lg:whitespace-nowrap lg:text-[30px] xl:text-[36px]">

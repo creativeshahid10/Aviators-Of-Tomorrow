@@ -84,3 +84,11 @@ body {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+video::cue {
+  opacity: 0;
+}
+
+video::-webkit-media-text-track-container {
+  display: none !important;
+}

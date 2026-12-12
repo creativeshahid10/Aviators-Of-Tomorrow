@@ -1,5 +1,6 @@
 import { ArrowRight, Calendar, UserCheck } from 'lucide-react'
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { JsonLd } from '@/components/seo/JsonLd'
@@ -30,6 +31,7 @@ export async function generateMetadata({ params }: BlogArticleProps): Promise<Me
     title: post.metaTitle,
     description: post.metaDescription,
     path: post.path,
+    image: post.featuredImage,
   })
 }
 
@@ -40,7 +42,7 @@ export default async function BlogArticlePage({ params }: BlogArticleProps) {
     notFound()
   }
 
-  const otherArticles = PILOT_BLOG_ARTICLES.filter((item) => item.slug !== post.slug)
+  const otherArticles = PILOT_BLOG_ARTICLES.filter((item) => item.slug !== post.slug).slice(0, 6)
 
   return (
     <>
@@ -106,9 +108,21 @@ export default async function BlogArticlePage({ params }: BlogArticleProps) {
 
       <section className="bg-white py-14 sm:py-16">
         <div className="mx-auto max-w-4xl space-y-8 px-4 sm:px-6 lg:px-8">
-          {post.sections.map((section) => (
+          {post.featuredImage ? (
+            <div className="overflow-hidden rounded-3xl border border-slate-200 bg-slate-100 shadow-sm">
+              <Image
+                src={post.featuredImage}
+                alt={post.title}
+                width={1200}
+                height={675}
+                className="aspect-[16/9] w-full object-cover"
+              />
+            </div>
+          ) : null}
+
+          {post.sections.map((section, idx) => (
             <article
-              key={section.heading}
+              key={`${section.heading}-${idx}`}
               className="rounded-2xl border border-slate-200 bg-slate-50/70 p-6 shadow-sm sm:p-8"
             >
               <h2 className="text-xl font-black text-cockpit-navy sm:text-2xl">{section.heading}</h2>

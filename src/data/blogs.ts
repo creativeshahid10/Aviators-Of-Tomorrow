@@ -1,4 +1,5 @@
 import type { FaqEntry } from '@/types/aviation'
+import wpBlogsData from './wp-blogs.json'
 
 export interface PilotBlogArticle {
   slug: string
@@ -11,24 +12,26 @@ export interface PilotBlogArticle {
   metaTitle: string
   metaDescription: string
   directAnswer: string
+  featuredImage?: string
   sections: { heading: string; body: string }[]
   faqs: FaqEntry[]
 }
 
-export const PILOT_BLOG_ARTICLES: PilotBlogArticle[] = [
+const CURATED_BLOG_ARTICLES: PilotBlogArticle[] = [
   {
-    slug: 'dgca-exam-calendar-strategy-2026',
-    path: '/blogs/dgca-exam-calendar-strategy-2026',
+    slug: 'dgca-exam-calendar-strategy-2027',
+    path: '/blogs/dgca-exam-calendar-strategy-2027',
     category: 'DGCA Exam Strategy',
-    publishedAt: '2026-03-15',
+    publishedAt: '2027-03-15',
     readTime: '5 min read',
-    authorName: 'Captain Rohit Sharma',
-    title: 'DGCA 2026 Exam Calendar & 90-Day Paper Clearance Strategy',
-    metaTitle: 'DGCA 2026 Exam Strategy Guide | Aviators Of Tomorrow',
+    authorName: 'Capt. Siya',
+    title: 'DGCA 2027 Exam Calendar & 90-Day Paper Clearance Strategy',
+    metaTitle: 'DGCA 2027 Exam Strategy Guide | Aviators Of Tomorrow',
     metaDescription:
-      'Plan your DGCA Navigation, Meteorology, Air Regulations & Technical exam order in 2026 to clear all papers in your first attempt.',
+      'Plan your DGCA Navigation, Meteorology, Air Regulations & Technical exam order in 2027 to clear all papers in your first attempt.',
     directAnswer:
       'Clearing all 6 DGCA CPL subjects within 4 to 6 months starts by pairing Aviation Meteorology and Air Regulations with progressive Air Navigation numericals in your first cycle, locking 70%+ first-attempt passes without burnout.',
+    featuredImage: '/images/bento-cockpit.webp',
     sections: [
       {
         heading: '1. Pair High-Scoring Theory With Navigation Numericals',
@@ -55,15 +58,16 @@ export const PILOT_BLOG_ARTICLES: PilotBlogArticle[] = [
     slug: 'how-to-clear-air-navigation-first-attempt',
     path: '/blogs/how-to-clear-air-navigation-first-attempt',
     category: 'Subject Mastery',
-    publishedAt: '2026-03-28',
+    publishedAt: '2027-03-28',
     readTime: '6 min read',
-    authorName: 'Captain Rohit Sharma',
+    authorName: 'Capt. Siya',
     title: 'How to Clear DGCA Air Navigation on Your First Attempt',
     metaTitle: 'Clear DGCA Air Navigation Exam | Aviators Of Tomorrow',
     metaDescription:
       'Avoid the most common Air Navigation calculation traps: wind triangle speed, 1-in-60 rule, CRP-5 flight computer & Pariksha time management.',
     directAnswer:
       'Most candidates miss DGCA Air Navigation not from theory gaps, but from slow CRP-5 flight computer execution under timer pressure. Mastering mental 1-in-60 corrections, plotting accuracy, and timed Pariksha CBT drills guarantees confident 80%+ scores.',
+    featuredImage: '/images/bento-simulator.webp',
     sections: [
       {
         heading: 'Master CRP-5 & Mental Wind Triangle Sanity Checks',
@@ -83,18 +87,19 @@ export const PILOT_BLOG_ARTICLES: PilotBlogArticle[] = [
     ],
   },
   {
-    slug: 'choosing-flying-school-india-vs-south-africa-2026',
-    path: '/blogs/choosing-flying-school-india-vs-south-africa-2026',
+    slug: 'choosing-flying-school-india-vs-south-africa-2027',
+    path: '/blogs/choosing-flying-school-india-vs-south-africa-2027',
     category: 'Career Roadmap',
-    publishedAt: '2026-04-06',
+    publishedAt: '2027-04-06',
     readTime: '6 min read',
     authorName: 'Capt. Senior Commander & Ground Team',
-    title: 'Choosing a Flying School in 2026: India vs South Africa vs USA',
+    title: 'Choosing a Flying School in 2027: India vs South Africa vs USA',
     metaTitle: 'India vs South Africa vs USA FTO | Aviators Of Tomorrow',
     metaDescription:
       'Unbiased Airline Captain checklist before paying flying school advances: DGCA conversion timeline, weather windows, fleet ratio & hidden fees.',
     directAnswer:
       'Always clear your DGCA ground exams and Computer Number in India BEFORE wiring large flying school deposits abroad. Completing DGCA theory first protects your medical window and shortens India vs South Africa/USA CPL completion by 4 to 6 months.',
+    featuredImage: '/images/bento-fleet.webp',
     sections: [
       {
         heading: 'Verify Instructor-to-Aircraft Availability First',
@@ -113,6 +118,13 @@ export const PILOT_BLOG_ARTICLES: PilotBlogArticle[] = [
       },
     ],
   },
+]
+
+const curatedSlugs = new Set(CURATED_BLOG_ARTICLES.map((post) => post.slug))
+
+export const PILOT_BLOG_ARTICLES: PilotBlogArticle[] = [
+  ...CURATED_BLOG_ARTICLES,
+  ...(wpBlogsData as PilotBlogArticle[]).filter((post) => !curatedSlugs.has(post.slug)),
 ]
 
 export function getBlogArticleBySlug(slug: string): PilotBlogArticle | undefined {

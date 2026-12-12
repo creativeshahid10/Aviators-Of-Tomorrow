@@ -116,7 +116,7 @@ export function ProgramHeroSection({
 
   const whatsappUrl = buildWhatsAppLink(
     SITE_CONFIG.phoneE164,
-    `Hi Aviators Of Tomorrow, I need pilot career guidance for ${program.title} & 2026 Scholarship.`
+    `Hi Aviators Of Tomorrow, I need pilot career guidance for ${program.title} & 2027 Scholarship.`
   )
 
   const titleWords = program.title.trim().split(/\s+/)
@@ -136,7 +136,7 @@ export function ProgramHeroSection({
             loop
             muted={muted}
             playsInline
-            preload="auto"
+            preload="metadata"
             onPlay={() => syncSingleActiveVideo(muted)}
             className="h-full w-full object-contain object-bottom"
           />
@@ -145,14 +145,14 @@ export function ProgramHeroSection({
             className="pointer-events-none absolute inset-0 z-10"
             style={{
               background:
-                'linear-gradient(to bottom, #ffffff 0%, rgba(255,255,255,0.68) 4%, rgba(255,255,255,0.22) 7.5%, rgba(255,255,255,0) 10%), linear-gradient(to top, #ffffff 0%, rgba(255,255,255,0.68) 4%, rgba(255,255,255,0.22) 7.5%, rgba(255,255,255,0) 10%), linear-gradient(to right, #ffffff 0%, rgba(255,255,255,0.68) 4%, rgba(255,255,255,0.22) 7.5%, rgba(255,255,255,0) 10%), linear-gradient(to left, #ffffff 0%, rgba(255,255,255,0.68) 4%, rgba(255,255,255,0.22) 7.5%, rgba(255,255,255,0) 10%)',
+                'linear-gradient(to bottom, #ffffff 0%, rgba(255,255,255,0.68) 4%, rgba(255,255,255,0.22) 7.5%, rgba(255,255,255,0) 10%), linear-gradient(to top, rgba(255,255,255,0.85) 0%, rgba(255,255,255,0.35) 1.5%, rgba(255,255,255,0) 4%), linear-gradient(to right, #ffffff 0%, rgba(255,255,255,0.68) 4%, rgba(255,255,255,0.22) 7.5%, rgba(255,255,255,0) 10%), linear-gradient(to left, #ffffff 0%, rgba(255,255,255,0.68) 4%, rgba(255,255,255,0.22) 7.5%, rgba(255,255,255,0) 10%)',
             }}
           />
         </div>
       </div>
 
-      {/* Desktop Mute & Replay Controls above grid (z-40) */}
-      <div className="pointer-events-auto absolute bottom-[142px] right-[26%] z-40 hidden items-center gap-2.5 lg:flex">
+      {/* Desktop Mute & Replay Controls above grid (z-30 so header mega-menu backdrop blurs them) */}
+      <div className="pointer-events-auto absolute bottom-[142px] right-[26%] z-30 hidden items-center gap-2.5 lg:flex">
         <button
           type="button"
           onClick={toggleMute}

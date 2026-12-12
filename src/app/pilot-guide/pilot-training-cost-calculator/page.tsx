@@ -9,9 +9,9 @@ import { buildRouteMetadata } from '@/lib/seo/metadata'
 import { formatINR } from '@/lib/utils'
 
 export const metadata = buildRouteMetadata({
-  title: 'Pilot Training Cost Calculator 2026 | Aviators Of Tomorrow',
+  title: 'Pilot Training Cost Calculator 2027 | Aviators Of Tomorrow',
   description:
-    'Estimate your 2026 Indian CPL budget with AOT Class XII scholarships (₹40k–₹70k off ₹2,90,000), India vs Abroad flying & Type Rating.',
+    'Estimate your 2027 Indian CPL budget with AOT Class XII scholarships (₹40k–₹70k off ₹2,90,000), India vs Abroad flying & Type Rating.',
   path: '/pilot-guide/pilot-training-cost-calculator',
 })
 
@@ -39,7 +39,7 @@ export default function PilotCostCalculatorPage() {
             <div className="min-w-0 space-y-4 lg:col-span-6">
               <span className="inline-flex items-center gap-2 rounded-full bg-hero-pill px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-wider text-cockpit-navy">
                 <Calculator className="h-3.5 w-3.5 text-amber-600" aria-hidden="true" />
-                TRANSPARENT 2026 CPL FEE PLANNER
+                TRANSPARENT 2027 CPL FEE PLANNER
               </span>
               <h1 className="text-3xl font-extrabold leading-[1.12] tracking-[-0.02em] text-cockpit-navy sm:text-5xl">
                 Commercial Pilot Training &amp; Scholarship Cost Calculator

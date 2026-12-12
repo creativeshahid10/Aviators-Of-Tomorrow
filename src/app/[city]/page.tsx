@@ -1,5 +1,6 @@
-import { ArrowUpRight, CheckCircle2, Clock, GraduationCap, MapPin, PlaneTakeoff } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Award, Camera, CheckCircle2, Clock, GraduationCap, MapPin, PlaneTakeoff } from 'lucide-react'
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { JsonLd } from '@/components/seo/JsonLd'
@@ -8,10 +9,10 @@ import { FaqAccordion } from '@/components/ui/FaqAccordion'
 import { LeadInquiryForm } from '@/components/ui/LeadInquiryForm'
 import { ProgramActionButtons } from '@/components/ui/ProgramActionButtons'
 import { SectionHeading } from '@/components/ui/SectionHeading'
-import { CITY_HUBS, CORE_PROGRAMS, getCityBySlug } from '@/data/catalog'
+import { CITY_HUBS, CORE_PROGRAMS, FACULTY_PROFILES, getCityBySlug } from '@/data/catalog'
 import { SITE_CONFIG } from '@/lib/constants/site'
 import { buildRouteMetadata } from '@/lib/seo/metadata'
-import { buildOrganizationSchema } from '@/lib/seo/schema'
+import { buildOrganizationSchema, buildPersonSchema } from '@/lib/seo/schema'
 import { formatINR } from '@/lib/utils'
 
 export const dynamicParams = false
@@ -62,9 +63,12 @@ export default async function CityLandingPage({ params }: CityLandingProps) {
     },
   ]
 
+  const leadInstructor = FACULTY_PROFILES[0]
+
   return (
     <>
       <JsonLd data={buildOrganizationSchema()} />
+      {leadInstructor ? <JsonLd data={buildPersonSchema(leadInstructor)} /> : null}
 
       <section className="relative overflow-x-hidden border-b border-slate-200/80 bg-white pb-12 pt-20 text-cockpit-navy sm:pb-16 md:pt-24 lg:pt-[108px]">
         <div
@@ -204,6 +208,102 @@ export default async function CityLandingPage({ params }: CityLandingProps) {
                 </Link>
               ))}
             </div>
+
+            <div className="flex flex-wrap gap-3 pt-2">
+              <Link
+                href="/programs/dgca-cpl-ground-classes"
+                className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-cockpit-navy px-6 text-sm font-bold text-white transition-colors hover:bg-slate-800"
+              >
+                <span>View Commercial Pilot License (CPL) Course</span>
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <Link
+                href="/programs"
+                className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-slate-300 bg-white px-6 text-sm font-bold text-cockpit-navy transition-colors hover:bg-slate-100"
+              >
+                <span>Explore All Main Programs</span>
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
+
+          {/* Institute Photos & Pilot Trainers */}
+          <div className="grid gap-8 rounded-3xl border border-slate-200 bg-slate-50/70 p-6 sm:p-8 lg:grid-cols-12">
+            <div className="space-y-4 lg:col-span-7">
+              <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-sky-800">
+                <Camera className="h-4 w-4" aria-hidden="true" />
+                INSTITUTE CAMPUS &amp; SIMULATOR LAB — DWARKA SECTOR 7
+              </span>
+              <h2 className="text-2xl font-black text-cockpit-navy">
+                Inside Aviators Of Tomorrow Training Facility
+              </h2>
+              <div className="grid gap-3 sm:grid-cols-3">
+                <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+                  <Image
+                    src="/images/bento-classroom.webp"
+                    alt="Aviators Of Tomorrow 10-student DGCA ground classroom in Dwarka Sector 7"
+                    width={400}
+                    height={260}
+                    className="aspect-[4/3] w-full object-cover"
+                  />
+                </div>
+                <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+                  <Image
+                    src="/images/bento-simulator.webp"
+                    alt="Flight simulator cockpit orientation lab at Aviators Of Tomorrow"
+                    width={400}
+                    height={260}
+                    className="aspect-[4/3] w-full object-cover"
+                  />
+                </div>
+                <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+                  <Image
+                    src="/images/bento-cockpit.webp"
+                    alt="Commercial airline cockpit mentoring session"
+                    width={400}
+                    height={260}
+                    className="aspect-[4/3] w-full object-cover"
+                  />
+                </div>
+              </div>
+            </div>
+
+            {leadInstructor ? (
+              <div className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm lg:col-span-5">
+                <div>
+                  <div className="flex items-center gap-4">
+                    <div className="h-20 w-20 shrink-0 overflow-hidden rounded-2xl border-2 border-amber-400">
+                      <Image
+                        src="/images/mentor-captain.webp"
+                        alt={leadInstructor.name}
+                        width={80}
+                        height={80}
+                        className="h-full w-full object-cover object-top"
+                      />
+                    </div>
+                    <div>
+                      <span className="inline-flex items-center gap-1 text-[11px] font-extrabold uppercase tracking-wider text-sky-800">
+                        <Award className="h-3.5 w-3.5 text-amber-600" aria-hidden="true" />
+                        Airline Captain Mentors
+                      </span>
+                      <h3 className="text-lg font-black text-cockpit-navy">{leadInstructor.name}</h3>
+                      <p className="text-xs font-bold text-slate-600">
+                        {SITE_CONFIG.stats.experience} • {SITE_CONFIG.stats.flightHours}
+                      </p>
+                    </div>
+                  </div>
+                  <p className="mt-4 text-sm leading-relaxed text-slate-700">{leadInstructor.bio}</p>
+                </div>
+                <div className="mt-4 border-t border-slate-100 pt-3">
+                  <Link
+                    href="/about-us"
+                    className="inline-flex items-center gap-1 text-xs font-extrabold text-sky-800 hover:text-cockpit-navy"
+                  >
+                    Meet Leadership &amp; Advisors →
+                  </Link>
+                </div>
+              </div>
+            ) : null}
           </div>
 
           <div className="space-y-3 border-t border-slate-200 pt-8">

@@ -12,7 +12,7 @@ import { formatINR } from '@/lib/utils'
 export const metadata = buildRouteMetadata({
   title: 'Download DGCA CPL Syllabus & Fee PDF | Aviators Of Tomorrow',
   description:
-    'Download the official 2026 AOT DGCA CPL 6-subject syllabus, 30 hrs simulator plan & ₹40,000–₹70,000 Class XII scholarship fee guide PDF.',
+    'Download the official 2027 AOT DGCA CPL 6-subject syllabus, 30 hrs simulator plan & ₹40,000–₹70,000 Class XII scholarship fee guide PDF.',
   path: '/free-resources/syllabus-download',
 })
 
@@ -40,11 +40,11 @@ export default function SyllabusDownloadPage() {
             <div className="min-w-0 space-y-5 lg:col-span-7">
               <span className="inline-flex max-w-full flex-wrap items-center gap-2 rounded-full bg-hero-pill px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-wider text-cockpit-navy">
                 <FileText className="h-3.5 w-3.5 text-emerald-700" aria-hidden="true" />
-                OFFICIAL 2026 SYLLABUS &amp; SCHOLARSHIP BROCHURE (PDF)
+                OFFICIAL 2027 SYLLABUS &amp; SCHOLARSHIP BROCHURE (PDF)
               </span>
 
               <h1 className="text-3xl font-extrabold leading-[1.12] tracking-[-0.02em] text-cockpit-navy sm:text-5xl">
-                DGCA CPL Complete Syllabus &amp; 2026 Fee Structure PDF
+                DGCA CPL Complete Syllabus &amp; 2027 Fee Structure PDF
               </h1>
 
               <p className="max-w-2xl text-base leading-relaxed text-slate-700 sm:text-lg">
@@ -56,11 +56,11 @@ export default function SyllabusDownloadPage() {
               <div className="flex flex-wrap items-center gap-3">
                 <a
                   href="/downloads/aot-dgca-cpl-syllabus-2026.pdf"
-                  download="AOT-DGCA-CPL-Syllabus-2026.pdf"
+                  download="AOT-DGCA-CPL-Syllabus-2027.pdf"
                   className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-gradient-to-r from-aviation-gold via-aviation-gold-bright to-aviation-gold-deep px-7 text-sm font-bold text-slate-950 shadow-lg transition-transform hover:scale-[1.02] focus:outline-none focus-visible:ring-2 focus-visible:ring-aviation-gold"
                 >
                   <Download className="h-4 w-4" aria-hidden="true" />
-                  <span>Download 2026 Syllabus PDF</span>
+                  <span>Download 2027 Syllabus PDF</span>
                 </a>
                 <a
                   href="/downloads/aot-dgca-cpl-syllabus-2026.pdf"

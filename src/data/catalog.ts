@@ -10,7 +10,7 @@ import type {
 export const FACULTY_PROFILES: FacultyProfile[] = [
   {
     id: 'capt-senior-commander',
-    name: 'Capt. Senior Commander & Ground Team',
+    name: 'Captain & Ground Team',
     role: 'Chief Ground Instructor & Commercial Airline Captain',
     credentials: 'ATPL Holder • 35+ Years Airline Experience Across Faculty',
     flightHours: '100,000+ hrs (Team Consolidated)',
@@ -471,49 +471,6 @@ export const CORE_PROGRAMS: AviationProgram[] = [
     leadInstructorId: 'capt-senior-commander',
   },
   {
-    slug: 'indigo-cadet-pilot-programme',
-    path: '/programs/indigo-cadet-pilot-programme',
-    category: 'airline_cadet',
-    title: 'IndiGo Cadet Pilot Programme Preparation',
-    shortTitle: 'IndiGo Cadet Prep',
-    metaTitle: 'IndiGo Cadet Pilot Programme Prep | Aviators Of Tomorrow',
-    metaDescription:
-      'Prepare for IndiGo Cadet Pilot selection: ADAPT, CASS, Psychometric, Group Activity & Airline HR/Technical Interview.',
-    tagline: 'End-to-end mentorship for IndiGo CPP FTO selection rounds.',
-    directAnswer:
-      'IndiGo Cadet Pilot Programme preparation trains aspirants across all selection stages: online aptitude and CASS/ADAPT testing, simulator coordination assessment, group exercises, and airline panel technical & HR interviews.',
-    duration: '6–8 Weeks',
-    mode: 'Online Live + Offline Delhi NCR',
-    nextBatch: '1st of Every Month',
-    examTarget: 'IndiGo CPP Selection Clearance',
-    passingMark: 'Stage-by-Stage Airline Benchmark',
-    highlights: [
-      'ADAPT, Fast-Track Maths, Physics & Spatial Orientation drills',
-      'Group Discussion & Behavioral Event Interview coaching',
-      'Mock technical interviews led by Commercial Airline Captains',
-    ],
-    modules: [
-      {
-        code: 'CPP-IND-1',
-        title: 'Aptitude, Psychometric & Sim Screening',
-        topics: ['ADAPT / COMPASS Multitasking', 'Mental Arithmetic & Physics', 'Hand-Eye Simulator Coordination'],
-      },
-      {
-        code: 'CPP-IND-2',
-        title: 'Group Task & Airline Panel Interview',
-        topics: ['IndiGo Fleet & CRM Values', 'Technical Aviation Basics', 'Personal Interview Mock Boards'],
-      },
-    ],
-    faqs: [
-      {
-        question: 'What is the minimum eligibility for IndiGo Cadet Pilot Programme?',
-        answer:
-          'Candidates need 10+2 with Physics, Mathematics, and English (typically 51%+ per subject as specified by partner FTOs), valid passport, and Class 2/Class 1 DGCA medical fitness.',
-      },
-    ],
-    leadInstructorId: 'capt-senior-commander',
-  },
-  {
     slug: 'air-india-cadet-programme',
     path: '/programs/air-india-cadet-programme',
     category: 'airline_cadet',
@@ -552,49 +509,6 @@ export const CORE_PROGRAMS: AviationProgram[] = [
         question: 'Can Commerce/Arts students apply for Cadet Pilot Programs via NIOS?',
         answer:
           'Yes, once you clear 12th Maths and Physics via NIOS On-Demand exams and meet the FTO percentage criteria, you can apply for cadet selections.',
-      },
-    ],
-    leadInstructorId: 'capt-senior-commander',
-  },
-  {
-    slug: 'akasa-cpp',
-    path: '/programs/akasa-cpp',
-    category: 'airline_cadet',
-    title: 'Akasa Air Cadet Pilot Program (CPP) Prep',
-    shortTitle: 'Akasa Air CPP',
-    metaTitle: 'Akasa Air Cadet Pilot Prep | Aviators Of Tomorrow',
-    metaDescription:
-      'Targeted coaching for Akasa Air Cadet Pilot selection tests, psychometric screening, and final interview rounds.',
-    tagline: 'Focused aptitude, psychometric, and technical interview mastery for Akasa Air.',
-    directAnswer:
-      'Akasa Air Cadet Pilot Program preparation covers stage-wise assessment readiness including aviation aptitude tests, simulator screening, group activities, and interview coaching with experienced airline commanders.',
-    duration: '6 Weeks',
-    mode: 'Online Live + Offline Delhi NCR',
-    nextBatch: '1st of Every Month',
-    examTarget: 'Akasa Air CPP Selection',
-    passingMark: 'Airline Panel Selection',
-    highlights: [
-      'Akasa-specific interview & Boeing 737 MAX fleet familiarity',
-      'Timed cognitive, numerical, and hand-eye coordination drills',
-      'Complete Class 1 Medical & DGCA documentation support',
-    ],
-    modules: [
-      {
-        code: 'CPP-AK-1',
-        title: 'Aptitude & Psychometric Prep',
-        topics: ['Quantitative & Physics Screening', 'Situational Judgement', 'Multitasking Drills'],
-      },
-      {
-        code: 'CPP-AK-2',
-        title: 'Panel Interview & Group Assessment',
-        topics: ['Airline Culture Fit', 'Core Flight Principles', 'Structured Mock Interviews'],
-      },
-    ],
-    faqs: [
-      {
-        question: 'Does Akasa CPP require prior flying experience?',
-        answer:
-          'No, Cadet Pilot Programs are designed for ab-initio candidates starting from zero flying hours.',
       },
     ],
     leadInstructorId: 'capt-senior-commander',
@@ -848,8 +762,8 @@ export const PILOT_GUIDES: PilotGuidePage[] = [
   {
     slug: 'how-to-become-a-pilot-in-india',
     path: '/pilot-guide/how-to-become-a-pilot-in-india',
-    title: 'How to Become a Commercial Pilot in India (2026 Roadmap)',
-    metaTitle: 'How to Become a Pilot in India 2026 | Aviators Of Tomorrow',
+    title: 'How to Become a Commercial Pilot in India (2027 Roadmap)',
+    metaTitle: 'How to Become a Pilot in India 2027 | Aviators Of Tomorrow',
     metaDescription:
       'Complete 5-step guide to becoming a pilot in India after 12th: eligibility, DGCA medicals, Computer Number, ground school & cost.',
     directAnswer:
@@ -895,7 +809,7 @@ export const PILOT_GUIDES: PilotGuidePage[] = [
     slug: 'dgca-computer-number',
     path: '/pilot-guide/dgca-computer-number',
     title: 'DGCA Computer Number Application Guide (Pariksha Portal)',
-    metaTitle: 'DGCA Computer Number Guide 2026 | Aviators Of Tomorrow',
+    metaTitle: 'DGCA Computer Number Guide 2027 | Aviators Of Tomorrow',
     metaDescription:
       'Avoid rejection on your DGCA Computer Number application. Complete document checklist, board verification & Pariksha steps.',
     directAnswer:
@@ -936,14 +850,14 @@ export const PILOT_GUIDES: PilotGuidePage[] = [
     ],
   },
   {
-    slug: 'pilot-salary-in-india-2026',
-    path: '/pilot-guide/pilot-salary-in-india-2026',
-    title: 'Commercial Pilot Salary in India 2026 (First Officer to Captain)',
-    metaTitle: 'Pilot Salary in India 2026 | Aviators Of Tomorrow',
+    slug: 'pilot-salary-in-india-2027',
+    path: '/pilot-guide/pilot-salary-in-india-2027',
+    title: 'Commercial Pilot Salary in India 2027 (First Officer to Captain)',
+    metaTitle: 'Pilot Salary in India 2027 | Aviators Of Tomorrow',
     metaDescription:
-      'Explore realistic 2026 pilot salaries in India across IndiGo, Air India, and Akasa Air from Junior First Officer to Captain.',
+      'Explore realistic 2027 pilot salaries in India across IndiGo, Air India, and Akasa Air from Junior First Officer to Captain.',
     directAnswer:
-      'In India (2026), a Junior First Officer on narrow-body jets (A320/B737) typically earns ₹1.5L–₹2.5L per month, Senior First Officers earn ₹3L–₹4.5L per month, and Captains earn ₹6L–₹10L+ per month depending on flying hours and airline.',
+      'In India (2027), a Junior First Officer on narrow-body jets (A320/B737) typically earns ₹1.5L–₹2.5L per month, Senior First Officers earn ₹3L–₹4.5L per month, and Captains earn ₹6L–₹10L+ per month depending on flying hours and airline.',
     keySteps: [
       { step: 1, title: 'Junior / Second Officer', summary: 'Approx. ₹1.5L – ₹2.5L/month post-Type Rating release on A320/B737.' },
       { step: 2, title: 'Senior First Officer (1,500+ hrs)', summary: 'Approx. ₹3.0L – ₹4.5L/month with sector allowances.' },
@@ -960,8 +874,8 @@ export const PILOT_GUIDES: PilotGuidePage[] = [
   {
     slug: 'dgca-class-1-medical',
     path: '/pilot-guide/dgca-class-1-medical',
-    title: 'DGCA Class 1 Medical Examination in India (2026 Checklist)',
-    metaTitle: 'DGCA Class 1 Medical Guide 2026 | Aviators Of Tomorrow',
+    title: 'DGCA Class 1 Medical Examination in India (2027 Checklist)',
+    metaTitle: 'DGCA Class 1 Medical Guide 2027 | Aviators Of Tomorrow',
     metaDescription:
       'Learn how to book DGCA Class 1 Initial medical at AFCME Delhi, IAM Bangalore or MEC Kolkata via eGCA: required tests, validity & renewal rules.',
     directAnswer:
@@ -999,12 +913,12 @@ export const PILOT_GUIDES: PilotGuidePage[] = [
   {
     slug: 'pilot-training-cost-india-vs-abroad',
     path: '/pilot-guide/pilot-training-cost-india-vs-abroad',
-    title: 'Commercial Pilot Training Cost: India vs Abroad (2026)',
+    title: 'Commercial Pilot Training Cost: India vs Abroad (2027)',
     metaTitle: 'Pilot Training Cost India vs Abroad | Aviators Of Tomorrow',
     metaDescription:
-      'Compare realistic 2026 CPL flying training costs across India, South Africa, USA & New Zealand including ground school, conversion & Type Rating.',
+      'Compare realistic 2027 CPL flying training costs across India, South Africa, USA & New Zealand including ground school, conversion & Type Rating.',
     directAnswer:
-      'Becoming a commercial pilot in 2026 costs between ₹55 Lakhs and ₹85 Lakhs via conventional flying in India or abroad (South Africa/USA/NZ), including ground school (₹2.90L base minus up to ₹70,000 scholarship at AOT), 200 hours of flying, and optional A320/B737 Type Rating.',
+      'Becoming a commercial pilot in 2027 costs between ₹55 Lakhs and ₹85 Lakhs via conventional flying in India or abroad (South Africa/USA/NZ), including ground school (₹2.90L base minus up to ₹70,000 scholarship at AOT), 200 hours of flying, and optional A320/B737 Type Rating.',
     keySteps: [
       {
         step: 1,
@@ -1033,7 +947,7 @@ export const PILOT_GUIDES: PilotGuidePage[] = [
   {
     slug: 'conventional-cpl-vs-cadet-program',
     path: '/pilot-guide/conventional-cpl-vs-cadet-program',
-    title: 'Conventional CPL vs Airline Cadet Pilot Programme (2026)',
+    title: 'Conventional CPL vs Airline Cadet Pilot Programme (2027)',
     metaTitle: 'Conventional CPL vs Cadet Program | Aviators Of Tomorrow',
     metaDescription:
       'Detailed comparison of Conventional CPL (India/Abroad) vs IndiGo & Air India Cadet Pilot Programs across cost, timeline, selection & ROI.',
@@ -1350,6 +1264,111 @@ export const CITY_HUBS: CityHubPage[] = [
         question: 'Does Aviators Of Tomorrow assist Gujarat students with DGCA Computer Number & medical booking?',
         answer:
           'Yes, our admissions desk guides students step-by-step on Pariksha Computer Number documentation, BVC verification, and Class 2/Class 1 medicals.',
+      },
+    ],
+  },
+  {
+    slug: 'dgca-ground-classes-in-dwarka-delhi',
+    path: '/dgca-ground-classes-in-dwarka-delhi',
+    city: 'Dwarka Sector 7, 6, 9, 10, 12 & Dwarka Mor',
+    state: 'New Delhi',
+    title: 'DGCA Ground Classes in Dwarka Sector 7, Delhi',
+    metaTitle: 'DGCA Ground Classes in Dwarka Sector 7 | Aviators Of Tomorrow',
+    metaDescription:
+      'Join 10-student DGCA CPL ground classes at D-406, Ramphal Chowk, Sector 7 Dwarka — serving Sector 6, 9, 10, 12 & Dwarka Mor with 30 hrs simulator.',
+    directAnswer:
+      'Located at D-406, Ramphal Chowk, Sector 7 Dwarka, Aviators Of Tomorrow is the flagship offline DGCA ground school for students across Dwarka Sector 6, 7, 9, 10, 12, and Dwarka Mor — offering 10-student micro batches, 30 hours of simulator training, and immediate Class XII scholarships.',
+    batchModes: ['Dwarka Sec 7 Flagship Campus', '30 Hrs Glass-Cockpit Sim', '10-Student Micro Batches'],
+    faqs: [
+      {
+        question: 'How close is AOT Dwarka Sector 7 to Sector 9, Sector 10, Sector 12 & Dwarka Mor?',
+        answer:
+          'Our Ramphal Chowk, Sector 7 Dwarka campus is 5–10 minutes from Dwarka Sector 9 Metro, Sector 10 Metro, Sector 6, Sector 12, and Dwarka Mor via Blue Line and e-rickshaw connectivity.',
+      },
+      {
+        question: 'Are PG accommodations available near Dwarka Sector 7 for outstation pilot students?',
+        answer:
+          'Yes. Our admissions desk assists outstation students with verified PG and hostel options within walking distance of Ramphal Chowk and Sector 7/9 Dwarka.',
+      },
+    ],
+  },
+  {
+    slug: 'pilot-training-in-palam-mahavir-enclave',
+    path: '/pilot-training-in-palam-mahavir-enclave',
+    city: 'Palam, Mahavir Enclave, Dashrathpuri & Rajapuri',
+    state: 'New Delhi',
+    title: 'Pilot Training & DGCA Classes near Palam, Mahavir Enclave & Dashrathpuri',
+    metaTitle: 'Pilot Training near Palam & Mahavir Enclave | AOT Dwarka',
+    metaDescription:
+      'DGCA CPL Ground Classes & Airline Prep 5 minutes from Palam, Mahavir Enclave, Dashrathpuri & Rajapuri at AOT Ramphal Chowk, Sector 7 Dwarka.',
+    directAnswer:
+      'Aspirants from Palam, Mahavir Enclave, Dashrathpuri, and Rajapuri reach our Ramphal Chowk, Sector 7 Dwarka campus in under 10 minutes via Palam/Dashrathpuri Metro (Magenta Line) for 10-student DGCA ground classes and 30-hour simulator orientation.',
+    batchModes: ['10 Min From Palam & Dashrathpuri', 'All 6 DGCA Subjects', 'Class XII Waivers'],
+    faqs: [
+      {
+        question: 'How can students from Palam, Mahavir Enclave & Rajapuri commute to AOT Dwarka?',
+        answer:
+          'Students from Palam, Mahavir Enclave, Dashrathpuri, and Rajapuri can reach D-406, Ramphal Chowk, Sector 7 Dwarka in 5–10 minutes by Metro or direct road via Palam-Dabri Marg.',
+      },
+    ],
+  },
+  {
+    slug: 'pilot-training-in-janakpuri',
+    path: '/pilot-training-in-janakpuri',
+    city: 'Janakpuri, Dabri & West Delhi',
+    state: 'New Delhi',
+    title: 'DGCA Pilot Ground Classes near Janakpuri & Dabri, Delhi',
+    metaTitle: 'Pilot Training near Janakpuri & Dabri | Aviators Of Tomorrow',
+    metaDescription:
+      'Master DGCA Navigation, Meteorology, Air Regulations & RTR(A) near Janakpuri & Dabri in 10-student Captain-led batches at AOT Dwarka.',
+    directAnswer:
+      'Students from Janakpuri, Dabri, Uttam Nagar, and West Delhi join Aviators Of Tomorrow at nearby Ramphal Chowk, Sector 7 Dwarka for Captain-led 10-student DGCA CPL ground classes, weekly CBT mocks, and 30 hours of simulator training.',
+    batchModes: ['Direct Blue Line / Dabri Access', 'Captain-Led Theory', 'Weekly Pariksha Mocks'],
+    faqs: [
+      {
+        question: 'Do Janakpuri and Dabri students get both offline and online hybrid flexibility?',
+        answer:
+          'Yes. Students from Janakpuri and Dabri attend our Sector 7 Dwarka offline classes and can switch seamlessly to Live Interactive Online revision whenever needed.',
+      },
+    ],
+  },
+  {
+    slug: 'pilot-training-in-gurgaon',
+    path: '/pilot-training-in-gurgaon',
+    city: 'Gurgaon & Kapashera Border',
+    state: 'Haryana / Delhi NCR',
+    title: 'DGCA Pilot Ground Classes near Kapashera Border & Gurgaon',
+    metaTitle: 'Pilot Training in Gurgaon & Kapashera | Aviators Of Tomorrow',
+    metaDescription:
+      'Commercial Pilot License (CPL) DGCA ground classes & Airline Prep for Gurgaon and Kapashera Border aspirants — 15 mins from Dwarka Sec 7.',
+    directAnswer:
+      'Pilot aspirants from Gurgaon, Kapashera Border, CyberCity, and NH-48 train with Aviators Of Tomorrow Airline Captains via our Sector 7 Dwarka campus (15–20 minutes via Dwarka Expressway / Kapashera) or Live Interactive Online batches.',
+    batchModes: ['Dwarka Expressway Access', 'Airline Cadet & CPL Prep', '30 Hrs Simulator Included'],
+    faqs: [
+      {
+        question: 'How convenient is AOT Dwarka for Gurgaon & Kapashera Border students?',
+        answer:
+          'Our Sector 7 Dwarka center is directly connected via Kapashera Border and Dwarka Expressway, making daily offline classes and weekend simulator sessions easy from Gurgaon.',
+      },
+    ],
+  },
+  {
+    slug: 'pilot-training-in-noida',
+    path: '/pilot-training-in-noida',
+    city: 'Noida & East NCR',
+    state: 'Uttar Pradesh / Delhi NCR',
+    title: 'DGCA Pilot Ground Classes for Noida & East NCR',
+    metaTitle: 'Pilot Training in Noida & East NCR | Aviators Of Tomorrow',
+    metaDescription:
+      'Join 10-student DGCA CPL ground school & Airline Preparation Classes from Noida via Blue Line Metro to Dwarka or Live Interactive Online.',
+    directAnswer:
+      'Aspirants from Noida, Greater Noida, and East NCR prepare for all 6 DGCA CPL subjects, RTR(A), and Airline Cadet assessments through Aviators Of Tomorrow Live Interactive 10-student cohorts and direct Blue Line Metro access to Dwarka.',
+    batchModes: ['Direct Blue Line Metro', 'Live Interactive 10-Student Batch', 'Class XII Scholarships'],
+    faqs: [
+      {
+        question: 'Can Noida students attend weekend simulator sessions at Dwarka Sector 7?',
+        answer:
+          'Yes. Noida students can attend live online theory classes on weekdays and complete hands-on simulator orientation at our Sector 7 Dwarka center via direct Blue Line Metro.',
       },
     ],
   },

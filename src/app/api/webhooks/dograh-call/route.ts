@@ -15,10 +15,17 @@ const STREAM_MAP: Record<string, EducationLevel> = {
 export async function POST(req: Request) {
   try {
     const expectedSecret = process.env.DOGRAH_WEBHOOK_SECRET
-    if (
-      expectedSecret &&
-      !expectedSecret.includes('your-dograh-webhook-secret')
-    ) {
+    const isConfigured =
+      Boolean(expectedSecret) && !expectedSecret!.includes('your-dograh-webhook-secret')
+
+    if (!isConfigured && process.env.NODE_ENV === 'production') {
+      return NextResponse.json(
+        { error: 'Webhook authentication is not configured.' },
+        { status: 503 }
+      )
+    }
+
+    if (isConfigured) {
       const provided = req.headers.get('x-dograh-secret')
       if (provided !== expectedSecret) {
         return NextResponse.json({ error: 'Unauthorized webhook' }, { status: 401 })

@@ -1,3 +1,28 @@
+import { createRequire } from 'node:module'
+
+const require = createRequire(import.meta.url)
+const wpBlogs = require('./src/data/wp-blogs.json')
+
+const RESERVED_ROOT_SLUGS = new Set([
+  'about-us',
+  'airline-preparation-classes',
+  'blogs',
+  'book-free-counseling',
+  'contact',
+  'disclaimer',
+  'eligibility-quiz',
+  'faculty-and-mentors',
+  'faqs',
+  'jobs',
+  'payments',
+  'pilot-guide',
+  'privacy-policy',
+  'programs',
+  'refund-and-scholarship-policy',
+  'student-results-hall-of-fame',
+  'terms-and-conditions',
+])
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
@@ -21,6 +46,12 @@ const nextConfig = {
           {
             key: 'Permissions-Policy',
             value: 'camera=(), microphone=(self), geolocation=(), payment=()',
+          },
+          { key: 'X-DNS-Prefetch-Control', value: 'on' },
+          {
+            key: 'Content-Security-Policy',
+            value:
+              "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://app.dograh.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; media-src 'self' blob:; connect-src 'self' https://*.supabase.co https://app.dograh.com wss://app.dograh.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self';",
           },
         ],
       },
@@ -57,6 +88,130 @@ const nextConfig = {
         destination: '/programs/dgca-cpl-ground-classes',
         permanent: true,
       },
+      {
+        source: '/commercial-pilot-license-cpl',
+        destination: '/programs/dgca-cpl-ground-classes',
+        permanent: true,
+      },
+      {
+        source: '/commercial-pilot-license',
+        destination: '/programs/dgca-cpl-ground-classes',
+        permanent: true,
+      },
+      {
+        source: '/airline-transport-pilot-license',
+        destination: '/programs/atpl-ground-classes',
+        permanent: true,
+      },
+      {
+        source: '/cadet-pilot-programme',
+        destination: '/programs/air-india-cadet-programme',
+        permanent: true,
+      },
+      {
+        source: '/aircraft-type-rating',
+        destination: '/programs/type-rating-prep',
+        permanent: true,
+      },
+      {
+        source: '/dgca-class-1-medical',
+        destination: '/pilot-guide/dgca-class-1-medical',
+        permanent: true,
+      },
+      {
+        source: '/dgca-class-2-medical',
+        destination: '/pilot-guide/dgca-class-2-medical',
+        permanent: true,
+      },
+      {
+        source: '/dgca-computer-number-application-assistance',
+        destination: '/pilot-guide/dgca-computer-number',
+        permanent: true,
+      },
+      {
+        source: '/how-to-become-a-pilot-after-12th',
+        destination: '/pilot-guide/how-to-become-a-pilot-in-india',
+        permanent: true,
+      },
+      {
+        source: '/how-to-become-a-pilot-after-12th-complete-guide',
+        destination: '/pilot-guide/how-to-become-a-pilot-in-india',
+        permanent: true,
+      },
+      {
+        source: '/free-pilot-career-counselling',
+        destination: '/book-free-counseling',
+        permanent: true,
+      },
+      {
+        source: '/aviators-of-tomorrow-reviews',
+        destination: '/student-results-hall-of-fame',
+        permanent: true,
+      },
+      {
+        source: '/about-us-best-pilot-training-institute',
+        destination: '/about-us',
+        permanent: true,
+      },
+      {
+        source: '/refund-and-scholarship-policy',
+        destination: '/refund-policy',
+        permanent: true,
+      },
+      {
+        source: '/pilot-guide/pilot-salary-in-india-2026',
+        destination: '/pilot-guide/pilot-salary-in-india-2027',
+        permanent: true,
+      },
+      {
+        source: '/blogs/dgca-exam-calendar-strategy-2026',
+        destination: '/blogs/dgca-exam-calendar-strategy-2027',
+        permanent: true,
+      },
+      {
+        source: '/blogs/choosing-flying-school-india-vs-south-africa-2026',
+        destination: '/blogs/choosing-flying-school-india-vs-south-africa-2027',
+        permanent: true,
+      },
+      ...wpBlogs
+        .filter((post) => post.slug && post.slug.includes('2027'))
+        .flatMap((post) => {
+          const oldSlug = post.slug.replace(/2027/g, '2026')
+          return [
+            {
+              source: `/${oldSlug}`,
+              destination: `/blogs/${post.slug}`,
+              permanent: true,
+            },
+            {
+              source: `/blogs/${oldSlug}`,
+              destination: `/blogs/${post.slug}`,
+              permanent: true,
+            },
+          ]
+        }),
+      {
+        source: '/terms-of-service',
+        destination: '/terms-and-conditions',
+        permanent: true,
+      },
+      {
+        source: '/aviators-of-tomorrow-dehradun',
+        destination: '/pilot-training-in-delhi',
+        permanent: true,
+      },
+      {
+        source: '/best-pilot-training-in-dehradun',
+        destination: '/pilot-training-in-delhi',
+        permanent: true,
+      },
+      ...wpBlogs
+        .filter((post) => post.slug && !RESERVED_ROOT_SLUGS.has(post.slug))
+        .map((post) => ({
+          source: `/${post.slug}`,
+          destination: `/blogs/${post.slug}`,
+          permanent: true,
+        })),
     ]
   },
 }

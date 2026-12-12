@@ -153,7 +153,7 @@ export default async function ProgramsIndexPage() {
               <div className="max-w-2xl space-y-2">
                 <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-amber-300">
                   <Award className="h-4 w-4" aria-hidden="true" />
-                  PROGRESSIVE SCHOLARSHIP 2026–2027
+                  PROGRESSIVE SCHOLARSHIP 2027 – 2028
                 </span>
                 <h2 className="text-2xl font-black text-white sm:text-3xl">
                   Base 6-Subject CPL Ground Fee: ₹2,90,000 (From ₹2,20,000 After Class XII Waiver)

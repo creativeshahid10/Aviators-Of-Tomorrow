@@ -31,6 +31,11 @@
 - **Image Optimization**: All images must be WebP/AVIF with explicit `width`, `height`, and descriptive `alt` tags.
 - **Security Headers**: Always enforce `Strict-Transport-Security`, `X-Content-Type-Options: nosniff`, and `X-Frame-Options: SAMEORIGIN`.
 
+### E. Mandatory Video SEO & Quality Gate (Before Any Video Upload or Final Git Push)
+- **Compression & Poster**: Every new video MUST be compressed to web-optimized H.264 (`+faststart`, 3–5 MB desktop, 1.5–2.5 MB mobile) with a dedicated WebP poster thumbnail (`< 60 KB`).
+- **Decoded Subtitles (`.vtt`)**: Every video MUST have its spoken audio decoded/transcribed into a WebVTT (`.vtt`) file under `/public/videos/` and wired via `<track kind="captions" ... />`.
+- **VideoObject Schema & Sitemap**: Every page embedding a video MUST include `VideoObject` JSON-LD (`name`, `description`, `thumbnailUrl`, `uploadDate`, `duration`, `contentUrl`, `transcript`, and `Clip` Key Moments) and be listed in `/video-sitemap.xml` for Google Search Console.
+
 ---
 
 ## 2. Active Skills Mounted for this Project

@@ -109,7 +109,7 @@ export function HeroSection() {
 
   const whatsappUrl = buildWhatsAppLink(
     SITE_CONFIG.phoneE164,
-    'Hi Aviators Of Tomorrow, I need pilot career guidance for DGCA Ground School & 2026 Scholarship.'
+    'Hi Aviators Of Tomorrow, I need pilot career guidance for DGCA Ground School & 2027 Scholarship.'
   )
 
   return (
@@ -125,7 +125,7 @@ export function HeroSection() {
             loop
             muted={muted}
             playsInline
-            preload="auto"
+            preload="metadata"
             onPlay={() => syncSingleActiveVideo(muted)}
             className="h-full w-full object-contain object-bottom"
           />
@@ -134,7 +134,7 @@ export function HeroSection() {
             className="pointer-events-none absolute -inset-0.5 z-10"
             style={{
               background:
-                'linear-gradient(to bottom, #ffffff 0%, #ffffff 2%, rgba(255,255,255,0.68) 5%, rgba(255,255,255,0.22) 8%, rgba(255,255,255,0) 11%), linear-gradient(to top, #ffffff 0%, #ffffff 2%, rgba(255,255,255,0.68) 5%, rgba(255,255,255,0.22) 8%, rgba(255,255,255,0) 11%), radial-gradient(ellipse 46% 90% at 50% 52%, rgba(255,255,255,0) 64%, rgba(255,255,255,0.55) 84%, #ffffff 96%), linear-gradient(90deg, #ffffff 0%, #ffffff 3%, rgba(255,255,255,0.75) 10%, rgba(255,255,255,0.28) 17%, rgba(255,255,255,0) 24%, rgba(255,255,255,0) 76%, rgba(255,255,255,0.28) 83%, rgba(255,255,255,0.75) 90%, #ffffff 97%, #ffffff 100%)',
+                'linear-gradient(to bottom, #ffffff 0%, rgba(255,255,255,0.45) 3%, rgba(255,255,255,0) 7%), linear-gradient(to top, rgba(255,255,255,0.92) 0%, rgba(255,255,255,0.58) 2.5%, rgba(255,255,255,0.24) 5.5%, rgba(255,255,255,0.06) 8.5%, rgba(255,255,255,0) 11%), linear-gradient(90deg, rgba(255,255,255,0.75) 0%, rgba(255,255,255,0.25) 3%, rgba(255,255,255,0) 6%, rgba(255,255,255,0) 94%, rgba(255,255,255,0.25) 97%, rgba(255,255,255,0.75) 100%)',
             }}
           />
         </div>
@@ -146,7 +146,7 @@ export function HeroSection() {
       />
 
       <div className="relative mx-auto max-w-[1480px] px-4 pb-10 pt-24 sm:px-6 md:pt-32 lg:px-8 lg:pb-12 lg:pt-36">
-        <div className="pointer-events-auto absolute bottom-[170px] right-8 z-40 hidden items-center gap-2.5 lg:flex xl:right-[420px]">
+        <div className="pointer-events-auto absolute bottom-[170px] right-8 z-30 hidden items-center gap-2.5 lg:flex xl:right-[420px]">
           <button
             type="button"
             onClick={toggleMute}
@@ -202,7 +202,7 @@ export function HeroSection() {
                 loop
                 muted={muted}
                 playsInline
-                preload="auto"
+                preload="metadata"
                 onPlay={() => syncSingleActiveVideo(muted)}
                 className="h-full w-full object-cover object-bottom"
               />
@@ -315,8 +315,8 @@ export function HeroSection() {
                 <div className="flex items-center gap-2.5">
                   <div className="relative h-10 w-10 overflow-hidden rounded-full border border-amber-400">
                     <Image
-                      src="/images/mentor-captain.webp"
-                      alt="Captain Rohit Admissions Counselor"
+                      src="/images/capt-siya.webp"
+                      alt="Capt. Siya Admissions Counselor"
                       width={40}
                       height={40}
                       className="h-full w-full object-cover object-top"
@@ -327,7 +327,7 @@ export function HeroSection() {
                     />
                   </div>
                   <div>
-                    <p className="text-sm font-extrabold text-cockpit-navy">Capt. Rohit</p>
+                    <p className="text-sm font-extrabold text-cockpit-navy">Capt. Siya</p>
                     <p className="text-[11px] font-medium text-slate-700">
                       AOT Pilot Counselor
                     </p>

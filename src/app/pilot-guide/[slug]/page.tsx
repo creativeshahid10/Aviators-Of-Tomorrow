@@ -67,7 +67,7 @@ export default async function PilotGuideDetailPage({ params }: PilotGuideDetailP
               <div className="min-w-0 space-y-5 lg:col-span-7">
                 <span className="inline-flex max-w-full flex-wrap items-center gap-2 rounded-full bg-hero-pill px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-wider text-cockpit-navy">
                   <Compass className="h-3.5 w-3.5 text-sky-700" aria-hidden="true" />
-                  AOT OFFICIAL PILOT GUIDANCE • 2026
+                  AOT OFFICIAL PILOT GUIDANCE • 2027
                 </span>
 
                 <h1 className="text-3xl font-extrabold leading-[1.12] tracking-[-0.02em] text-cockpit-navy sm:text-5xl">

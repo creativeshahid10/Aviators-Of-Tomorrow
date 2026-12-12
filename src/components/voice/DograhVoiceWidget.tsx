@@ -135,8 +135,8 @@ export default function DograhVoiceWidget() {
   const whatsappUrl = buildWhatsAppLink(
     SITE_CONFIG.phoneE164,
     selectedQuestion
-      ? `Hi Captain Rohit, my question: ${selectedQuestion}`
-      : 'Hi Captain Rohit, I need guidance on DGCA Ground Classes & 2026 Scholarship.'
+      ? `Hi Capt. Siya, my question: ${selectedQuestion}`
+      : 'Hi Capt. Siya, I need guidance on DGCA Ground Classes & 2027 Scholarship.'
   )
 
   return (
@@ -145,13 +145,13 @@ export default function DograhVoiceWidget() {
         <button
           type="button"
           onClick={() => openPilotCounselorVoice()}
-          aria-label="Talk to Captain Rohit Live AI Assistant"
+          aria-label="Talk to Capt. Siya Live AI Assistant"
           className="inline-flex min-h-[48px] items-center gap-2.5 rounded-full border border-white/25 bg-gradient-to-r from-cockpit-navy via-cockpit-deep to-aviation-sky py-1.5 pl-2 pr-4 text-left text-white shadow-2xl transition-all duration-300 hover:-translate-y-0.5 hover:brightness-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
         >
           <span className="relative h-9 w-9 shrink-0 overflow-hidden rounded-full border border-amber-300/70">
             <Image
-              src="/images/mentor-captain.webp"
-              alt="Captain Rohit Pilot Counselor"
+              src="/images/capt-siya.webp"
+              alt="Capt. Siya Pilot Counselor"
               width={36}
               height={36}
               className="h-full w-full object-cover object-top"
@@ -163,7 +163,7 @@ export default function DograhVoiceWidget() {
           </span>
           <span className="flex flex-col leading-tight">
             <span className="inline-flex items-center gap-1.5 text-xs font-extrabold text-white">
-              <span>Talk to Capt. Rohit</span>
+              <span>Talk to Capt. Siya</span>
               <span className="h-2 w-2 rounded-full bg-emerald-400" aria-hidden="true" />
             </span>
             <span className="inline-flex items-center gap-1 text-[11px] font-medium text-sky-200">
@@ -210,7 +210,7 @@ export default function DograhVoiceWidget() {
               </div>
               <div>
                 <h2 id="voice-counselor-title" className="text-lg font-extrabold text-white">
-                  Captain Rohit • Pilot Counseling Desk
+                  Capt. Siya • Pilot Counseling Desk
                 </h2>
                 <p className="text-xs font-medium text-emerald-300">
                   {agentId

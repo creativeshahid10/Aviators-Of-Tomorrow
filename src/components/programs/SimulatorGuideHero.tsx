@@ -93,7 +93,7 @@ export function SimulatorGuideHero({ guide }: { guide: PilotGuidePage }) {
 
   const whatsappUrl = buildWhatsAppLink(
     SITE_CONFIG.phoneE164,
-    `Hi Aviators Of Tomorrow, I need details about ${guide.title} & 2026 Scholarship.`
+    `Hi Aviators Of Tomorrow, I need details about ${guide.title} & 2027 Scholarship.`
   )
 
   const titleWords = guide.title.trim().split(/\s+/)
@@ -113,7 +113,7 @@ export function SimulatorGuideHero({ guide }: { guide: PilotGuidePage }) {
             loop
             muted={muted}
             playsInline
-            preload="auto"
+            preload="metadata"
             onPlay={() => syncSingleActiveVideo(muted)}
             className="h-full w-full object-contain object-bottom"
           />
@@ -128,8 +128,8 @@ export function SimulatorGuideHero({ guide }: { guide: PilotGuidePage }) {
         </div>
       </div>
 
-      {/* Desktop Mute & Replay Controls above grid (z-40) */}
-      <div className="pointer-events-auto absolute bottom-[192px] right-[26%] z-40 hidden items-center gap-2.5 lg:flex">
+      {/* Desktop Mute & Replay Controls above grid (z-30 so header mega-menu backdrop blurs them) */}
+      <div className="pointer-events-auto absolute bottom-[192px] right-[26%] z-30 hidden items-center gap-2.5 lg:flex">
         <button
           type="button"
           onClick={toggleMute}

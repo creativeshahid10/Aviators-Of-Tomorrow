@@ -311,7 +311,7 @@ export function FlagshipCourseBlock() {
                 </div>
               </div>
               <p className="mt-2.5 text-center text-xs font-medium text-slate-300">
-                Official AOT Pilot Briefing • Captain Rohit — DGCA Ground School &amp; 30 Hrs
+                Official AOT Pilot Briefing • Capt. Siya — DGCA Ground School &amp; 30 Hrs
                 Simulator
               </p>
             </div>

@@ -10,7 +10,7 @@ import { buildWhatsAppLink } from '@/lib/utils'
 export function MobileStickyBar() {
   const whatsappUrl = buildWhatsAppLink(
     SITE_CONFIG.phoneE164,
-    'Hi Aviators Of Tomorrow, I want details about DGCA Ground Classes & the 2026 Scholarship.'
+    'Hi Aviators Of Tomorrow, I want details about DGCA Ground Classes & the 2027 Scholarship.'
   )
 
   return (

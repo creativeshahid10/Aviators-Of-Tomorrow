@@ -9,10 +9,14 @@ import { MentorCredibilityBento } from '@/components/home/MentorCredibilityBento
 import { PreFooterBanner } from '@/components/home/PreFooterBanner'
 import { ReviewsCarousel } from '@/components/home/ReviewsCarousel'
 import { ScholarshipAndWhyChoose } from '@/components/home/ScholarshipAndWhyChoose'
+import { JsonLd } from '@/components/seo/JsonLd'
+import { buildVideoObjectSchema } from '@/lib/seo/schema'
 
 export default function HomePage() {
   return (
     <>
+      <JsonLd data={buildVideoObjectSchema('hero', '/')} />
+      <JsonLd data={buildVideoObjectSchema('simulator', '/')} />
       <HeroSection />
       <CoursesShowcase />
       <FlagshipCourseBlock />

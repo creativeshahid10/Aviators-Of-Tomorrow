@@ -34,12 +34,18 @@ export const SITE_CONFIG = {
   },
   nextBatchRule: '1st of Every Month',
   airlines: ['IndiGo', 'Air India', 'Akasa Air', 'SpiceJet', 'Air India Express'],
+  socials: {
+    instagram: 'https://www.instagram.com/aotcrew/',
+    facebook: 'https://www.facebook.com/aviatorsoftomorrow',
+    linkedin: 'https://www.linkedin.com/company/aviators-of-tomorrow/',
+    whatsapp: 'https://wa.me/919310670588',
+  },
 } as const
 
 export const MEGA_MENU_CARDS = [
   {
-    title: 'DGCA CPL Ground School',
-    badge: 'Popular',
+    title: 'Commercial Pilot License (CPL)',
+    badge: 'Flagship',
     badgeTone: 'sky',
     duration: '6–8 Months',
     href: '/programs/dgca-cpl-ground-classes',
@@ -47,16 +53,25 @@ export const MEGA_MENU_CARDS = [
     alt: 'Indian aviation students studying DGCA CPL navigation charts and flight computer',
   },
   {
-    title: 'IndiGo Cadet Pilot Prep',
+    title: 'Airline Transport Pilot License',
+    badge: 'ATPL',
+    badgeTone: 'indigo',
+    duration: '8 Weeks',
+    href: '/programs/atpl-ground-classes',
+    image: '/images/mega-rtr-radio.webp',
+    alt: 'Airline Transport Pilot License theory and viva preparation',
+  },
+  {
+    title: 'Airline Preparation Classes',
     badge: 'High Demand',
     badgeTone: 'amber',
-    duration: '6–8 Weeks',
-    href: '/programs/indigo-cadet-pilot-programme',
+    duration: '1–2 Months',
+    href: '/airline-preparation-classes',
     image: '/images/mega-indigo-cadet.webp',
     alt: 'Indian cadet pilot practicing inside a modern glass cockpit simulator',
   },
   {
-    title: 'Air India & Akasa CPP',
+    title: 'Cadet Pilot Programs',
     badge: 'Airline Track',
     badgeTone: 'emerald',
     duration: '6 Weeks',
@@ -65,53 +80,44 @@ export const MEGA_MENU_CARDS = [
     alt: 'Indian cadet pilots standing beside a trainer aircraft on an airfield apron',
   },
   {
-    title: 'RTR(A) Radio Prep',
-    badge: 'Ministry Exam',
-    badgeTone: 'indigo',
-    duration: '4 Weeks',
-    href: '/programs/rtr-aero-classes',
-    image: '/images/mega-rtr-radio.webp',
-    alt: 'Indian student pilot practicing ATC radio telephony with aviation headset',
-  },
-  {
-    title: 'Foreign CPL Conversion',
-    badge: 'Fast-Track',
+    title: 'Type Rating (A320 / B737)',
+    badge: 'Jet Prep',
     badgeTone: 'rose',
-    duration: '6 Weeks',
-    href: '/programs/foreign-cpl-conversion',
+    duration: '4–6 Weeks',
+    href: '/programs/type-rating-prep',
     image: '/images/mega-foreign-cpl.webp',
-    alt: 'Indian commercial pilot holding CPL logbook beside trainer aircraft',
+    alt: 'Commercial pilot preparing for Airbus A320 and Boeing 737 Type Rating',
   },
 ] as const
 
 export const NAV_LINKS = {
   programs: [
     {
-      group: 'DGCA Ground Classes',
+      group: 'Main Courses & DGCA Ground',
       items: [
-        { label: 'DGCA CPL Ground School', href: '/programs/dgca-cpl-ground-classes' },
+        { label: 'Commercial Pilot License (CPL)', href: '/programs/dgca-cpl-ground-classes' },
+        { label: 'Airline Transport Pilot License (ATPL)', href: '/programs/atpl-ground-classes' },
         { label: 'Air Navigation', href: '/programs/dgca-air-navigation' },
         { label: 'Aviation Meteorology', href: '/programs/dgca-aviation-meteorology' },
         { label: 'Air Regulations', href: '/programs/dgca-air-regulations' },
         { label: 'Technical General & Specific', href: '/programs/dgca-technical-general' },
-        { label: 'RTR(A) Radio Prep', href: '/programs/rtr-aero-classes' },
       ],
     },
     {
-      group: 'Airline Cadet Programs',
+      group: 'Airline & Cadet Programs',
       items: [
-        { label: 'IndiGo Cadet Pilot Prep', href: '/programs/indigo-cadet-pilot-programme' },
-        { label: 'Air India Cadet Prep', href: '/programs/air-india-cadet-programme' },
-        { label: 'Akasa Air Cadet (CPP)', href: '/programs/akasa-cpp' },
+        { label: 'Airline Preparation Classes', href: '/airline-preparation-classes' },
+        { label: 'Cadet Pilot Programs (Air India / FTOs)', href: '/programs/air-india-cadet-programme' },
+        { label: 'SpiceJet Cadet Prep', href: '/programs/spicejet-cadet-pilot-programme' },
         { label: 'ADAPT / COMPASS / CUT-E', href: '/programs/cadet-aptitude-test-prep' },
       ],
     },
     {
-      group: 'Specialised Tracks',
+      group: 'Type Rating & Specialised Tracks',
       items: [
+        { label: 'Type Rating (A320 / B737)', href: '/programs/type-rating-prep' },
+        { label: 'RTR(A) Radio Prep', href: '/programs/rtr-aero-classes' },
         { label: 'Foreign CPL Conversion', href: '/programs/foreign-cpl-conversion' },
-        { label: 'A320 / B737 Type Rating Prep', href: '/programs/type-rating-prep' },
-        { label: 'ATPL Theory Upgrade', href: '/programs/atpl-ground-classes' },
       ],
     },
   ],
@@ -123,7 +129,7 @@ export const NAV_LINKS = {
     { label: 'Pilot Cost: India vs Abroad', href: '/pilot-guide/pilot-training-cost-india-vs-abroad' },
     { label: 'Conventional CPL vs Cadet', href: '/pilot-guide/conventional-cpl-vs-cadet-program' },
     { label: 'NIOS 12th Maths & Physics', href: '/pilot-guide/nios-pilot-eligibility' },
-    { label: 'Pilot Salary in India 2026', href: '/pilot-guide/pilot-salary-in-india-2026' },
+    { label: 'Pilot Salary in India 2027', href: '/pilot-guide/pilot-salary-in-india-2027' },
   ],
   tools: [
     { label: '60-Sec Eligibility Quiz', href: '/#eligibility-quiz' },

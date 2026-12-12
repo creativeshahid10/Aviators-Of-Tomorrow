@@ -56,7 +56,7 @@ export function ProgramActionButtons({
         )}
       >
         <Mic className={cn('h-4 w-4', isDark ? 'text-amber-300' : 'text-cockpit-navy')} aria-hidden="true" />
-        <span>Ask Capt. Rohit (AI)</span>
+        <span>Ask Capt. Siya (AI)</span>
       </button>
 
       <a

@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import { sendLeadEmailAlert } from '@/lib/email/sendLeadAlert'
+import { checkRateLimit } from '@/lib/security/rateLimit'
 import { createStatelessServerClient } from '@/lib/supabase/admin'
 import { sanitizeIndianPhone } from '@/lib/utils'
 import type { EducationLevel, Json } from '@/types/aviation'
@@ -15,6 +16,12 @@ const ALLOWED_EDU_LEVELS = new Set<EducationLevel>([
 
 export async function POST(req: Request) {
   try {
+    if (!checkRateLimit(req, 'leads')) {
+      return NextResponse.json(
+        { error: 'Too many requests. Please try again in a minute.' },
+        { status: 429 }
+      )
+    }
     const body = (await req.json()) as Record<string, unknown>
 
     const fullName = typeof body.full_name === 'string' ? body.full_name.trim() : ''

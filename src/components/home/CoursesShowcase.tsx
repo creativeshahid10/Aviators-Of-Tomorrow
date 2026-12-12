@@ -1,11 +1,11 @@
-import { ArrowRight, ArrowUpRight, Cloud, Compass, Plane, Radio, Scale } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Award, Compass, Gauge, Plane, Scale } from 'lucide-react'
 import Link from 'next/link'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 
 const SHOWCASE_CARDS = [
   {
-    title: 'DGCA CPL Ground School',
-    subtitle: 'All 6 Subjects • 30 Hrs Simulator • Weekly CBT Mocks',
+    title: 'Commercial Pilot License (CPL)',
+    subtitle: 'All 6 DGCA Subjects • 30 Hrs Simulator • Weekly CBT Mocks',
     duration: '6–8 Months',
     href: '/programs/dgca-cpl-ground-classes',
     icon: Compass,
@@ -13,38 +13,38 @@ const SHOWCASE_CARDS = [
     glow: 'from-sky-100/70 via-transparent to-transparent',
   },
   {
-    title: 'Air Navigation Mastery',
-    subtitle: 'General Nav, Radio Aids, CRP-5 Plotter & Instruments',
+    title: 'Airline Transport Pilot License',
+    subtitle: 'ATPL Written Theory, Flight Planning & Oral Viva Mastery',
     duration: '8 Weeks',
-    href: '/programs/dgca-air-navigation',
-    icon: Plane,
+    href: '/programs/atpl-ground-classes',
+    icon: Award,
     iconBg: 'bg-amber-50 text-amber-800 border-amber-200',
     glow: 'from-amber-100/70 via-transparent to-transparent',
   },
   {
-    title: 'Aviation Meteorology',
-    subtitle: 'METAR / TAF Decoding, Monsoons & Synoptic Charts',
-    duration: '5 Weeks',
-    href: '/programs/dgca-aviation-meteorology',
-    icon: Cloud,
-    iconBg: 'bg-emerald-50 text-emerald-800 border-emerald-200',
-    glow: 'from-emerald-100/70 via-transparent to-transparent',
-  },
-  {
-    title: 'IndiGo & Air India Cadet',
+    title: 'Airline Preparation Classes',
     subtitle: 'Psychometry, ADAPT / COMPASS / CUT-E, Group Discussion (GD) & Personal Interview (PI)',
-    duration: '6–8 Weeks',
-    href: '/programs/indigo-cadet-pilot-programme',
+    duration: '1–2 Months',
+    href: '/airline-preparation-classes',
     icon: Scale,
     iconBg: 'bg-indigo-50 text-indigo-800 border-indigo-200',
     glow: 'from-indigo-100/70 via-transparent to-transparent',
   },
   {
-    title: 'RTR(A) Radio Prep',
-    subtitle: 'Part 1 ATC Transmission Simulation & Part 2 Viva Prep',
-    duration: '4 Weeks',
-    href: '/programs/rtr-aero-classes',
-    icon: Radio,
+    title: 'Cadet Pilot Programs',
+    subtitle: 'Air India, SpiceJet & FTO Cadet Selection Readiness',
+    duration: '6–8 Weeks',
+    href: '/programs/air-india-cadet-programme',
+    icon: Plane,
+    iconBg: 'bg-emerald-50 text-emerald-800 border-emerald-200',
+    glow: 'from-emerald-100/70 via-transparent to-transparent',
+  },
+  {
+    title: 'Type Rating (A320 / B737)',
+    subtitle: 'Jet Systems, SOPs, MCC & Simulator Check Preparation',
+    duration: '4–6 Weeks',
+    href: '/programs/type-rating-prep',
+    icon: Gauge,
     iconBg: 'bg-rose-50 text-rose-800 border-rose-200',
     glow: 'from-rose-100/70 via-transparent to-transparent',
   },
@@ -63,13 +63,22 @@ export function CoursesShowcase() {
             description="Targeted DGCA concept-based coaching of subjects along with practical application of knowledge in the simulator cockpit, Airline Cadet Preparation & Radio Telephony led by Airline Captains."
           />
 
-          <Link
-            href="/#eligibility-quiz"
-            className="inline-flex min-h-[48px] shrink-0 items-center gap-2 rounded-full border border-slate-300 bg-white px-5 text-sm font-bold text-cockpit-navy shadow-sm transition-colors hover:border-slate-400 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-400/60"
-          >
-            <span>Check Your Eligibility</span>
-            <ArrowRight className="h-4 w-4 text-cockpit-navy" aria-hidden="true" />
-          </Link>
+          <div className="flex flex-wrap items-center gap-3">
+            <Link
+              href="/programs"
+              className="inline-flex min-h-[48px] shrink-0 items-center gap-2 rounded-full bg-cockpit-navy px-5 text-sm font-bold text-white shadow-sm transition-colors hover:bg-slate-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-400/60"
+            >
+              <span>All Main Courses</span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+            <Link
+              href="/#eligibility-quiz"
+              className="inline-flex min-h-[48px] shrink-0 items-center gap-2 rounded-full border border-slate-300 bg-white px-5 text-sm font-bold text-cockpit-navy shadow-sm transition-colors hover:border-slate-400 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-400/60"
+            >
+              <span>Check Your Eligibility</span>
+              <ArrowRight className="h-4 w-4 text-cockpit-navy" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
 
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">

@@ -16,6 +16,7 @@ import {
   buildCourseSchema,
   buildEducationalProgramSchema,
   buildPersonSchema,
+  buildVideoObjectSchema,
 } from '@/lib/seo/schema'
 import { formatINR } from '@/lib/utils'
 
@@ -59,6 +60,7 @@ export default async function ProgramDetailPage({ params }: ProgramDetailProps) 
     <>
       <JsonLd data={buildCourseSchema(program, instructor)} />
       <JsonLd data={buildEducationalProgramSchema(program)} />
+      <JsonLd data={buildVideoObjectSchema('hero', program.path)} />
       {instructor ? <JsonLd data={buildPersonSchema(instructor)} /> : null}
 
       <ProgramHeroSection program={program} />
@@ -106,7 +108,7 @@ export default async function ProgramDetailPage({ params }: ProgramDetailProps) 
                 <div>
                   <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-sky-800">
                     <GraduationCap className="h-4 w-4" aria-hidden="true" />
-                    AOT PROGRESSIVE SCHOLARSHIP 2026–2027
+                    AOT PROGRESSIVE SCHOLARSHIP 2027 – 2028
                   </span>
                   <h2 className="mt-1 text-2xl font-black text-cockpit-navy">
                     Immediate Class XII Fee Waiver (₹2,90,000 Complete 6-Subject CPL + 30h Sim)
