@@ -173,6 +173,11 @@ const nextConfig = {
         destination: '/blogs/choosing-flying-school-india-vs-south-africa-2027',
         permanent: true,
       },
+      {
+        source: '/category/:slug*',
+        destination: '/blogs',
+        permanent: true,
+      },
       ...wpBlogs
         .filter((post) => post.slug && post.slug.includes('2027'))
         .flatMap((post) => {
