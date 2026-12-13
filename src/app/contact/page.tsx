@@ -1,12 +1,10 @@
 import { Clock, ExternalLink, Mail, MapPin, Navigation, Phone } from 'lucide-react'
-import { JsonLd } from '@/components/seo/JsonLd'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { FaqAccordion } from '@/components/ui/FaqAccordion'
 import { ProgramActionButtons } from '@/components/ui/ProgramActionButtons'
 import { HOMEPAGE_FAQS } from '@/data/catalog'
 import { SITE_CONFIG } from '@/lib/constants/site'
 import { buildRouteMetadata } from '@/lib/seo/metadata'
-import { buildOrganizationSchema } from '@/lib/seo/schema'
 
 export const metadata = buildRouteMetadata({
   title: 'Contact Dwarka Center & Helpline | Aviators Of Tomorrow',
@@ -18,8 +16,6 @@ export const metadata = buildRouteMetadata({
 export default function ContactPage() {
   return (
     <>
-      <JsonLd data={buildOrganizationSchema()} />
-
       <section className="relative overflow-x-hidden border-b border-slate-200/80 bg-white pb-12 pt-20 text-cockpit-navy sm:pb-16 md:pt-24 lg:pt-[108px]">
         <div
           aria-hidden="true"

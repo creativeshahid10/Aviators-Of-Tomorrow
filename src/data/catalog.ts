@@ -597,7 +597,7 @@ export const CORE_PROGRAMS: AviationProgram[] = [
     shortTitle: 'ATPL Ground Classes',
     metaTitle: 'DGCA ATPL Theory & Oral Viva | Aviators Of Tomorrow',
     metaDescription:
-      'Upgrade from First Officer to Captain with structured DGCA ATPL written and oral viva preparation.',
+      'Upgrade from First Officer to Captain with structured DGCA ATPL theory (Navigation, Meteorology, Radio Aids) and Captain upgrade oral Viva coaching.',
     tagline: 'Focused ATPL theory and DGCA Viva prep built around active airline schedules.',
     directAnswer:
       'Our ATPL Ground Classes support First Officers preparing for DGCA ATPL theory exams (Navigation, Meteorology, Radio Aids) and the Captain upgrade oral Viva with flexible scheduling and senior commander mentoring.',
@@ -789,7 +789,7 @@ export const PILOT_GUIDES: PilotGuidePage[] = [
     title: 'DGCA Class 2 & Class 1 Medical Examination Guide',
     metaTitle: 'DGCA Class 1 & 2 Medical Guide | Aviators Of Tomorrow',
     metaDescription:
-      'Step-by-step guide to DGCA Class 2 and Class 1 pilot medical tests, eGCA application, approved doctors, and centers.',
+      'Complete guide to DGCA Class 2 and Class 1 pilot medical tests in India: eGCA booking, vision & ECG tests, empanelled doctors, and AFCME/IAM centers.',
     directAnswer:
       'A DGCA Class 2 Medical is the mandatory first medical clearance before starting pilot training in India, conducted by DGCA-empanelled examiners via eGCA, followed by a Class 1 Medical at IAM/AFCME/approved centers before CPL issuance.',
     keySteps: [
@@ -1408,7 +1408,7 @@ export const HOMEPAGE_FAQS: FaqEntry[] = [
   {
     question: 'What is the fee and Class XII scholarship structure at Aviators Of Tomorrow?',
     answer:
-      'Our flagship 6-subject DGCA CPL Ground School + 30 hours simulator training has a base fee of ₹2,90,000 (before taxes). Class XII scores immediately unlock ₹40,000–₹70,000 discounts in the form of scholarships at admission (net fee from ₹2,20,000), and scoring 90%+ in DGCA papers qualifies candidates for Stage 3 100% flight-training sponsorship.',
+      'Aviators Of Tomorrow is an independent DGCA ground-school and simulator preparation academy (separate from FTO flying fees of ₹45–55 Lakhs for 200 flying hours). Our flagship 6-subject DGCA CPL Ground School + 30 hours simulator training has a base fee of ₹2,90,000 (before taxes). Class XII scores immediately unlock ₹40,000–₹70,000 discounts in the form of scholarships at admission (net fee from ₹2,20,000), and scoring 90%+ in DGCA papers qualifies candidates for Stage 3 100% flight-training sponsorship.',
   },
   {
     question: 'How long does DGCA Ground School take at Aviators Of Tomorrow?',

@@ -9,7 +9,7 @@ import { buildRouteMetadata } from '@/lib/seo/metadata'
 import { formatINR } from '@/lib/utils'
 
 export const metadata = buildRouteMetadata({
-  title: 'Book Free Demo & 1-on-1 Counseling | Aviators Of Tomorrow',
+  title: 'Book Free Demo & Pilot Counseling | Aviators Of Tomorrow',
   description:
     'Book a free pilot counseling call or classroom demo at Dwarka Sector 7 Delhi & Pan-India Live Online. Check Class XII scholarship slabs.',
   path: '/book-free-counseling',

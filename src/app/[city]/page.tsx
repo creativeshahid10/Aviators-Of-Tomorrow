@@ -12,7 +12,7 @@ import { SectionHeading } from '@/components/ui/SectionHeading'
 import { CITY_HUBS, CORE_PROGRAMS, FACULTY_PROFILES, getCityBySlug } from '@/data/catalog'
 import { SITE_CONFIG } from '@/lib/constants/site'
 import { buildRouteMetadata } from '@/lib/seo/metadata'
-import { buildOrganizationSchema, buildPersonSchema } from '@/lib/seo/schema'
+import { buildPersonSchema } from '@/lib/seo/schema'
 import { formatINR } from '@/lib/utils'
 
 export const dynamicParams = false
@@ -67,7 +67,6 @@ export default async function CityLandingPage({ params }: CityLandingProps) {
 
   return (
     <>
-      <JsonLd data={buildOrganizationSchema()} />
       {leadInstructor ? <JsonLd data={buildPersonSchema(leadInstructor)} /> : null}
 
       <section className="relative overflow-x-hidden border-b border-slate-200/80 bg-white pb-12 pt-20 text-cockpit-navy sm:pb-16 md:pt-24 lg:pt-[108px]">

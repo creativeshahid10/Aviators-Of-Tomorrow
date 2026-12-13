@@ -44,7 +44,7 @@ const AIRLINE_PREP_PROGRAM: AviationProgram = {
   shortTitle: 'Airline Prep',
   metaTitle: 'Best Airline Preparation Classes in India | Aviators Of Tomorrow',
   metaDescription:
-    'Advanced Airline Preparation Classes for CPL & Frozen ATPL holders: written & technical prep, simulator profile training, ADAPT/COMPASS/CASS/EPST aptitude, HR panel interviews & CRM.',
+    'Airline Preparation Classes for CPL & Frozen ATPL holders: technical prep, simulator checks, ADAPT/COMPASS aptitude, HR panel & CRM training.',
   tagline:
     'An advanced readiness program bridging flight training and airline selection — aligned with DGCA standards and real airline assessment boards.',
   directAnswer:

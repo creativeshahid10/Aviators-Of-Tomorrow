@@ -3,6 +3,7 @@ import { CampusBentoGrid } from '@/components/home/CampusBentoGrid'
 import { ConversionToolsSection } from '@/components/home/ConversionToolsSection'
 import { CoursesShowcase } from '@/components/home/CoursesShowcase'
 import { FaqSection } from '@/components/home/FaqSection'
+import { FeaturedInSection } from '@/components/home/FeaturedInSection'
 import { FlagshipCourseBlock } from '@/components/home/FlagshipCourseBlock'
 import { HeroSection } from '@/components/home/HeroSection'
 import { MentorCredibilityBento } from '@/components/home/MentorCredibilityBento'
@@ -26,6 +27,7 @@ export default function HomePage() {
       <AirlineMarquee />
       <CampusBentoGrid />
       <ReviewsCarousel />
+      <FeaturedInSection />
       <FaqSection />
       <PreFooterBanner />
     </>
