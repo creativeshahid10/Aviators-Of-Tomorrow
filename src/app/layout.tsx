@@ -8,6 +8,7 @@ import {
   TopUtilityBar,
 } from '@/components/layout'
 import { JsonLd } from '@/components/seo/JsonLd'
+import { WebMcpTools } from '@/components/seo/WebMcpTools'
 import { DemoBookingModal } from '@/components/ui/DemoBookingModal'
 import { MotionProvider } from '@/components/ui/MotionProvider'
 import DograhVoiceWidget from '@/components/voice/DograhVoiceWidget'
@@ -78,6 +79,7 @@ export default function RootLayout({
           <DemoBookingModal />
         </MotionProvider>
         <GoogleAnalytics />
+        <WebMcpTools />
       </body>
     </html>
   )

@@ -33,7 +33,12 @@ export function buildOrganizationSchema() {
       postalCode: '110077',
       addressCountry: 'IN',
     },
-    sameAs: [SITE_CONFIG.url],
+    sameAs: [
+      SITE_CONFIG.socials.instagram,
+      SITE_CONFIG.socials.facebook,
+      SITE_CONFIG.socials.linkedin,
+      SITE_CONFIG.url,
+    ],
   }
 }
 

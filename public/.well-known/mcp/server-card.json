@@ -1,0 +1,17 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server-card/v1.json",
+  "name": "aviators-of-tomorrow",
+  "version": "1.0.0",
+  "title": "Aviators Of Tomorrow — DGCA Ground School & Pilot Counseling",
+  "description": "Official public information and counseling discovery endpoint for Aviators Of Tomorrow Pvt. Ltd. (Dwarka Sector 7, New Delhi & Pan-India Live Online).",
+  "homepage": "https://aviatorsoftomorrow.com",
+  "endpoint": "https://aviatorsoftomorrow.com/llms.txt",
+  "capabilities": {
+    "tools": true,
+    "resources": true
+  },
+  "contact": {
+    "email": "info@aotcrew.com",
+    "telephone": "+919310670588"
+  }
+}
