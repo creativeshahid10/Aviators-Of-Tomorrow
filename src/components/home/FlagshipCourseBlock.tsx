@@ -257,7 +257,7 @@ export function FlagshipCourseBlock() {
                   loop
                   muted={muted}
                   playsInline
-                  preload="metadata"
+                  preload="none"
                   className="h-full w-full object-cover"
                 >
                   <source src="/videos/aot-simulator.mp4" type="video/mp4" />

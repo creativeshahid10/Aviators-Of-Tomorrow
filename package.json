@@ -39,5 +39,12 @@
     "flatted": "^3.5.0",
     "js-yaml": "^4.3.3",
     "postcss": "$postcss"
-  }
+  },
+  "browserslist": [
+    "> 0.5%",
+    "last 2 versions",
+    "not dead",
+    "not op_mini all",
+    "not ie 11"
+  ]
 }

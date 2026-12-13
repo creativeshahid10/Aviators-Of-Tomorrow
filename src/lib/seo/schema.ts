@@ -2,7 +2,6 @@ import type {
   BreadcrumbList,
   Course,
   EducationalOccupationalProgram,
-  EducationalOrganization,
   FAQPage,
   Person,
   WithContext,
@@ -15,10 +14,10 @@ import type {
   FaqEntry,
 } from '@/types/aviation'
 
-export function buildOrganizationSchema(): WithContext<EducationalOrganization> {
+export function buildOrganizationSchema() {
   return {
     '@context': 'https://schema.org',
-    '@type': 'EducationalOrganization',
+    '@type': ['EducationalOrganization', 'LocalBusiness'],
     '@id': `${SITE_CONFIG.url}/#organization`,
     name: SITE_CONFIG.name,
     legalName: SITE_CONFIG.legalName,
