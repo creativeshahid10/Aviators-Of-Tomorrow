@@ -74,6 +74,18 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'join.aviatorsoftomorrow.com' }],
+        destination: 'https://aviatorsoftomorrow.com/book-free-counseling',
+        permanent: true,
+      },
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'aot.aviatorsoftomorrow.com' }],
+        destination: 'https://aviatorsoftomorrow.com/',
+        permanent: true,
+      },
+      {
         source: '/best-pilot-training-in-india-2',
         destination: '/programs/dgca-cpl-ground-classes',
         permanent: true,

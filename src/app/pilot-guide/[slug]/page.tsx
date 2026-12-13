@@ -3,6 +3,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { SimulatorGuideHero } from '@/components/programs/SimulatorGuideHero'
+import { JsonLd } from '@/components/seo/JsonLd'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { FaqAccordion } from '@/components/ui/FaqAccordion'
 import { LeadInquiryForm } from '@/components/ui/LeadInquiryForm'
@@ -10,6 +11,7 @@ import { ProgramActionButtons } from '@/components/ui/ProgramActionButtons'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { CORE_PROGRAMS, PILOT_GUIDES, getGuideBySlug } from '@/data/catalog'
 import { buildRouteMetadata } from '@/lib/seo/metadata'
+import { buildGuideArticleSchema } from '@/lib/seo/schema'
 
 export const dynamicParams = false
 
@@ -45,6 +47,7 @@ export default async function PilotGuideDetailPage({ params }: PilotGuideDetailP
 
   return (
     <>
+      <JsonLd data={buildGuideArticleSchema(guide)} />
       {guide.slug === 'flight-simulator-training-cpl' ? (
         <SimulatorGuideHero guide={guide} />
       ) : (
@@ -73,6 +76,10 @@ export default async function PilotGuideDetailPage({ params }: PilotGuideDetailP
                 <h1 className="text-3xl font-extrabold leading-[1.12] tracking-[-0.02em] text-cockpit-navy sm:text-5xl">
                   {guide.title}
                 </h1>
+
+                <p className="text-xs font-semibold text-slate-600">
+                  Reviewed by <span className="text-cockpit-navy">Airline Captains &amp; Ground Team</span> • Updated December 2026
+                </p>
 
                 {/* AEO Direct Answer Card */}
                 <div className="rounded-2xl border border-slate-200 bg-white/95 p-5 shadow-lg backdrop-blur-md">

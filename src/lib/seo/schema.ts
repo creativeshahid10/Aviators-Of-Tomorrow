@@ -195,6 +195,35 @@ export function buildBlogPostingSchema(post: {
     },
     publisher: {
       '@type': 'EducationalOrganization',
+      '@id': `${SITE_CONFIG.url}/#organization`,
+      name: SITE_CONFIG.name,
+      url: SITE_CONFIG.url,
+    },
+  }
+}
+
+export function buildGuideArticleSchema(guide: {
+  title: string
+  metaDescription: string
+  path: string
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: guide.title,
+    description: guide.metaDescription,
+    url: `${SITE_CONFIG.url}${guide.path}`,
+    mainEntityOfPage: `${SITE_CONFIG.url}${guide.path}`,
+    datePublished: '2026-12-01',
+    dateModified: '2026-12-13',
+    author: {
+      '@type': 'Person',
+      name: 'Captain & Ground Team',
+      jobTitle: 'Chief Ground Instructors & Airline Commanders',
+    },
+    publisher: {
+      '@type': 'EducationalOrganization',
+      '@id': `${SITE_CONFIG.url}/#organization`,
       name: SITE_CONFIG.name,
       url: SITE_CONFIG.url,
     },
@@ -272,6 +301,7 @@ export function buildVideoObjectSchema(
     })),
     publisher: {
       '@type': 'EducationalOrganization',
+      '@id': `${SITE_CONFIG.url}/#organization`,
       name: SITE_CONFIG.name,
       url: SITE_CONFIG.url,
     },
