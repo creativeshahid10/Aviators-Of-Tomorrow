@@ -259,9 +259,22 @@ export function Footer() {
         </div>
 
         <div className="mt-8 flex flex-col items-start justify-between gap-3 border-t border-slate-800 pt-5 text-xs text-slate-300 sm:flex-row sm:items-center">
-          <p>
-            © {new Date().getFullYear()} {SITE_CONFIG.legalName} All rights reserved.
-          </p>
+          <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:gap-3">
+            <p>
+              © {new Date().getFullYear()} {SITE_CONFIG.legalName} All rights reserved.
+            </p>
+            <span className="hidden text-slate-600 sm:inline" aria-hidden="true">
+              •
+            </span>
+            <a
+              href="https://www.pixelsquad.in/contact"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-amber-300 transition-colors hover:text-amber-200"
+            >
+              Design | Develop | Maintain by Pixel Squad
+            </a>
+          </div>
           <div className="flex flex-wrap items-center gap-5">
             <Link href="/#scholarship" className="py-1 hover:text-amber-300">
               Scholarship
