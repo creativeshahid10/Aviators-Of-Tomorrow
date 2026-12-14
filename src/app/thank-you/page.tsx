@@ -39,15 +39,12 @@ export default async function ThankYouPage({ searchParams }: ThankYouPageProps) 
   )
 
   return (
-    <section className="relative flex min-h-[calc(100vh-80px)] items-center justify-center bg-slate-100/80 px-4 py-12 pt-24 backdrop-blur-sm sm:px-6">
-      {/* Subtle Light Ambient Glow */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_35%,rgba(14,165,233,0.12),rgba(245,158,11,0.08)_45%,transparent_75%)]"
-      />
-
-      {/* Compact Glassmorphic Popup Card (Matches Book Free Demo Modal Size) */}
-      <div className="relative w-full max-w-lg rounded-3xl border border-white/80 bg-white/85 p-6 text-slate-900 shadow-2xl backdrop-blur-2xl sm:p-8">
+    <section
+      aria-label="Enquiry confirmation"
+      className="fixed inset-0 z-[70] flex items-center justify-center overflow-y-auto bg-slate-950/60 p-4 backdrop-blur-md sm:p-6"
+    >
+      {/* Compact Glassmorphic Popup Card (Matches Book Free Demo Modal) */}
+      <div className="relative w-full max-w-lg rounded-3xl border border-white/80 bg-white/90 p-6 text-slate-900 shadow-2xl backdrop-blur-2xl sm:p-8">
         <Link
           href="/"
           aria-label="Close and return to homepage"

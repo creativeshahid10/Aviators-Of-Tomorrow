@@ -115,28 +115,73 @@ function buildLeadEmailContent(lead: LeadEmailPayload): {
     timeStyle: 'short',
   })
 
-  const subject = `New Pilot Inquiry: ${lead.fullName} (${lead.interestedProgram})`
+  const subject = `✈️ New Pilot Inquiry: ${lead.fullName} — ${lead.interestedProgram}`
+  const logoUrl = `${SITE_CONFIG.url}/images/aot-logo.png`
 
   const html = `
-    <div style="font-family:Arial,sans-serif;max-width:600px;margin:0 auto;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden;">
-      <div style="background:#0A192F;color:#ffffff;padding:20px 24px;">
-        <p style="margin:0;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#38BDF8;font-weight:700;">
-          Aviators Of Tomorrow • New Student Lead
-        </p>
-        <h2 style="margin:6px 0 0;font-size:20px;color:#ffffff;">${safeName} — ${safeProgram}</h2>
-      </div>
-      <div style="padding:24px;background:#ffffff;color:#0F172A;">
-        <table style="width:100%;border-collapse:collapse;font-size:14px;">
-          <tr><td style="padding:8px 0;color:#475569;width:150px;"><strong>Student Name</strong></td><td style="padding:8px 0;">${safeName}</td></tr>
-          <tr><td style="padding:8px 0;color:#475569;"><strong>WhatsApp / Phone</strong></td><td style="padding:8px 0;"><a href="https://wa.me/${waDigits}" style="color:#0369A1;font-weight:700;">${safePhone}</a></td></tr>
-          <tr><td style="padding:8px 0;color:#475569;"><strong>Student Email</strong></td><td style="padding:8px 0;">${safeEmail}</td></tr>
-          <tr><td style="padding:8px 0;color:#475569;"><strong>Education Level</strong></td><td style="padding:8px 0;">${safeEdu}</td></tr>
-          <tr><td style="padding:8px 0;color:#475569;"><strong>Target Program</strong></td><td style="padding:8px 0;">${safeProgram}</td></tr>
-          <tr><td style="padding:8px 0;color:#475569;"><strong>Form Source</strong></td><td style="padding:8px 0;">${safeSource}</td></tr>
-          <tr><td style="padding:8px 0;color:#475569;"><strong>Submitted (IST)</strong></td><td style="padding:8px 0;">${escapeHtml(timestampIst)}</td></tr>
-          <tr><td style="padding:8px 0;color:#475569;"><strong>Supabase Lead ID</strong></td><td style="padding:8px 0;font-family:monospace;font-size:12px;">${escapeHtml(lead.id)}</td></tr>
-        </table>
-      </div>
+    <div style="margin:0;padding:28px 14px;background-color:#060E1E;background-image:linear-gradient(135deg,#060E1E 0%,#0A192F 55%,#0E294B 100%);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;">
+      <table role="presentation" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;margin:0 auto;background-color:#0F2342;background-image:linear-gradient(160deg,rgba(255,255,255,0.10) 0%,rgba(255,255,255,0.03) 100%);border-radius:20px;overflow:hidden;border:1px solid #334155;box-shadow:0 20px 45px rgba(0,0,0,0.45);">
+        <tr>
+          <td style="padding:24px 28px 18px;border-bottom:1px solid #1E3A5F;text-align:center;">
+            <img src="${logoUrl}" alt="${SITE_CONFIG.name}" height="46" style="display:inline-block;height:46px;width:auto;margin:0 auto 12px;" />
+            <p style="margin:0;font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:#38BDF8;font-weight:800;">
+              NEW STUDENT LEAD • ADMISSIONS DESK
+            </p>
+            <h1 style="margin:8px 0 4px;font-size:24px;line-height:1.25;color:#FFFFFF;font-weight:800;">
+              ${safeName}
+            </h1>
+            <p style="margin:0;font-size:14px;color:#FBBF24;font-weight:700;">
+              ${safeProgram}
+            </p>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:22px 28px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse;font-size:14px;background-color:#0B1A33;border:1px solid #1E3A5F;border-radius:14px;">
+              <tr>
+                <td style="padding:12px 16px;color:#94A3B8;font-weight:700;width:145px;border-bottom:1px solid #1E3A5F;">WhatsApp / Phone</td>
+                <td style="padding:12px 16px;color:#FFFFFF;font-weight:700;border-bottom:1px solid #1E3A5F;">
+                  <a href="https://wa.me/${waDigits}" style="color:#38BDF8;text-decoration:none;">${safePhone}</a>
+                </td>
+              </tr>
+              <tr>
+                <td style="padding:12px 16px;color:#94A3B8;font-weight:700;border-bottom:1px solid #1E3A5F;">Student Email</td>
+                <td style="padding:12px 16px;color:#E2E8F0;border-bottom:1px solid #1E3A5F;">${safeEmail}</td>
+              </tr>
+              <tr>
+                <td style="padding:12px 16px;color:#94A3B8;font-weight:700;border-bottom:1px solid #1E3A5F;">Education Level</td>
+                <td style="padding:12px 16px;color:#E2E8F0;border-bottom:1px solid #1E3A5F;">${safeEdu}</td>
+              </tr>
+              <tr>
+                <td style="padding:12px 16px;color:#94A3B8;font-weight:700;border-bottom:1px solid #1E3A5F;">Form Source</td>
+                <td style="padding:12px 16px;color:#E2E8F0;border-bottom:1px solid #1E3A5F;">${safeSource}</td>
+              </tr>
+              <tr>
+                <td style="padding:12px 16px;color:#94A3B8;font-weight:700;">Submitted (IST)</td>
+                <td style="padding:12px 16px;color:#E2E8F0;">${escapeHtml(timestampIst)}</td>
+              </tr>
+            </table>
+
+            <table role="presentation" cellpadding="0" cellspacing="0" style="width:100%;margin-top:20px;">
+              <tr>
+                <td align="center">
+                  <a href="https://wa.me/${waDigits}" style="display:inline-block;background-color:#F59E0B;color:#0A192F;font-size:14px;font-weight:800;text-decoration:none;padding:12px 24px;border-radius:999px;margin:4px;">
+                    Message on WhatsApp
+                  </a>
+                  <a href="tel:${escapeHtml(lead.phone)}" style="display:inline-block;background-color:#1E3A5F;color:#FFFFFF;border:1px solid #38BDF8;font-size:14px;font-weight:700;text-decoration:none;padding:11px 24px;border-radius:999px;margin:4px;">
+                    Call Student
+                  </a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:14px 28px;background-color:#091529;border-top:1px solid #1E3A5F;text-align:center;font-size:11px;color:#94A3B8;">
+            Aviators Of Tomorrow Pvt. Ltd. • D-406, Ramphal Chowk, Sector 7, Dwarka • Lead ID: <span style="font-family:monospace;color:#CBD5E1;">${escapeHtml(lead.id)}</span>
+          </td>
+        </tr>
+      </table>
     </div>
   `.trim()
 
