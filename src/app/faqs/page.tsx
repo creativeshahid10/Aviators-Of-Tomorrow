@@ -22,7 +22,7 @@ const DELHI_LOCAL_FAQS: FaqEntry[] = [
   },
   {
     question: 'What are the batch size and start dates for DGCA CPL Ground School in Delhi?',
-    answer: `Every batch is strictly capped at ${SITE_CONFIG.stats.batchSize} for personal Captain mentorship. New classroom and Live Online batches start on the ${SITE_CONFIG.nextBatchRule}.`,
+    answer: `Every batch is strictly capped at ${SITE_CONFIG.stats.batchSize} for personal Captain mentorship across both classroom and Live Online cohorts.`,
   },
   {
     question: 'Do you provide 30 hours of simulator training with DGCA ground classes?',

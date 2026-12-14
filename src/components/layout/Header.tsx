@@ -4,7 +4,6 @@ import { AnimatePresence, motion } from 'framer-motion'
 import {
   ArrowRight,
   BookOpen,
-  CalendarCheck2,
   ChevronDown,
   Clock,
   Cloud,
@@ -438,13 +437,6 @@ export function Header() {
 
                   <div className="flex shrink-0 items-center gap-2.5">
                     <div className="flex items-center gap-2 whitespace-nowrap text-xs font-bold text-cockpit-navy">
-                      <span className="inline-flex items-center gap-1.5">
-                        <CalendarCheck2
-                          className="h-4 w-4 shrink-0 text-amber-600"
-                          aria-hidden="true"
-                        />
-                        <span>Next Batch: {SITE_CONFIG.nextBatchRule}</span>
-                      </span>
                       <Link
                         href="/#scholarship"
                         onClick={() => setOpenMenu(null)}

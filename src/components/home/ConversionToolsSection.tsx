@@ -130,7 +130,6 @@ export function ConversionToolsSection({
   // 2. Cost & Scholarship Calculator State
   const [marksBand, setMarksBand] = useState<0 | 1 | 2 | 3 | 4>(0)
   const [flyingTrack, setFlyingTrack] = useState<'india' | 'abroad'>('india')
-  const [includeTypeRating, setIncludeTypeRating] = useState(true)
 
   // 3. DGCA Mock Test Simulator State
   const [subject, setSubject] = useState<keyof typeof MOCK_BANK>('Air Navigation')
@@ -186,8 +185,7 @@ export function ConversionToolsSection({
     ? scholarshipTier.netFeeInr
     : SITE_CONFIG.scholarship.baseFeeInr
   const flyingEstimate = flyingTrack === 'india' ? 4800000 : 4800000
-  const typeRatingEstimate = includeTypeRating ? 1200000 : 0
-  const totalBudget = groundFee + flyingEstimate + typeRatingEstimate
+  const totalBudget = groundFee + flyingEstimate
 
   const questions = MOCK_BANK[subject]
 
@@ -520,28 +518,6 @@ export function ConversionToolsSection({
                 </div>
               </div>
 
-              <label className="flex min-h-[48px] cursor-pointer items-center justify-between gap-3 py-0.5 text-sm font-medium text-[#0F172A]">
-                <span>Include Jet Type Rating (A320 / B737)</span>
-                <span className="relative inline-flex items-center">
-                  <input
-                    type="checkbox"
-                    checked={includeTypeRating}
-                    onChange={(e) => setIncludeTypeRating(e.target.checked)}
-                    className="peer sr-only"
-                  />
-                  <span
-                    aria-hidden="true"
-                    className={`flex h-6 w-6 items-center justify-center rounded-md border transition-colors peer-focus-visible:ring-2 peer-focus-visible:ring-slate-400/50 ${
-                      includeTypeRating
-                        ? 'border-[#1565D8] bg-[#1565D8] text-white'
-                        : 'border-slate-300 bg-white'
-                    }`}
-                  >
-                    {includeTypeRating ? <Check className="h-4 w-4 stroke-[3]" /> : null}
-                  </span>
-                </span>
-              </label>
-
               <div className="space-y-2.5 rounded-2xl border border-[#DCEAF9] bg-[#EDF4FC] p-4 text-sm">
                 <div className="flex items-center justify-between gap-2">
                   <span className="font-medium text-slate-700">AOT Ground + 30h Sim</span>
@@ -550,7 +526,7 @@ export function ConversionToolsSection({
                 <div className="flex items-center justify-between gap-2">
                   <span className="font-medium text-slate-700">Est. Flying + Licensing</span>
                   <span className="font-bold text-[#0F172A]">
-                    {formatINR(flyingEstimate + typeRatingEstimate)}
+                    {formatINR(flyingEstimate)}
                   </span>
                 </div>
                 <div className="flex items-center justify-between gap-2 border-t border-[#D3E3F5] pt-2.5 text-[15px]">

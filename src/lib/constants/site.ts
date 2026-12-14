@@ -32,7 +32,6 @@ export const SITE_CONFIG = {
       { label: 'Above 60% to 70% in Class XII', minPercent: 60, discountInr: 40000, netFeeInr: 250000 },
     ],
   },
-  nextBatchRule: '1st of Every Month',
   airlines: ['IndiGo', 'Air India', 'Akasa Air', 'SpiceJet', 'Air India Express'],
   socials: {
     instagram: 'https://www.instagram.com/aotcrew/',

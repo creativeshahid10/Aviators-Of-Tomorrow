@@ -28,7 +28,7 @@ function getValidDograhAgentId(): string | null {
 }
 
 /**
- * PixelSquad-inspired bottom-right floating stack (Live AI Counselor pill + green WhatsApp FAB)
+ * PixelSquad-inspired bottom-right floating stack (Live Counselor pill + green WhatsApp FAB)
  * with conditional Dograh WebRTC script loading and fallback lead capture drawer.
  */
 export default function DograhVoiceWidget() {
@@ -145,7 +145,7 @@ export default function DograhVoiceWidget() {
         <button
           type="button"
           onClick={() => openPilotCounselorVoice()}
-          aria-label="Talk to Capt. Siya Live AI Assistant"
+          aria-label="Talk to Capt. Siya Live"
           className="inline-flex min-h-[48px] items-center gap-2.5 rounded-full border border-white/25 bg-gradient-to-r from-cockpit-navy via-cockpit-deep to-aviation-sky py-1.5 pl-2 pr-4 text-left text-white shadow-2xl transition-all duration-300 hover:-translate-y-0.5 hover:brightness-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
         >
           <span className="relative h-9 w-9 shrink-0 overflow-hidden rounded-full border border-amber-300/70">
@@ -168,7 +168,7 @@ export default function DograhVoiceWidget() {
             </span>
             <span className="inline-flex items-center gap-1 text-[11px] font-medium text-sky-200">
               <Mic className="h-3 w-3" aria-hidden="true" />
-              <span>Live AI Counselor</span>
+              <span>Live Counselor</span>
             </span>
           </span>
         </button>

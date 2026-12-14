@@ -1,6 +1,7 @@
 'use client'
 
 import { Loader2, Send } from 'lucide-react'
+import { useRouter } from 'next/navigation'
 import { useState, type FormEvent } from 'react'
 import { FlatInput } from '@/components/ui/FlatInput'
 import { GoldCtaButton } from '@/components/ui/GoldCtaButton'
@@ -38,6 +39,7 @@ export function LeadInquiryForm({
     ? PROGRAM_OPTIONS
     : [defaultProgram, ...PROGRAM_OPTIONS]
 
+  const router = useRouter()
   const [name, setName] = useState('')
   const [whatsapp, setWhatsapp] = useState('')
   const [education, setEducation] = useState<EducationLevel>('12th_PCM')
@@ -69,12 +71,10 @@ export function LeadInquiryForm({
           msg: json.error || 'Please enter your name and a valid 10-digit WhatsApp number.',
         })
       } else {
-        setFeedback({
-          ok: true,
-          msg: 'Request submitted! Our Dwarka Sector 7 admissions desk will message you on WhatsApp shortly.',
-        })
-        setName('')
-        setWhatsapp('')
+        const params = new URLSearchParams({ program })
+        if (name.trim()) params.set('name', name.trim())
+        router.push(`/thank-you?${params.toString()}`)
+        return
       }
     } catch {
       setFeedback({

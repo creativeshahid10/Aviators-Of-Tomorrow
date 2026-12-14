@@ -1,4 +1,4 @@
-import { CalendarCheck2, CheckCircle2, Clock, MapPin } from 'lucide-react'
+import { CalendarCheck2, CheckCircle2, MapPin } from 'lucide-react'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { FaqAccordion } from '@/components/ui/FaqAccordion'
 import { LeadInquiryForm } from '@/components/ui/LeadInquiryForm'
@@ -50,14 +50,7 @@ export default function BookFreeCounselingPage() {
                 <strong className="text-cockpit-navy">{formatINR(SITE_CONFIG.scholarship.baseFeeInr)}</strong>.
               </p>
 
-              <div className="grid gap-3 sm:grid-cols-3">
-                <div className="rounded-xl border border-slate-200 bg-white/95 p-4 shadow-sm">
-                  <div className="flex items-center gap-1.5 text-xs font-bold uppercase text-sky-800">
-                    <Clock className="h-3.5 w-3.5" aria-hidden="true" />
-                    <span>Next Batch</span>
-                  </div>
-                  <p className="mt-1 text-sm font-extrabold text-cockpit-navy">{SITE_CONFIG.nextBatchRule}</p>
-                </div>
+              <div className="grid gap-3 sm:grid-cols-2">
                 <div className="rounded-xl border border-slate-200 bg-white/95 p-4 shadow-sm">
                   <div className="flex items-center gap-1.5 text-xs font-bold uppercase text-emerald-700">
                     <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />

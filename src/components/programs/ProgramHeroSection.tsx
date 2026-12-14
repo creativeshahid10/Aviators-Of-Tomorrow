@@ -1,11 +1,9 @@
 'use client'
 
 import {
-  CalendarCheck2,
   Clock,
   Headset,
   RotateCcw,
-  ShieldCheck,
   Users,
   Volume2,
   VolumeX,
@@ -253,8 +251,8 @@ export function ProgramHeroSection({
               </div>
             </div>
 
-            {/* 4 Key Program Specs Strip */}
-            <div className="grid max-w-xl grid-cols-2 gap-3 sm:grid-cols-4">
+            {/* 2 Key Program Specs Strip */}
+            <div className="grid max-w-md grid-cols-2 gap-3">
               <div className="rounded-xl border border-slate-200 bg-white/90 p-3 shadow-sm backdrop-blur-sm">
                 <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase text-sky-800">
                   <Clock className="h-3.5 w-3.5" aria-hidden="true" />
@@ -264,32 +262,12 @@ export function ProgramHeroSection({
               </div>
 
               <div className="rounded-xl border border-slate-200 bg-white/90 p-3 shadow-sm backdrop-blur-sm">
-                <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase text-amber-800">
-                  <CalendarCheck2 className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>Next Batch</span>
-                </div>
-                <p className="mt-1 text-sm font-extrabold text-cockpit-navy">
-                  {program.nextBatch}
-                </p>
-              </div>
-
-              <div className="rounded-xl border border-slate-200 bg-white/90 p-3 shadow-sm backdrop-blur-sm">
                 <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase text-emerald-800">
                   <Users className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Batch Cap</span>
                 </div>
                 <p className="mt-1 text-sm font-extrabold text-cockpit-navy">
                   {SITE_CONFIG.stats.batchSize}
-                </p>
-              </div>
-
-              <div className="rounded-xl border border-slate-200 bg-white/90 p-3 shadow-sm backdrop-blur-sm">
-                <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase text-sky-800">
-                  <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>Passing Goal</span>
-                </div>
-                <p className="mt-1 text-sm font-extrabold text-cockpit-navy">
-                  {program.passingMark}
                 </p>
               </div>
             </div>

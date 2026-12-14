@@ -59,7 +59,7 @@ export default function ContactPage() {
                   <Clock className="h-5 w-5 text-amber-600" aria-hidden="true" />
                   <h2 className="mt-3 text-sm font-extrabold text-cockpit-navy">Counseling Hours</h2>
                   <p className="mt-1 text-xs leading-relaxed text-slate-700">
-                    Monday to Sunday • 9:00 AM – 8:00 PM IST (New batches start {SITE_CONFIG.nextBatchRule})
+                    Monday to Sunday • 9:00 AM – 8:00 PM IST
                   </p>
                 </div>
 

@@ -196,10 +196,6 @@ export default function AboutUsPage() {
               <ul className="space-y-2 text-sm font-semibold text-slate-800">
                 <li className="flex items-center gap-2">
                   <CheckCircle2 className="h-4 w-4 text-emerald-800" aria-hidden="true" />
-                  New Batches commence on {SITE_CONFIG.nextBatchRule}
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-emerald-800" aria-hidden="true" />
                   Complete Computer Number, BVC &amp; Class 1/2 Medical documentation assistance
                 </li>
               </ul>

@@ -58,8 +58,8 @@ export default async function CityLandingPage({ params }: CityLandingProps) {
       answer: `The base 6-subject DGCA CPL Ground + 30-hour simulator fee is ₹2,90,000, with immediate Stage 1 Class XII waivers of ₹40,000 to ₹70,000 off based on board marks (60% to 90%+).`,
     },
     {
-      question: `When does the next batch start for ${hub.city} pilot aspirants?`,
-      answer: `New 10-student micro batches start on the ${SITE_CONFIG.nextBatchRule} for both Live Online and Delhi offline cohorts, covering Air Navigation, Meteorology, Air Regulations, Technical General/Specific, and RTR(A).`,
+      question: `How are batches structured for ${hub.city} pilot aspirants?`,
+      answer: `Our 10-student micro batches run across both Live Online and Delhi offline cohorts, covering Air Navigation, Meteorology, Air Regulations, Technical General/Specific, and RTR(A).`,
     },
   ]
 
