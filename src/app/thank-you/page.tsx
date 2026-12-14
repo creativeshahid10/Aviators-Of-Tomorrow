@@ -1,14 +1,15 @@
 import {
-  ArrowRight,
   Award,
   CalendarCheck2,
   CheckCircle2,
   MapPin,
   PhoneCall,
   PlaneTakeoff,
+  X,
 } from 'lucide-react'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { ThankYouRedirectTimer } from '@/components/ui/ThankYouRedirectTimer'
 import { WhatsAppIcon } from '@/components/ui/WhatsAppIcon'
 import { SITE_CONFIG } from '@/lib/constants/site'
 import { buildWhatsAppLink } from '@/lib/utils'
@@ -38,110 +39,85 @@ export default async function ThankYouPage({ searchParams }: ThankYouPageProps) 
   )
 
   return (
-    <section className="relative min-h-[calc(100vh-80px)] overflow-hidden bg-gradient-to-br from-[#060E1E] via-cockpit-navy to-[#0B2545] pb-16 pt-24 text-white sm:pb-24 md:pt-28 lg:pt-32">
-      {/* Ambient Aviation Sky & Gold Glows */}
+    <section className="relative flex min-h-[calc(100vh-80px)] items-center justify-center bg-slate-100/80 px-4 py-12 pt-24 backdrop-blur-sm sm:px-6">
+      {/* Subtle Light Ambient Glow */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-24 top-16 h-80 w-80 rounded-full bg-sky-500/20 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-24 bottom-12 h-96 w-96 rounded-full bg-amber-500/15 blur-3xl"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_35%,rgba(14,165,233,0.12),rgba(245,158,11,0.08)_45%,transparent_75%)]"
       />
 
-      <div className="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        {/* Main Glassmorphic Confirmation Card */}
-        <div className="rounded-3xl border border-white/15 bg-slate-900/60 p-6 shadow-2xl backdrop-blur-2xl sm:p-10 lg:p-12">
-          <div className="flex flex-col items-center text-center">
-            <div className="inline-flex h-16 w-16 items-center justify-center rounded-2xl border border-emerald-400/30 bg-emerald-500/15 text-emerald-300 shadow-lg backdrop-blur-md">
-              <CheckCircle2 className="h-9 w-9" aria-hidden="true" />
-            </div>
+      {/* Compact Glassmorphic Popup Card (Matches Book Free Demo Modal Size) */}
+      <div className="relative w-full max-w-lg rounded-3xl border border-white/80 bg-white/85 p-6 text-slate-900 shadow-2xl backdrop-blur-2xl sm:p-8">
+        <Link
+          href="/"
+          aria-label="Close and return to homepage"
+          className="absolute right-4 top-4 inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-slate-900 transition-colors hover:border-slate-300 hover:bg-slate-100"
+        >
+          <X className="h-5 w-5" aria-hidden="true" />
+        </Link>
 
-            <span className="mt-5 inline-flex items-center gap-2 rounded-full border border-sky-400/30 bg-sky-500/15 px-4 py-1.5 text-xs font-extrabold uppercase tracking-widest text-sky-200">
-              <PlaneTakeoff className="h-3.5 w-3.5 text-amber-300" aria-hidden="true" />
-              FLIGHT PLAN CONFIRMED
-            </span>
-
-            <h1 className="mt-4 text-3xl font-black tracking-tight text-white sm:text-5xl">
-              Thank You{studentName ? `, ${studentName}` : ''}!
-            </h1>
-
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
-              Your counseling &amp; syllabus request for{' '}
-              <span className="font-bold text-amber-300">{selectedProgram}</span> has been received
-              by our Dwarka Sector 7 Admissions Desk.
-            </p>
-
-            {/* Primary Action CTAs */}
-            <div className="mt-8 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row sm:gap-4">
-              <a
-                href={waHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-[50px] w-full items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-amber-400 to-amber-500 px-7 text-sm font-extrabold text-slate-950 shadow-lg shadow-amber-500/20 transition hover:from-amber-300 hover:to-amber-400 sm:w-auto"
-              >
-                <WhatsAppIcon className="h-5 w-5" />
-                <span>Get Instant Details on WhatsApp</span>
-              </a>
-
-              <a
-                href={`tel:${SITE_CONFIG.phoneE164}`}
-                className="inline-flex min-h-[50px] w-full items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-6 text-sm font-bold text-white backdrop-blur-md transition hover:bg-white/20 sm:w-auto"
-              >
-                <PhoneCall className="h-4 w-4 text-sky-300" aria-hidden="true" />
-                <span>Call {SITE_CONFIG.phoneDisplay}</span>
-              </a>
-            </div>
+        <div className="flex flex-col items-center text-center">
+          <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-emerald-200 bg-emerald-50 text-emerald-700 shadow-sm">
+            <CheckCircle2 className="h-6 w-6" aria-hidden="true" />
           </div>
 
-          {/* 3-Step Glassmorphic Timeline */}
-          <div className="mt-10 grid gap-4 border-t border-white/10 pt-8 sm:grid-cols-3">
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-md">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-sky-500/20 text-sky-300">
-                <CalendarCheck2 className="h-5 w-5" aria-hidden="true" />
-              </div>
-              <h2 className="mt-3 text-sm font-extrabold text-white">1. Quick Callback</h2>
-              <p className="mt-1.5 text-xs leading-relaxed text-slate-300">
-                Our senior flight counselor will connect on WhatsApp / phone within 15–30 minutes
-                (9 AM – 8 PM IST).
-              </p>
-            </div>
+          <span className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-sky-200 bg-sky-50 px-3 py-1 text-[11px] font-extrabold uppercase tracking-widest text-sky-900">
+            <PlaneTakeoff className="h-3 w-3 text-amber-600" aria-hidden="true" />
+            FLIGHT PLAN CONFIRMED
+          </span>
 
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-md">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/20 text-amber-300">
-                <Award className="h-5 w-5" aria-hidden="true" />
-              </div>
-              <h2 className="mt-3 text-sm font-extrabold text-white">2. Scholarship Review</h2>
-              <p className="mt-1.5 text-xs leading-relaxed text-slate-300">
-                Check your Class XII slab (₹40,000–₹70,000 off base ₹2,90,000 fee) &amp; NIOS
-                eligibility if non-PCM.
-              </p>
-            </div>
+          <h1 className="mt-3 text-2xl font-black tracking-tight text-cockpit-navy sm:text-3xl">
+            Thank You{studentName ? `, ${studentName}` : ''}!
+          </h1>
 
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-md">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/20 text-emerald-300">
-                <MapPin className="h-5 w-5" aria-hidden="true" />
-              </div>
-              <h2 className="mt-3 text-sm font-extrabold text-white">3. Demo &amp; Simulator</h2>
-              <p className="mt-1.5 text-xs leading-relaxed text-slate-300">
-                Attend a free live class online or visit D-406, Ramphal Chowk, Sector 7 Dwarka, New
-                Delhi.
-              </p>
-            </div>
-          </div>
+          <p className="mt-2 text-sm leading-relaxed text-slate-700">
+            Your counseling &amp; syllabus request for{' '}
+            <span className="font-bold text-cockpit-navy">{selectedProgram}</span> has been received
+            by our Dwarka Sector 7 Admissions Desk.
+          </p>
 
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-6 text-xs font-bold text-slate-300">
-            <Link
-              href="/programs/dgca-cpl-ground-classes"
-              className="inline-flex items-center gap-1.5 text-sky-300 hover:text-sky-200"
+          {/* WhatsApp & Call CTAs */}
+          <div className="mt-5 grid w-full grid-cols-1 gap-2.5 sm:grid-cols-2">
+            <a
+              href={waHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-gradient-to-r from-amber-400 to-amber-500 px-5 text-sm font-extrabold text-slate-950 shadow-md shadow-amber-500/20 transition hover:from-amber-300 hover:to-amber-400"
             >
-              <span>Explore DGCA CPL Ground Classes</span>
-              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-            </Link>
-            <Link href="/" className="text-slate-300 hover:text-white">
-              ← Return to Homepage
-            </Link>
+              <WhatsAppIcon className="h-4 w-4" />
+              <span>WhatsApp Now</span>
+            </a>
+
+            <a
+              href={`tel:${SITE_CONFIG.phoneE164}`}
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full border border-slate-300 bg-white px-5 text-sm font-bold text-cockpit-navy shadow-sm transition hover:bg-slate-50"
+            >
+              <PhoneCall className="h-4 w-4 text-sky-700" aria-hidden="true" />
+              <span>{SITE_CONFIG.phoneDisplay}</span>
+            </a>
           </div>
+        </div>
+
+        {/* 1, 2, 3 Titles Only (No Details) */}
+        <div className="mt-5 grid grid-cols-1 gap-2 border-t border-slate-200/80 pt-4 sm:grid-cols-3">
+          <div className="flex items-center justify-center gap-1.5 rounded-xl border border-slate-200/80 bg-white/80 px-2.5 py-2.5 text-center shadow-sm">
+            <CalendarCheck2 className="h-4 w-4 shrink-0 text-sky-700" aria-hidden="true" />
+            <span className="text-xs font-extrabold text-cockpit-navy">1. Quick Callback</span>
+          </div>
+
+          <div className="flex items-center justify-center gap-1.5 rounded-xl border border-slate-200/80 bg-white/80 px-2.5 py-2.5 text-center shadow-sm">
+            <Award className="h-4 w-4 shrink-0 text-amber-600" aria-hidden="true" />
+            <span className="text-xs font-extrabold text-cockpit-navy">2. Scholarship Review</span>
+          </div>
+
+          <div className="flex items-center justify-center gap-1.5 rounded-xl border border-slate-200/80 bg-white/80 px-2.5 py-2.5 text-center shadow-sm">
+            <MapPin className="h-4 w-4 shrink-0 text-emerald-700" aria-hidden="true" />
+            <span className="text-xs font-extrabold text-cockpit-navy">3. Demo &amp; Simulator</span>
+          </div>
+        </div>
+
+        <div className="mt-4 flex flex-col items-center text-center">
+          <ThankYouRedirectTimer seconds={3} fallbackPath="/" />
         </div>
       </div>
     </section>
