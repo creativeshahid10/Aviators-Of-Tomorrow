@@ -2,6 +2,7 @@
 
 import { Headset, Loader2, Mic, PhoneCall, Send, X } from 'lucide-react'
 import Image from 'next/image'
+import { useRouter } from 'next/navigation'
 import { useEffect, useState, type FormEvent } from 'react'
 import { FlatInput } from '@/components/ui/FlatInput'
 import { GlassCard } from '@/components/ui/GlassCard'
@@ -32,6 +33,7 @@ function getValidDograhAgentId(): string | null {
  * with conditional Dograh WebRTC script loading and fallback lead capture drawer.
  */
 export default function DograhVoiceWidget() {
+  const router = useRouter()
   const agentId = getValidDograhAgentId()
   const [drawerOpen, setDrawerOpen] = useState(false)
   const [selectedQuestion, setSelectedQuestion] = useState<string | null>(null)
@@ -115,12 +117,15 @@ export default function DograhVoiceWidget() {
           text: data.error || 'Please enter a valid name and 10-digit WhatsApp number.',
         })
       } else {
-        setFeedback({
-          type: 'success',
-          text: 'Callback scheduled! Our Dwarka flight counselor desk will connect shortly.',
+        const params = new URLSearchParams({
+          name: name.trim(),
+          program: '1-on-1 Pilot Counseling',
+          source: 'voice_counselor_widget',
         })
         setName('')
         setWhatsapp('')
+        setDrawerOpen(false)
+        router.push(`/thank-you?${params.toString()}`)
       }
     } catch {
       setFeedback({

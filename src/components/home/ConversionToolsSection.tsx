@@ -13,6 +13,7 @@ import {
   Target,
 } from 'lucide-react'
 import Link from 'next/link'
+import { useRouter } from 'next/navigation'
 import { useState, type FormEvent } from 'react'
 import { openDemoBookingModal } from '@/components/ui/DemoBookingModal'
 import { FlatInput } from '@/components/ui/FlatInput'
@@ -115,6 +116,7 @@ export function ConversionToolsSection({
   focusTool?: ConversionToolMode
   embedded?: boolean
 } = {}) {
+  const router = useRouter()
   const showQuiz = focusTool === 'all' || focusTool === 'quiz'
   const showCalculator = focusTool === 'all' || focusTool === 'calculator'
   const showMock = focusTool === 'all' || focusTool === 'mock'
@@ -161,15 +163,14 @@ export function ConversionToolsSection({
       if (!res.ok) {
         setQuizResult({ ok: false, msg: json.error || 'Please check name & 10-digit WhatsApp number.' })
       } else {
-        setQuizResult({
-          ok: true,
-          msg:
-            eduLevel === '12th_Non_PCM'
-              ? 'Eligible via NIOS Maths & Physics! Your personalized roadmap is scheduled for WhatsApp.'
-              : '100% Eligible for DGCA CPL & Cadet Prep! Your step-by-step roadmap has been logged.',
+        const params = new URLSearchParams({
+          name: quizName.trim(),
+          program: targetProgram,
+          source: 'eligibility_quiz',
         })
         setQuizName('')
         setQuizPhone('')
+        router.push(`/thank-you?${params.toString()}`)
       }
     } catch {
       setQuizResult({ ok: false, msg: 'Network error. Please call +91 93106 70588.' })
