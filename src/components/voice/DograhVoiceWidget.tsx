@@ -2,11 +2,11 @@
 
 import { Headset, Loader2, Mic, PhoneCall, Send, X } from 'lucide-react'
 import Image from 'next/image'
-import { useRouter } from 'next/navigation'
 import { useEffect, useState, type FormEvent } from 'react'
 import { FlatInput } from '@/components/ui/FlatInput'
 import { GlassCard } from '@/components/ui/GlassCard'
 import { GoldCtaButton } from '@/components/ui/GoldCtaButton'
+import { openThankYouModal } from '@/components/ui/ThankYouModal'
 import { WhatsAppIcon } from '@/components/ui/WhatsAppIcon'
 import { SITE_CONFIG } from '@/lib/constants/site'
 import { buildWhatsAppLink } from '@/lib/utils'
@@ -33,7 +33,6 @@ function getValidDograhAgentId(): string | null {
  * with conditional Dograh WebRTC script loading and fallback lead capture drawer.
  */
 export default function DograhVoiceWidget() {
-  const router = useRouter()
   const agentId = getValidDograhAgentId()
   const [drawerOpen, setDrawerOpen] = useState(false)
   const [selectedQuestion, setSelectedQuestion] = useState<string | null>(null)
@@ -117,15 +116,11 @@ export default function DograhVoiceWidget() {
           text: data.error || 'Please enter a valid name and 10-digit WhatsApp number.',
         })
       } else {
-        const params = new URLSearchParams({
-          name: name.trim(),
-          program: '1-on-1 Pilot Counseling',
-          source: 'voice_counselor_widget',
-        })
+        const submittedName = name.trim()
         setName('')
         setWhatsapp('')
         setDrawerOpen(false)
-        router.push(`/thank-you?${params.toString()}`)
+        openThankYouModal({ name: submittedName, program: '1-on-1 Pilot Counseling' })
       }
     } catch {
       setFeedback({

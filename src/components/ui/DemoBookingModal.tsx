@@ -1,10 +1,10 @@
 'use client'
 
 import { CheckCircle2, Loader2, Send, X } from 'lucide-react'
-import { useRouter } from 'next/navigation'
 import { useEffect, useState, type FormEvent } from 'react'
 import { FlatInput } from '@/components/ui/FlatInput'
 import { GoldCtaButton } from '@/components/ui/GoldCtaButton'
+import { openThankYouModal } from '@/components/ui/ThankYouModal'
 import { WhatsAppIcon } from '@/components/ui/WhatsAppIcon'
 import { SITE_CONFIG } from '@/lib/constants/site'
 import { buildWhatsAppLink } from '@/lib/utils'
@@ -23,7 +23,6 @@ export function openDemoBookingModal(program?: string): void {
  * without scrolling away from the current viewport.
  */
 export function DemoBookingModal() {
-  const router = useRouter()
   const [open, setOpen] = useState(false)
   const [name, setName] = useState('')
   const [whatsapp, setWhatsapp] = useState('')
@@ -89,12 +88,11 @@ export function DemoBookingModal() {
           msg: json.error || 'Please enter a valid name and 10-digit WhatsApp number.',
         })
       } else {
-        const params = new URLSearchParams({ program })
-        if (name.trim()) params.set('name', name.trim())
+        const submittedName = name.trim()
         setOpen(false)
         setName('')
         setWhatsapp('')
-        router.push(`/thank-you?${params.toString()}`)
+        openThankYouModal({ name: submittedName, program })
         return
       }
     } catch {

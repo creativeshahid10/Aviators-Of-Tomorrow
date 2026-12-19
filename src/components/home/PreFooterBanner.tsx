@@ -1,10 +1,10 @@
 'use client'
 
 import { CalendarCheck2, Loader2, PhoneCall, Send } from 'lucide-react'
-import { useRouter } from 'next/navigation'
 import { useState, type FormEvent } from 'react'
 import { FlatInput } from '@/components/ui/FlatInput'
 import { GoldCtaButton } from '@/components/ui/GoldCtaButton'
+import { openThankYouModal } from '@/components/ui/ThankYouModal'
 import { SITE_CONFIG } from '@/lib/constants/site'
 
 /**
@@ -12,7 +12,6 @@ import { SITE_CONFIG } from '@/lib/constants/site'
  * live Supabase lead submission + preserved Gold CTA hover shimmer.
  */
 export function PreFooterBanner() {
-  const router = useRouter()
   const [name, setName] = useState('')
   const [whatsapp, setWhatsapp] = useState('')
   const [program, setProgram] = useState('DGCA CPL Ground Classes')
@@ -42,9 +41,10 @@ export function PreFooterBanner() {
           msg: json.error || 'Please enter a valid name and 10-digit WhatsApp number.',
         })
       } else {
-        const params = new URLSearchParams({ program })
-        if (name.trim()) params.set('name', name.trim())
-        router.push(`/thank-you?${params.toString()}`)
+        const submittedName = name.trim()
+        setName('')
+        setWhatsapp('')
+        openThankYouModal({ name: submittedName, program })
         return
       }
     } catch {

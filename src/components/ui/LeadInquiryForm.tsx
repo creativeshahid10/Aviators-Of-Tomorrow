@@ -1,10 +1,10 @@
 'use client'
 
 import { Loader2, Send } from 'lucide-react'
-import { useRouter } from 'next/navigation'
 import { useState, type FormEvent } from 'react'
 import { FlatInput } from '@/components/ui/FlatInput'
 import { GoldCtaButton } from '@/components/ui/GoldCtaButton'
+import { openThankYouModal } from '@/components/ui/ThankYouModal'
 import type { EducationLevel } from '@/types/aviation'
 
 interface LeadInquiryFormProps {
@@ -39,7 +39,6 @@ export function LeadInquiryForm({
     ? PROGRAM_OPTIONS
     : [defaultProgram, ...PROGRAM_OPTIONS]
 
-  const router = useRouter()
   const [name, setName] = useState('')
   const [whatsapp, setWhatsapp] = useState('')
   const [education, setEducation] = useState<EducationLevel>('12th_PCM')
@@ -71,9 +70,10 @@ export function LeadInquiryForm({
           msg: json.error || 'Please enter your name and a valid 10-digit WhatsApp number.',
         })
       } else {
-        const params = new URLSearchParams({ program })
-        if (name.trim()) params.set('name', name.trim())
-        router.push(`/thank-you?${params.toString()}`)
+        const submittedName = name.trim()
+        setName('')
+        setWhatsapp('')
+        openThankYouModal({ name: submittedName, program })
         return
       }
     } catch {

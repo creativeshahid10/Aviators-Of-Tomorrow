@@ -137,7 +137,9 @@ export function ProgramHeroSection({
             preload="metadata"
             onPlay={() => syncSingleActiveVideo(muted)}
             className="h-full w-full object-contain object-bottom"
-          />
+          >
+            <track kind="captions" src="/videos/aot-hero.vtt" srcLang="en" label="Captions" />
+          </video>
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 z-10"
@@ -226,7 +228,9 @@ export function ProgramHeroSection({
                 preload="auto"
                 onPlay={() => syncSingleActiveVideo(muted)}
                 className="h-full w-full object-cover object-bottom"
-              />
+              >
+                <track kind="captions" src="/videos/aot-hero.vtt" srcLang="en" label="Captions" />
+              </video>
               <div className="absolute right-3 top-1/2 z-20 flex -translate-y-1/2 flex-col gap-2">
                 <button
                   type="button"

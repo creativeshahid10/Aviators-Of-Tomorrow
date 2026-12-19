@@ -244,7 +244,7 @@ export const VIDEO_CATALOG = {
     captionPath: '/videos/aot-hero.vtt',
     durationIso: 'PT48S',
     durationSeconds: 48,
-    uploadDate: '2026-12-12T16:00:00+05:30',
+    uploadDate: '2026-12-18T15:00:00+05:30',
     transcript:
       'Ek minute — Navigation clear nahi ho pa raha to use padhne ka tarika badlo yaar. Different institutes ke woh students jo 1-2 attempt fail ho chuke the, AOT ke NIC Navigation Intensive Crash Course join karke pass ho gaye. AOT mein hum concepts itne simple bana dete hain ki theory mein struggle karne wala student bhi simulator par practical application se concept master kar sakta hai. We know how to do it, aur humein apni teaching par itna confidence hai ki agar aapka Navigation pass nahi hua to fees wapas — Yes, Money Back Guarantee. Humein bas aapki sincerity aur Navigation clear karne ki niyat chahiye. 40 days, ek mission — Mission Navigation! Intent aapka, mission hamara.',
     clips: [

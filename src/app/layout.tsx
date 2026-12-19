@@ -10,6 +10,7 @@ import {
 import { JsonLd } from '@/components/seo/JsonLd'
 import { WebMcpTools } from '@/components/seo/WebMcpTools'
 import { DemoBookingModal } from '@/components/ui/DemoBookingModal'
+import { ThankYouModal } from '@/components/ui/ThankYouModal'
 import { MotionProvider } from '@/components/ui/MotionProvider'
 import DograhVoiceWidget from '@/components/voice/DograhVoiceWidget'
 import { SITE_CONFIG } from '@/lib/constants/site'
@@ -77,6 +78,7 @@ export default function RootLayout({
           <MobileStickyBar />
           <DograhVoiceWidget />
           <DemoBookingModal />
+          <ThankYouModal />
         </MotionProvider>
         <GoogleAnalytics />
         <WebMcpTools />

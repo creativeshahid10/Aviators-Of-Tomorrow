@@ -41,7 +41,7 @@ export default async function ThankYouPage({ searchParams }: ThankYouPageProps) 
   return (
     <section
       aria-label="Enquiry confirmation"
-      className="fixed inset-0 z-[70] flex items-center justify-center overflow-y-auto bg-slate-950/60 p-4 backdrop-blur-md sm:p-6"
+      className="fixed inset-0 z-[70] flex items-center justify-center overflow-y-auto bg-slate-900/20 p-4 backdrop-blur-md sm:p-6"
     >
       {/* Compact Glassmorphic Popup Card (Matches Book Free Demo Modal) */}
       <div className="relative w-full max-w-lg rounded-3xl border border-white/80 bg-white/90 p-6 text-slate-900 shadow-2xl backdrop-blur-2xl sm:p-8">
