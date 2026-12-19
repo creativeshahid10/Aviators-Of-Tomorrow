@@ -177,6 +177,14 @@ export function MobileNavDrawer({ open, onClose }: MobileNavDrawerProps) {
               >
                 Free DGCA Mock Tests
               </Link>
+
+              <Link
+                href="/gallery"
+                onClick={onClose}
+                className="flex min-h-[48px] items-center rounded-2xl border border-slate-200 bg-white px-4 text-sm font-bold text-cockpit-navy hover:border-slate-300 hover:bg-slate-50"
+              >
+                Gallery
+              </Link>
             </div>
 
             <div className="mt-6 space-y-3 border-t border-slate-200 pt-5">

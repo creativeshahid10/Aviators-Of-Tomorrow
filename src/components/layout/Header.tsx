@@ -324,6 +324,10 @@ export function Header() {
             <Link href="/#reviews" className={navItemClass}>
               Reviews
             </Link>
+
+            <Link href="/gallery" className={navItemClass}>
+              Gallery
+            </Link>
           </nav>
 
           <div className="flex items-center gap-2.5">
